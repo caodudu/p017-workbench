@@ -1,0 +1,279 @@
+{
+  "crossref": {
+    "DOI": "10.1186/s13046-026-03679-6",
+    "title": [
+      "HOXA10 drives immune evasion in early lung adenocarcinoma by recruiting immunosuppressive macrophages via NF-κB/CCL2 signaling"
+    ],
+    "author": [
+      {
+        "given": "Jiakang",
+        "family": "Ma",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xingyu",
+        "family": "Xu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jialiang",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jie",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Li",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yun",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wenqing",
+        "family": "Qiu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Journal of Experimental &amp; Clinical Cancer Research"
+    ],
+    "volume": "45",
+    "issue": "1",
+    "page": null,
+    "article-number": "84",
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          25
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          25
+        ]
+      ]
+    },
+    "published-print": null
+  },
+  "europe_pmc": {
+    "doi": "10.1186/s13046-026-03679-6",
+    "id": "41736051",
+    "source": "MED",
+    "pmcid": "PMC13041504",
+    "title": "HOXA10 drives immune evasion in early lung adenocarcinoma by recruiting immunosuppressive macrophages via NF-κB/CCL2 signaling.",
+    "pubYear": "2026",
+    "journalInfo": {
+      "issue": "1",
+      "volume": "45",
+      "journalIssueId": 4118338,
+      "dateOfPublication": "2026 Feb",
+      "monthOfPublication": 2,
+      "yearOfPublication": 2026,
+      "journal": {
+        "medlineAbbreviation": "J Exp Clin Cancer Res",
+        "title": "Journal of experimental & clinical cancer research : CR",
+        "essn": "1756-9966",
+        "issn": "0392-9078",
+        "isoabbreviation": "J Exp Clin Cancer Res",
+        "nlmid": "8308647"
+      },
+      "printPublicationDate": "2026-02-01"
+    },
+    "pageInfo": "84",
+    "firstPublicationDate": "2026-02-25",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Ma J",
+          "lastName": "Ma",
+          "firstName": "Jiakang",
+          "initials": "J",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences, Fudan University, Shanghai, China. majk6819@163.com."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Xu X",
+          "lastName": "Xu",
+          "firstName": "Xingyu",
+          "initials": "X",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zhu J",
+          "lastName": "Zhu",
+          "firstName": "Jialiang",
+          "initials": "J",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Wang J",
+          "lastName": "Wang",
+          "firstName": "Jie",
+          "initials": "J",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Thoracic Surgery and State Key Laboratory of Genetic Engineering, Fudan University Shanghai Cancer Center, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Wang L",
+          "lastName": "Wang",
+          "firstName": "Li",
+          "initials": "L",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "R&D Department, Suzhou Jiyan Biopharmaceutical Technology, Taicang Biomedical Industrial Park, Suzhou, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Liu Y",
+          "lastName": "Liu",
+          "firstName": "Yun",
+          "initials": "Y",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences, Fudan University, Shanghai, China. yliu39@jiangnan.edu.cn."
+              },
+              {
+                "affiliation": "MOE Medical Basic Research Innovation Center for Gut Microbiota and Chronic Diseases, Wuxi School of Medicine, Jiangnan University, Wuxi, China. yliu39@jiangnan.edu.cn."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Qiu W",
+          "lastName": "Qiu",
+          "firstName": "Wenqing",
+          "initials": "W",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences, Fudan University, Shanghai, China. qiuwq@fudan.edu.cn."
+              },
+              {
+                "affiliation": "Department of General Surgery, Central Laboratory, Shanghai Xuhui Central Hospital, Zhongshan-Xuhui Hospital, Fudan University, Shanghai, China. qiuwq@fudan.edu.cn."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1186/s13046-026-03679-6"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC13041504"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC13041504?pdf=render"
+        }
+      ]
+    }
+  },
+  "crossref_url": "https://api.crossref.org/works/10.1186/s13046-026-03679-6",
+  "europe_pmc_query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs13046-026-03679-6%22+OR+DOI%3A%2210.1016%2Fj.gendis.2025.101603%22+OR+DOI%3A%2210.1101%2F2025.08.03.668363%22+OR+DOI%3A%2210.1093%2Fbib%2Fbbae247%22+OR+DOI%3A%2210.1038%2Fs41416-024-02712-9%22+OR+DOI%3A%2210.1038%2Fs41698-024-00579-w%22+OR+DOI%3A%2210.1038%2Fs41467-022-35389-w%22+OR+DOI%3A%2210.1038%2Fs41380-019-0588-9%22+OR+DOI%3A%2210.1186%2Fs13148-021-01110-9%22+OR+DOI%3A%2210.1093%2Fnar%2Fgkz134%22+OR+DOI%3A%2210.1016%2Fj.neuroscience.2019.03.023%22+OR+DOI%3A%2210.1176%2Fappi.ajp.2018.17121360%22+OR+DOI%3A%2210.1038%2Fs41467-018-04732-5%22+OR+DOI%3A%2210.1186%2Fs13148-017-0401-z%22+OR+DOI%3A%2210.1186%2Fs13075-017-1276-2%22+OR+DOI%3A%2210.1186%2Fs13072-016-0055-7%22+OR+DOI%3A%2210.1016%2Fj.ajhg.2014.02.011%22+OR+DOI%3A%2210.1038%2Fnbt.2487%22+OR+DOI%3A%2210.1016%2Fj.immuni.2007.09.005%22+OR+DOI%3A%2210.3899%2Fjrheum.191404%22+OR+DOI%3A%2210.1016%2Fj.gendis.2018.01.002%22+OR+DOI%3A%2210.1007%2F978-1-4419-0296-2_13%22+OR+DOI%3A%2210.1093%2Fbioinformatics%2Fbtad055%22&format=json&resultType=core&pageSize=100",
+  "retrieved_date": "2026-09-30",
+  "jats_front_path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2026_JECC_R_HOXA10/04_作者_证据.xml",
+  "jats_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13041504/fullTextXML"
+}

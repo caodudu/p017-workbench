@@ -1,0 +1,65 @@
+{
+  "archive_id": "2017_ArthritisResTher_RA_smoking",
+  "title": "DNA methylation mediates genotype and smoking interaction in the development of anti-citrullinated peptide antibody-positive rheumatoid arthritis",
+  "authors": [
+    "Weida Meng",
+    "Zaihua Zhu",
+    "Xia Jiang",
+    "Chun Lai Too",
+    "Steffen Uebe",
+    "Maja Jagodic",
+    "Ingrid Kockum",
+    "Shahnaz Murad",
+    "Luigi Ferrucci",
+    "Lars Alfredsson",
+    "Hejian Zou",
+    "Lars Klareskog",
+    "Andrew P Feinberg",
+    "Tomas J Ekström",
+    "Leonid Padyukov",
+    "Yun Liu"
+  ],
+  "journal_or_book": "Arthritis Research & Therapy",
+  "publication_year": "2017",
+  "volume": "19",
+  "issue": "1",
+  "pages_or_article_number": "71",
+  "doi": "10.1186/s13075-017-1276-2",
+  "pmid": "28356135",
+  "pmcid": "PMC5372280",
+  "liu_role": "末位作者、共同通讯作者",
+  "liu_role_evidence": "JATS Yun Liu关联_fncrsp93pmc__；PDF第1页Leonid Padyukov与Yun Liu均有星号。",
+  "subject_terms_from_title": "ACPA阳性类风湿关节炎；基因型与吸烟交互；DNA甲基化",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2017_ArthritisResTher_RA_smoking/01_论文_原文.pdf",
+      "sha256": "b746f8fa9273bb276e3651952db3dd768a18bc802bd27eeeada14c2299e408e2",
+      "pages": 10,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2017_2017_ArthritisResTher_RA_smoking.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2017_ArthritisResTher_RA_smoking",
+    "year": 2017,
+    "title": "DNA methylation mediates genotype and smoking interaction in the development of anti-citrullinated peptide antibody-positive rheumatoid arthritis",
+    "doi": "10.1186/s13075-017-1276-2",
+    "role": "Co-corresponding author; lab page marks Liu Y*",
+    "source": "Lab page #10",
+    "status": "exists",
+    "file": "2017_2017_ArthritisResTher_RA_smoking.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1186/s13075-017-1276-2",
+    "europe_pmc": "https://europepmc.org/article/MED/28356135"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": "2017-03-29",
+    "crossref_print": "2017-12",
+    "europe_pmc_first_publication": "2017-03-29"
+  },
+  "download_attempts": []
+}

@@ -1,0 +1,541 @@
+{
+  "crossref": {
+    "DOI": "10.1186/s13075-017-1276-2",
+    "title": [
+      "DNA methylation mediates genotype and smoking interaction in the development of anti-citrullinated peptide antibody-positive rheumatoid arthritis"
+    ],
+    "author": [
+      {
+        "given": "Weida",
+        "family": "Meng",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zaihua",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xia",
+        "family": "Jiang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chun Lai",
+        "family": "Too",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Steffen",
+        "family": "Uebe",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Maja",
+        "family": "Jagodic",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ingrid",
+        "family": "Kockum",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shahnaz",
+        "family": "Murad",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Luigi",
+        "family": "Ferrucci",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lars",
+        "family": "Alfredsson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hejian",
+        "family": "Zou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lars",
+        "family": "Klareskog",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrew P.",
+        "family": "Feinberg",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tomas J.",
+        "family": "Ekström",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Leonid",
+        "family": "Padyukov",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yun",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Arthritis Research &amp; Therapy"
+    ],
+    "volume": "19",
+    "issue": "1",
+    "page": null,
+    "article-number": "71",
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2017,
+          3,
+          29
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2017,
+          3,
+          29
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2017,
+          12
+        ]
+      ]
+    }
+  },
+  "europe_pmc": {
+    "doi": "10.1186/s13075-017-1276-2",
+    "id": "28356135",
+    "source": "MED",
+    "pmcid": "PMC5372280",
+    "title": "DNA methylation mediates genotype and smoking interaction in the development of anti-citrullinated peptide antibody-positive rheumatoid arthritis.",
+    "pubYear": "2017",
+    "journalInfo": {
+      "issue": "1",
+      "volume": "19",
+      "journalIssueId": 2533758,
+      "dateOfPublication": "2017 Mar",
+      "monthOfPublication": 3,
+      "yearOfPublication": 2017,
+      "journal": {
+        "medlineAbbreviation": "Arthritis Res Ther",
+        "title": "Arthritis research & therapy",
+        "essn": "1478-6362",
+        "issn": "1478-6354",
+        "isoabbreviation": "Arthritis Res Ther",
+        "nlmid": "101154438"
+      },
+      "printPublicationDate": "2017-03-01"
+    },
+    "pageInfo": "71",
+    "firstPublicationDate": "2017-03-29",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Meng W",
+          "lastName": "Meng",
+          "firstName": "Weida",
+          "initials": "W",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biochemistry and Molecular Biology, The Ministry of Education Key Laboratory of Metabolism and Molecular Medicine, School of Basic Medical Sciences, Fudan University, West Building 13, 130 Dong An Road, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zhu Z",
+          "lastName": "Zhu",
+          "firstName": "Zaihua",
+          "initials": "Z",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Division of Rheumatology, Huashan Hospital, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Jiang X",
+          "lastName": "Jiang",
+          "firstName": "Xia",
+          "initials": "X",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Institute of Environmental Medicine, Karolinska Institutet, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Too CL",
+          "lastName": "Too",
+          "firstName": "Chun Lai",
+          "initials": "CL",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Institute for Medical Research, Jalan Pahang, 50588, Kuala Lumpur, Malaysia."
+              },
+              {
+                "affiliation": "Rheumatology Unit, Department of Medicine, Center for Molecular Medicine, Karolinska Institutet and Karolinska University Hospital, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Uebe S",
+          "lastName": "Uebe",
+          "firstName": "Steffen",
+          "initials": "S",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Institute of Human Genetics, Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Erlangen, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Jagodic M",
+          "lastName": "Jagodic",
+          "firstName": "Maja",
+          "initials": "M",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Kockum I",
+          "lastName": "Kockum",
+          "firstName": "Ingrid",
+          "initials": "I",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-0867-4726"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Murad S",
+          "lastName": "Murad",
+          "firstName": "Shahnaz",
+          "initials": "S",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Institute for Medical Research, Jalan Pahang, 50588, Kuala Lumpur, Malaysia."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Ferrucci L",
+          "lastName": "Ferrucci",
+          "firstName": "Luigi",
+          "initials": "L",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-6273-1613"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Instramural Research Program, National Institute on Aging, National Institutes of Health, Baltimore, MD, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Alfredsson L",
+          "lastName": "Alfredsson",
+          "firstName": "Lars",
+          "initials": "L",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-1688-6697"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Institute of Environmental Medicine, Karolinska Institutet, Stockholm, Sweden."
+              },
+              {
+                "affiliation": "Center for Occupational and Environmental Medicine, Stockholm County Council, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zou H",
+          "lastName": "Zou",
+          "firstName": "Hejian",
+          "initials": "H",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Division of Rheumatology, Huashan Hospital, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Klareskog L",
+          "lastName": "Klareskog",
+          "firstName": "Lars",
+          "initials": "L",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Rheumatology Unit, Department of Medicine, Center for Molecular Medicine, Karolinska Institutet and Karolinska University Hospital, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Feinberg AP",
+          "lastName": "Feinberg",
+          "firstName": "Andrew P",
+          "initials": "AP",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-8364-1991"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Center for Epigenetics and Departments of Medicine, Johns Hopkins University School of Medicine, Baltimore, MD, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Ekström TJ",
+          "lastName": "Ekström",
+          "firstName": "Tomas J",
+          "initials": "TJ",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Padyukov L",
+          "lastName": "Padyukov",
+          "firstName": "Leonid",
+          "initials": "L",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-2950-5670"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Rheumatology Unit, Department of Medicine, Center for Molecular Medicine, Karolinska Institutet and Karolinska University Hospital, Stockholm, Sweden. leonid.padyukov@ki.se."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Liu Y",
+          "lastName": "Liu",
+          "firstName": "Yun",
+          "initials": "Y",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-5753-1265"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Biochemistry and Molecular Biology, The Ministry of Education Key Laboratory of Metabolism and Molecular Medicine, School of Basic Medical Sciences, Fudan University, West Building 13, 130 Dong An Road, Shanghai, China. yliu39@fudan.edu.cn."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology, Fudan University, Shanghai, China. yliu39@fudan.edu.cn."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1186/s13075-017-1276-2"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC5372280"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC5372280?pdf=render"
+        }
+      ]
+    }
+  },
+  "crossref_url": "https://api.crossref.org/works/10.1186/s13075-017-1276-2",
+  "europe_pmc_query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs13046-026-03679-6%22+OR+DOI%3A%2210.1016%2Fj.gendis.2025.101603%22+OR+DOI%3A%2210.1101%2F2025.08.03.668363%22+OR+DOI%3A%2210.1093%2Fbib%2Fbbae247%22+OR+DOI%3A%2210.1038%2Fs41416-024-02712-9%22+OR+DOI%3A%2210.1038%2Fs41698-024-00579-w%22+OR+DOI%3A%2210.1038%2Fs41467-022-35389-w%22+OR+DOI%3A%2210.1038%2Fs41380-019-0588-9%22+OR+DOI%3A%2210.1186%2Fs13148-021-01110-9%22+OR+DOI%3A%2210.1093%2Fnar%2Fgkz134%22+OR+DOI%3A%2210.1016%2Fj.neuroscience.2019.03.023%22+OR+DOI%3A%2210.1176%2Fappi.ajp.2018.17121360%22+OR+DOI%3A%2210.1038%2Fs41467-018-04732-5%22+OR+DOI%3A%2210.1186%2Fs13148-017-0401-z%22+OR+DOI%3A%2210.1186%2Fs13075-017-1276-2%22+OR+DOI%3A%2210.1186%2Fs13072-016-0055-7%22+OR+DOI%3A%2210.1016%2Fj.ajhg.2014.02.011%22+OR+DOI%3A%2210.1038%2Fnbt.2487%22+OR+DOI%3A%2210.1016%2Fj.immuni.2007.09.005%22+OR+DOI%3A%2210.3899%2Fjrheum.191404%22+OR+DOI%3A%2210.1016%2Fj.gendis.2018.01.002%22+OR+DOI%3A%2210.1007%2F978-1-4419-0296-2_13%22+OR+DOI%3A%2210.1093%2Fbioinformatics%2Fbtad055%22&format=json&resultType=core&pageSize=100",
+  "retrieved_date": "2026-09-30",
+  "jats_front_path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2017_ArthritisResTher_RA_smoking/04_作者_证据.xml",
+  "jats_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5372280/fullTextXML"
+}

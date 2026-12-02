@@ -1,0 +1,703 @@
+{
+  "crossref": {
+    "DOI": "10.1038/s41467-022-35389-w",
+    "title": [
+      "CRISPR-based targeted haplotype-resolved assembly of a megabase region"
+    ],
+    "author": [
+      {
+        "given": "Taotao",
+        "family": "Li",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Duo",
+        "family": "Du",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Dandan",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yicheng",
+        "family": "Lin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jiakang",
+        "family": "Ma",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Mengyu",
+        "family": "Zhou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Weida",
+        "family": "Meng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Zelin",
+        "family": "Jin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Ziqiang",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Haozhe",
+        "family": "Yuan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jue",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Shulong",
+        "family": "Dong",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Shaoyang",
+        "family": "Sun",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Wenjing",
+        "family": "Ye",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Bosen",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Houbao",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Zhao",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yuchen",
+        "family": "Jiao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Zhi",
+        "family": "Xie",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6245-197X",
+        "authenticated-orcid": false,
+        "given": "Wenqing",
+        "family": "Qiu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5753-1265",
+        "authenticated-orcid": false,
+        "given": "Yun",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Nature Communications"
+    ],
+    "volume": "14",
+    "issue": "1",
+    "page": null,
+    "article-number": "22",
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          3
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          3
+        ]
+      ]
+    },
+    "published-print": null
+  },
+  "europe_pmc": {
+    "doi": "10.1038/s41467-022-35389-w",
+    "id": "36596772",
+    "source": "MED",
+    "pmcid": "PMC9810730",
+    "title": "CRISPR-based targeted haplotype-resolved assembly of a megabase region.",
+    "pubYear": "2023",
+    "journalInfo": {
+      "issue": "1",
+      "volume": "14",
+      "journalIssueId": 3482889,
+      "dateOfPublication": "2023 Jan",
+      "monthOfPublication": 1,
+      "yearOfPublication": 2023,
+      "journal": {
+        "medlineAbbreviation": "Nat Commun",
+        "title": "Nature communications",
+        "essn": "2041-1723",
+        "issn": "2041-1723",
+        "isoabbreviation": "Nat Commun",
+        "nlmid": "101528555"
+      },
+      "printPublicationDate": "2023-01-01"
+    },
+    "pageInfo": "22",
+    "firstPublicationDate": "2023-01-03",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Li T",
+          "lastName": "Li",
+          "firstName": "Taotao",
+          "initials": "T",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Shanghai Xuhui Central Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Du D",
+          "lastName": "Du",
+          "firstName": "Duo",
+          "initials": "D",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Shanghai Xuhui Central Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zhang D",
+          "lastName": "Zhang",
+          "firstName": "Dandan",
+          "initials": "D",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Shanghai Xuhui Central Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Lin Y",
+          "lastName": "Lin",
+          "firstName": "Yicheng",
+          "initials": "Y",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Shanghai Xuhui Central Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Ma J",
+          "lastName": "Ma",
+          "firstName": "Jiakang",
+          "initials": "J",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Shanghai Xuhui Central Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zhou M",
+          "lastName": "Zhou",
+          "firstName": "Mengyu",
+          "initials": "M",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Shanghai Xuhui Central Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Meng W",
+          "lastName": "Meng",
+          "firstName": "Weida",
+          "initials": "W",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Shanghai Xuhui Central Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Jin Z",
+          "lastName": "Jin",
+          "firstName": "Zelin",
+          "initials": "Z",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0009-0003-7196-232X"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Shanghai Xuhui Central Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Chen Z",
+          "lastName": "Chen",
+          "firstName": "Ziqiang",
+          "initials": "Z",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-6726-5084"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Shanghai Xuhui Central Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Yuan H",
+          "lastName": "Yuan",
+          "firstName": "Haozhe",
+          "initials": "H",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Shanghai Xuhui Central Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Wang J",
+          "lastName": "Wang",
+          "firstName": "Jue",
+          "initials": "J",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Shanghai Xuhui Central Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Dong S",
+          "lastName": "Dong",
+          "firstName": "Shulong",
+          "initials": "S",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Shanghai Xuhui Central Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Sun S",
+          "lastName": "Sun",
+          "firstName": "Shaoyang",
+          "initials": "S",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Ye W",
+          "lastName": "Ye",
+          "firstName": "Wenjing",
+          "initials": "W",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Division of Rheumatology and Immunology, Huashan Hospital, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Li B",
+          "lastName": "Li",
+          "firstName": "Bosen",
+          "initials": "B",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Liu H",
+          "lastName": "Liu",
+          "firstName": "Houbao",
+          "initials": "H",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of General Surgery, Zhongshan Hospital, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zhang Z",
+          "lastName": "Zhang",
+          "firstName": "Zhao",
+          "initials": "Z",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Jiao Y",
+          "lastName": "Jiao",
+          "firstName": "Yuchen",
+          "initials": "Y",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-7917-8810"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "State Key Laboratory of Molecular Oncology, National Cancer Center/National Clinical Research Center for Cancer/Cancer Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Xie Z",
+          "lastName": "Xie",
+          "firstName": "Zhi",
+          "initials": "Z",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "State Key Laboratory of Ophthalmology, Zhongshan Ophthalmic Center, Sun Yat-sen University, Guangzhou, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Qiu W",
+          "lastName": "Qiu",
+          "firstName": "Wenqing",
+          "initials": "W",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-6245-197X"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Shanghai Xuhui Central Hospital, Fudan University, Shanghai, China. qiuwq@fudan.edu.cn."
+              },
+              {
+                "affiliation": "Human Phenome Institute, Zhangjiang Fudan International Innovation Center, Fudan University, Shanghai, China. qiuwq@fudan.edu.cn."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Liu Y",
+          "lastName": "Liu",
+          "firstName": "Yun",
+          "initials": "Y",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-5753-1265"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Shanghai Xuhui Central Hospital, Fudan University, Shanghai, China. yliu39@fudan.edu.cn."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China. yliu39@fudan.edu.cn."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "https://www.nature.com/articles/s41467-022-35389-w.pdf"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "https://www.nature.com/articles/s41467-022-35389-w.pdf"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1038/s41467-022-35389-w"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC9810730"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC9810730?pdf=render"
+        }
+      ]
+    }
+  },
+  "crossref_url": "https://api.crossref.org/works/10.1038/s41467-022-35389-w",
+  "europe_pmc_query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs13046-026-03679-6%22+OR+DOI%3A%2210.1016%2Fj.gendis.2025.101603%22+OR+DOI%3A%2210.1101%2F2025.08.03.668363%22+OR+DOI%3A%2210.1093%2Fbib%2Fbbae247%22+OR+DOI%3A%2210.1038%2Fs41416-024-02712-9%22+OR+DOI%3A%2210.1038%2Fs41698-024-00579-w%22+OR+DOI%3A%2210.1038%2Fs41467-022-35389-w%22+OR+DOI%3A%2210.1038%2Fs41380-019-0588-9%22+OR+DOI%3A%2210.1186%2Fs13148-021-01110-9%22+OR+DOI%3A%2210.1093%2Fnar%2Fgkz134%22+OR+DOI%3A%2210.1016%2Fj.neuroscience.2019.03.023%22+OR+DOI%3A%2210.1176%2Fappi.ajp.2018.17121360%22+OR+DOI%3A%2210.1038%2Fs41467-018-04732-5%22+OR+DOI%3A%2210.1186%2Fs13148-017-0401-z%22+OR+DOI%3A%2210.1186%2Fs13075-017-1276-2%22+OR+DOI%3A%2210.1186%2Fs13072-016-0055-7%22+OR+DOI%3A%2210.1016%2Fj.ajhg.2014.02.011%22+OR+DOI%3A%2210.1038%2Fnbt.2487%22+OR+DOI%3A%2210.1016%2Fj.immuni.2007.09.005%22+OR+DOI%3A%2210.3899%2Fjrheum.191404%22+OR+DOI%3A%2210.1016%2Fj.gendis.2018.01.002%22+OR+DOI%3A%2210.1007%2F978-1-4419-0296-2_13%22+OR+DOI%3A%2210.1093%2Fbioinformatics%2Fbtad055%22&format=json&resultType=core&pageSize=100",
+  "retrieved_date": "2026-09-30",
+  "jats_front_path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2023_NatCommun_MHC_CRISPR_assembly/04_作者_证据.xml",
+  "jats_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9810730/fullTextXML"
+}

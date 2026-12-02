@@ -1,0 +1,1053 @@
+{
+  "crossref": {
+    "DOI": "10.1038/s41380-019-0588-9",
+    "title": [
+      "Genotype-dependent epigenetic regulation of DLGAP2 in alcohol use and dependence"
+    ],
+    "author": [
+      {
+        "given": "Weida",
+        "family": "Meng",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Louise K.",
+        "family": "Sjöholm",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Olga",
+        "family": "Kononenko",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1307-408X",
+        "authenticated-orcid": false,
+        "given": "Nicole",
+        "family": "Tay",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Dandan",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Daniil",
+        "family": "Sarkisyan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7341-1535",
+        "authenticated-orcid": false,
+        "given": "Jennifer R.",
+        "family": "Geske",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Alex",
+        "family": "Ing",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Wenqing",
+        "family": "Qiu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Hiroyuki",
+        "family": "Watanabe",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Radwa",
+        "family": "Almamoun",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Helge",
+        "family": "Frieling",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Stefan",
+        "family": "Bleich",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Donghong",
+        "family": "Cui",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9350-4440",
+        "authenticated-orcid": false,
+        "given": "Joanna M.",
+        "family": "Biernacka",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "R. Dayne",
+        "family": "Mayfield",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yongjun",
+        "family": "Dang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Victor M.",
+        "family": "Karpyak",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7740-6469",
+        "authenticated-orcid": false,
+        "given": "Gunter",
+        "family": "Schumann",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "name": "IMAGEN Consortium",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Tobias",
+        "family": "Banaschewski",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Gareth J.",
+        "family": "Barker",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Arun L. W.",
+        "family": "Bokde",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Erin Burke",
+        "family": "Quinlan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Sylvane",
+        "family": "Desrivières",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Herta",
+        "family": "Flor",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Antoine",
+        "family": "Grigis",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Hugh",
+        "family": "Garavan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Penny",
+        "family": "Gowland",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Andreas",
+        "family": "Heinz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Bernd",
+        "family": "Ittermann",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jean-Luc",
+        "family": "Martinot",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Marie-Laure Paillère",
+        "family": "Martinot",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Eric",
+        "family": "Artiges",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Frauke",
+        "family": "Nees",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Dimitri Papadopoulos",
+        "family": "Orfanos",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Herve",
+        "family": "Lemaitre",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Tomáš",
+        "family": "Paus",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Luise",
+        "family": "Poustka",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Sarah",
+        "family": "Hohmann",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Sabina",
+        "family": "Millenet",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Juliane H.",
+        "family": "Fröhner",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Michael N.",
+        "family": "Smolka",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Henrik",
+        "family": "Walter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Robert",
+        "family": "Whelan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Gunter",
+        "family": "Schumann",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Georgy",
+        "family": "Bakalkin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3747-1581",
+        "authenticated-orcid": false,
+        "given": "Tomas J.",
+        "family": "Ekström",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Joelle",
+        "family": "Rüegg",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5753-1265",
+        "authenticated-orcid": false,
+        "given": "Yun",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Molecular Psychiatry"
+    ],
+    "volume": "26",
+    "issue": "8",
+    "page": "4367-4382",
+    "article-number": null,
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          11,
+          19
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2019,
+          11,
+          19
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          8
+        ]
+      ]
+    }
+  },
+  "europe_pmc": {
+    "doi": "10.1038/s41380-019-0588-9",
+    "id": "31745236",
+    "source": "MED",
+    "pmcid": null,
+    "title": "Genotype-dependent epigenetic regulation of DLGAP2 in alcohol use and dependence.",
+    "pubYear": "2021",
+    "journalInfo": {
+      "issue": "8",
+      "volume": "26",
+      "journalIssueId": 3261355,
+      "dateOfPublication": "2021 Aug",
+      "monthOfPublication": 8,
+      "yearOfPublication": 2021,
+      "journal": {
+        "medlineAbbreviation": "Mol Psychiatry",
+        "title": "Molecular psychiatry",
+        "essn": "1476-5578",
+        "issn": "1359-4184",
+        "isoabbreviation": "Mol Psychiatry",
+        "nlmid": "9607835"
+      },
+      "printPublicationDate": "2021-08-01"
+    },
+    "pageInfo": "4367-4382",
+    "firstPublicationDate": "2019-11-19",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Meng W",
+          "lastName": "Meng",
+          "firstName": "Weida",
+          "initials": "W",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Zhongshan Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Sjöholm LK",
+          "lastName": "Sjöholm",
+          "firstName": "Louise K",
+          "initials": "LK",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Kononenko O",
+          "lastName": "Kononenko",
+          "firstName": "Olga",
+          "initials": "O",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Division of Biological Research on Drug Dependence, Department of Pharmaceutical Biosciences, Uppsala University, Uppsala, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Tay N",
+          "lastName": "Tay",
+          "firstName": "Nicole",
+          "initials": "N",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-1307-408X"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Centre for Population Neuroscience and Stratified Medicine (PONS), Social, Genetic and Developmental Psychiatry Centre, Institute of Psychiatry, Psychology & Neuroscience, King's College London, London, UK."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zhang D",
+          "lastName": "Zhang",
+          "firstName": "Dandan",
+          "initials": "D",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Zhongshan Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Sarkisyan D",
+          "lastName": "Sarkisyan",
+          "firstName": "Daniil",
+          "initials": "D",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Division of Biological Research on Drug Dependence, Department of Pharmaceutical Biosciences, Uppsala University, Uppsala, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Geske JR",
+          "lastName": "Geske",
+          "firstName": "Jennifer R",
+          "initials": "JR",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-7341-1535"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Health Sciences Research, Mayo Clinic, Rochester, MN, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Ing A",
+          "lastName": "Ing",
+          "firstName": "Alex",
+          "initials": "A",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Centre for Population Neuroscience and Stratified Medicine (PONS), Social, Genetic and Developmental Psychiatry Centre, Institute of Psychiatry, Psychology & Neuroscience, King's College London, London, UK."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Qiu W",
+          "lastName": "Qiu",
+          "firstName": "Wenqing",
+          "initials": "W",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Zhongshan Hospital, Fudan University, Shanghai, China."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Watanabe H",
+          "lastName": "Watanabe",
+          "firstName": "Hiroyuki",
+          "initials": "H",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Division of Biological Research on Drug Dependence, Department of Pharmaceutical Biosciences, Uppsala University, Uppsala, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Almamoun R",
+          "lastName": "Almamoun",
+          "firstName": "Radwa",
+          "initials": "R",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-9483-0886"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Frieling H",
+          "lastName": "Frieling",
+          "firstName": "Helge",
+          "initials": "H",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Psychiatry, Social Psychiatry, and Psychotherapy, Hannover Medical School, Hannover, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Bleich S",
+          "lastName": "Bleich",
+          "firstName": "Stefan",
+          "initials": "S",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Psychiatry, Social Psychiatry, and Psychotherapy, Hannover Medical School, Hannover, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Cui D",
+          "lastName": "Cui",
+          "firstName": "Donghong",
+          "initials": "D",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Shanghai Key Laboratory of Psychotic Disorders, Shanghai Mental Health Center, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Biernacka JM",
+          "lastName": "Biernacka",
+          "firstName": "Joanna M",
+          "initials": "JM",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-9350-4440"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Psychiatry and Psychology, Mayo Clinic, Rochester, MN, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Mayfield RD",
+          "lastName": "Mayfield",
+          "firstName": "R Dayne",
+          "initials": "RD",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "The Waggoner Center for Alcohol and Addiction Research, University of Texas at Austin, Austin, TX, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Dang Y",
+          "lastName": "Dang",
+          "firstName": "Yongjun",
+          "initials": "Y",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Zhongshan Hospital, Fudan University, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Karpyak VM",
+          "lastName": "Karpyak",
+          "firstName": "Victor M",
+          "initials": "VM",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Psychiatry and Psychology, Mayo Clinic, Rochester, MN, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Schumann G",
+          "lastName": "Schumann",
+          "firstName": "Gunter",
+          "initials": "G",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-7740-6469"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Centre for Population Neuroscience and Stratified Medicine (PONS), Social, Genetic and Developmental Psychiatry Centre, Institute of Psychiatry, Psychology & Neuroscience, King's College London, London, UK."
+              }
+            ]
+          }
+        },
+        {
+          "collectiveName": "IMAGEN Consortium"
+        },
+        {
+          "fullName": "Bakalkin G",
+          "lastName": "Bakalkin",
+          "firstName": "Georgy",
+          "initials": "G",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-8074-9833"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Division of Biological Research on Drug Dependence, Department of Pharmaceutical Biosciences, Uppsala University, Uppsala, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Ekström TJ",
+          "lastName": "Ekström",
+          "firstName": "Tomas J",
+          "initials": "TJ",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-3747-1581"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, Stockholm, Sweden. tomas.ekstrom@ki.se."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Rüegg J",
+          "lastName": "Rüegg",
+          "firstName": "Joelle",
+          "initials": "J",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Institute for Environmental Medicine, Karolinska Institutet, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Liu Y",
+          "lastName": "Liu",
+          "firstName": "Yun",
+          "initials": "Y",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-5753-1265"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences and Zhongshan Hospital, Fudan University, Shanghai, China. yliu39@fudan.edu.cn."
+              },
+              {
+                "affiliation": "State Key Laboratory of Medical Neurobiology and MOE Frontiers Center for Brain Science, Institutes of Brain Science, Fudan University, Shanghai, China. yliu39@fudan.edu.cn."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "https://www.nature.com/articles/s41380-019-0588-9.pdf"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1038/s41380-019-0588-9"
+        }
+      ]
+    }
+  },
+  "crossref_url": "https://api.crossref.org/works/10.1038/s41380-019-0588-9",
+  "europe_pmc_query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs13046-026-03679-6%22+OR+DOI%3A%2210.1016%2Fj.gendis.2025.101603%22+OR+DOI%3A%2210.1101%2F2025.08.03.668363%22+OR+DOI%3A%2210.1093%2Fbib%2Fbbae247%22+OR+DOI%3A%2210.1038%2Fs41416-024-02712-9%22+OR+DOI%3A%2210.1038%2Fs41698-024-00579-w%22+OR+DOI%3A%2210.1038%2Fs41467-022-35389-w%22+OR+DOI%3A%2210.1038%2Fs41380-019-0588-9%22+OR+DOI%3A%2210.1186%2Fs13148-021-01110-9%22+OR+DOI%3A%2210.1093%2Fnar%2Fgkz134%22+OR+DOI%3A%2210.1016%2Fj.neuroscience.2019.03.023%22+OR+DOI%3A%2210.1176%2Fappi.ajp.2018.17121360%22+OR+DOI%3A%2210.1038%2Fs41467-018-04732-5%22+OR+DOI%3A%2210.1186%2Fs13148-017-0401-z%22+OR+DOI%3A%2210.1186%2Fs13075-017-1276-2%22+OR+DOI%3A%2210.1186%2Fs13072-016-0055-7%22+OR+DOI%3A%2210.1016%2Fj.ajhg.2014.02.011%22+OR+DOI%3A%2210.1038%2Fnbt.2487%22+OR+DOI%3A%2210.1016%2Fj.immuni.2007.09.005%22+OR+DOI%3A%2210.3899%2Fjrheum.191404%22+OR+DOI%3A%2210.1016%2Fj.gendis.2018.01.002%22+OR+DOI%3A%2210.1007%2F978-1-4419-0296-2_13%22+OR+DOI%3A%2210.1093%2Fbioinformatics%2Fbtad055%22&format=json&resultType=core&pageSize=100",
+  "retrieved_date": "2026-09-30"
+}

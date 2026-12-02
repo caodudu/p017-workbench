@@ -1,0 +1,66 @@
+{
+  "archive_id": "2024_BJC_TLS_ESCC",
+  "title": "HLA-A+ tertiary lymphoid structures with reactivated tumor infiltrating lymphocytes are associated with a positive immunotherapy response in esophageal squamous cell carcinoma",
+  "authors": [
+    "Dandan Zhang",
+    "Dongxian Jiang",
+    "Liping Jiang",
+    "Jiakang Ma",
+    "Xiaobing Wang",
+    "Xingyu Xu",
+    "Ziqiang Chen",
+    "Mengping Jiang",
+    "Wenjing Ye",
+    "Jie Wang",
+    "Weida Meng",
+    "Wenqing Qiu",
+    "Yingyong Hou",
+    "Jing Huang",
+    "Yuchen Jiao",
+    "Yun Liu",
+    "Zhihua Liu"
+  ],
+  "journal_or_book": "British Journal of Cancer",
+  "publication_year": "2024",
+  "volume": "131",
+  "issue": "1",
+  "pages_or_article_number": "184-195",
+  "doi": "10.1038/s41416-024-02712-9",
+  "pmid": "38762674",
+  "pmcid": "PMC11231239",
+  "liu_role": "共同通讯作者",
+  "liu_role_evidence": "PDF第1页Yun Liu带通讯标记；第12页通讯对象列Yuchen Jiao、Yun Liu、Zhihua Liu。",
+  "subject_terms_from_title": "食管鳞癌；HLA-A阳性TLS；肿瘤浸润淋巴细胞；免疫治疗反应",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2024_BJC_TLS_ESCC/01_论文_原文.pdf",
+      "sha256": "2bffca1e5888fe91e0a20f5a3db8667ee72f6aff8974c90fd9af1b2d04a4a5bb",
+      "pages": 12,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2024_2024_BJC_TLS_ESCC.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2024_BJC_TLS_ESCC",
+    "year": 2024,
+    "title": "HLA-A+ tertiary lymphoid structures with reactivated tumor infiltrating lymphocytes are associated with a positive immunotherapy response in esophageal squamous cell carcinoma",
+    "doi": "10.1038/s41416-024-02712-9",
+    "role": "Co-corresponding author; lab page marks Liu Y*",
+    "source": "Lab page #38",
+    "status": "exists",
+    "file": "2024_2024_BJC_TLS_ESCC.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1038/s41416-024-02712-9",
+    "europe_pmc": "https://europepmc.org/article/MED/38762674"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": "2024-05-18",
+    "crossref_print": "2024-07-27",
+    "europe_pmc_first_publication": "2024-05-18"
+  },
+  "download_attempts": []
+}

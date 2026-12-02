@@ -1,0 +1,58 @@
+{
+  "archive_id": "2016_EpiChrom_ERbeta_TDG",
+  "title": "Oestrogen receptor β regulates epigenetic patterns at specific genomic loci through interaction with thymine DNA glycosylase",
+  "authors": [
+    "Yun Liu",
+    "William Duong",
+    "Claudia Krawczyk",
+    "Nancy Bretschneider",
+    "Gábor Borbély",
+    "Mukesh Varshney",
+    "Christian Zinser",
+    "Primo Schär",
+    "Joëlle Rüegg"
+  ],
+  "journal_or_book": "Epigenetics & Chromatin",
+  "publication_year": "2016",
+  "volume": "9",
+  "issue": "1",
+  "pages_or_article_number": "7",
+  "doi": "10.1186/s13072-016-0055-7",
+  "pmid": "26889208",
+  "pmcid": "PMC4756533",
+  "liu_role": "共同第一作者",
+  "liu_role_evidence": "JATS Yun Liu作者节点equal-contrib=yes；PDF第1页Yun Liu与William Duong均带同等贡献标记。",
+  "subject_terms_from_title": "雌激素受体β；TDG；特定位点表观遗传模式",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2016_EpiChrom_ERbeta_TDG/01_论文_原文.pdf",
+      "sha256": "22bd7e1a6070db45408322191fbe84f842e95d97272799a98cad0135aa0cc4e0",
+      "pages": 19,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2016_2016_EpiChrom_ERbeta_TDG.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2016_EpiChrom_ERbeta_TDG",
+    "year": 2016,
+    "title": "Oestrogen receptor beta regulates epigenetic patterns at specific genomic loci through interaction with thymine DNA glycosylase",
+    "doi": "10.1186/s13072-016-0055-7",
+    "role": "Co-first author; lab page marks Liu Y#",
+    "source": "Lab page #9",
+    "status": "exists",
+    "file": "2016_2016_EpiChrom_ERbeta_TDG.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1186/s13072-016-0055-7",
+    "europe_pmc": "https://europepmc.org/article/MED/26889208"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": "2016-02-16",
+    "crossref_print": "2016-12",
+    "europe_pmc_first_publication": "2016-02-16"
+  },
+  "download_attempts": []
+}

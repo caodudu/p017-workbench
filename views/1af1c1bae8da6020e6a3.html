@@ -1,0 +1,93 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>02_既有_整理</title><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style><style id="workbench-reading-adapter">img,video{max-width:100%;height:auto} @media(max-width:640px){html{max-width:100vw;overflow-x:hidden}body{max-width:100vw}main{min-width:0!important;max-width:100%!important;padding-left:16px!important;padding-right:16px!important}table{max-width:100%;display:block;overflow:auto}pre{max-width:100%;overflow:auto}input,select,textarea{max-width:100%;font-size:16px!important}.filters{gap:10px!important}.filters label{max-width:100%}h1{font-size:25px!important}.layout{grid-template-columns:1fr!important}.sidebar{max-width:100vw}}
+#wiki-edit,.edit-launch{display:none!important}.local-reference{color:#697784;text-decoration:underline dotted;cursor:help}</style></head><body><main><p><strong>Haplotype-resolved assemblies of the MHC region in five widely used tumor cell lines</strong></p>
+<p>2025, <em>Genes &amp; Diseases</em><br />
+DOI: 10.1016/j.gendis.2025.101603</p>
+<p>这篇 2025 年论文可以看作 2023 年 Nature Communications 那篇方法论文的“资源化应用版”。</p>
+<h1>摘要</h1>
+<p>主要组织相容性复合体（MHC）区域在机体免疫功能中发挥关键作用，与多种疾病及肿瘤免疫编辑进程密切相关。但该区域多态性极高，依托传统参考基因组难以实现精准的遗传图谱解析。</p>
+<p>本研究针对五种应用广泛的肿瘤细胞系（A549、HeLa、HepG2、K562、U2OS），完成了高质量、分单倍型的 MHC 基因组组装。上述细胞系被大量用于肿瘤基础分子机制研究、药物筛选及个体化医学研究。</p>
+<p>本研究整合 CRISPR 靶向富集技术、10X Genomics 连锁读段测序与 PacBio HiFi 长读长测序，构建各细胞系 MHC 单倍型序列，为科研领域提供重要参考资源。</p>
+<p>以组装得到的单倍型为参考，本研究解析了这些细胞系 MHC 区域的非整倍体特征，明确该关键免疫基因座的遗传全景。本成果弥补了常用肿瘤细胞系 MHC 精准分型的研究空白，便于科研人员更精准地解析现有及后续基因组、表观基因组测序数据。这套资源将助力深化人们对肿瘤生物学、免疫应答及靶向药物研发的认知。</p>
+<h1>介绍</h1>
+<p>人类 MHC 定位于 6 号染色体，全长约 4.5 Mb，编码一系列参与抗原呈递的关键分子，在人类中该区域基因又称人类白细胞抗原（HLA）基因。MHCⅠ 类、Ⅱ 类分子分别向 CD8⁺、CD4⁺T 细胞递呈抗原，启动针对病原体与恶性细胞的免疫炎症应答。作为调控免疫功能的核心基因组区段，MHC 位点的遗传与表观多态性和大量人类疾病相关。</p>
+<p>此外，MHC 基因发生体细胞突变、克隆性缺失是肿瘤免疫编辑的标志性特征：肿瘤在具备正常免疫能力的宿主体内不断演化，借此逃逸机体的免疫监视。因此，解析 MHC 区域遗传结构及其调控规律，对攻克人类疾病、探索肿瘤发病机制意义重大，同时具备重要临床预后价值。</p>
+<p>肿瘤细胞系是探究肿瘤免疫编辑机制不可或缺的研究工具，可用于体外复刻肿瘤分子特征，为解析肿瘤生长规律与药物应答特点提供依据。因此，全面解析这类细胞系的基因组序列与遗传特征十分关键。</p>
+<p>近年来，二代测序技术被广泛用于常用肿瘤细胞系的基因组图谱绘制，大幅提升了海量组学数据的解读精度。PacBio 高保真（HiFi）测序、牛津纳米孔（ONT）等长读长测序技术进一步推动该领域发展，已有研究者完成纯合细胞系 CHM13hTERT 端粒到端粒（T2T）全基因组组装，构建了分单倍型的人类参考基因组。</p>
+<p>鉴于 MHC 区域极端的多态性，解析通用细胞系的 MHC 遗传图谱迫在眉睫。MHC 是人类基因组多态性最丰富的区段之一，受正向选择与平衡选择共同塑造，且存在强连锁不平衡；若沿用 GRCh38 等传统参考基因组开展 MHC 分析，参考序列与细胞系变异序列差异过大，会造成测序 reads 比对偏移、定量失真，最终得到错误结论。由此可见，构建常用细胞系完整、高质量、分单倍型的 MHC 组装序列，既是科研刚需，也能为全球科研工作者提供重要资源。</p>
+<p>本研究利用已建立的实验体系，结合 CRISPR 靶向富集、10X Genomics 连锁读长与 PacBio HiFi 长读长测序技术，对五种经典肿瘤细胞系（肺腺癌 A549、宫颈腺癌 HeLa、肝癌 HepG2、慢性髓系白血病 K562、骨肉瘤 U2OS）的 MHC 区域进行高精度分单倍型组装。依托组装完成的 MHC 单倍型作为参考，系统刻画上述细胞系 MHC 区域的非整倍体变异，全面描绘这一关键免疫位点的遗传特征。</p>
+<h1>结果</h1>
+<h2>1. 五种肿瘤细胞系 MHC 区域靶向测序</h2>
+<p>本研究依据细胞来源谱系与文献使用广度，选用五种经典肿瘤细胞系：①A549：取自一名 58 岁白人男性肺腺癌肺泡基底上皮细胞，是人 Ⅱ 型肺泡上皮体外稳定研究模型；②HeLa：1951 年从 31 岁宫颈癌患者体内建系，全球首个永生化人源细胞，已支撑超 57000 项正常及肿瘤相关研究；③HepG2：建系于 15 岁欧洲男性肝母细胞瘤，属于内胚层来源细胞，为 ENCODE 数据库贡献超 2000 组数据集；④K562：1970 年分离自 53 岁白人女性慢性髓系白血病患者，首个髓系白血病永生化细胞株；⑤U2OS：1964 年由 15 岁白人女性胫骨骨肉瘤组织建立，呈上皮样形态。</p>
+<p>本研究采用前期成熟技术对五种细胞 MHC 区段开展单倍型靶向组装：借助 CRISPR 凝胶内酶切实现 6 号染色体 28903952–33268517（总长 4.3 Mb）MHC 片段靶向富集。两套向导 RNA（sgRNA）靶向 MHC 侧翼非多态序列实现片段定位富集。采用实时荧光定量 PCR 验证富集效率：靶区内 HLA-E、TCF19、MICB 三个基因位点富集倍数均高于 5 倍，位于 MHC 外侧的 RNF8 基因无富集现象。</p>
+<p>富集后的高分子量 DNA 分别进行 10X Genomics 连锁读段测序与 PacBio CCS HiFi 测序。测序序列比对至人类参考基因组 GRCh38，通过测序覆盖深度再次验证富集效果。定量 PCR 结果与测序深度结果保持一致：五种细胞中 A549、U2OS 的 MHC 富集效率最高，HepG2 富集水平最低。</p>
+<h2>2. 各细胞系 MHC 单倍型组装</h2>
+<p>整合 10X 连锁读长与 PacBio HiFi 数据完成各细胞 MHC 单倍型组装。首先将两类测序数据分别比对 GRCh38，筛选杂合变异，取两套数据共有变异获得高可信度分型变异集。数据显示：HeLa 细胞 MHC 杂合变异数量远低于其余四种细胞，和已有研究结论吻合 ——HeLa 六号染色体短臂 MHC 区域发生杂合性缺失，剩余 A549、HepG2、K562、U2OS 四种细胞核型保留父母源两条 6 号染色体，基因组呈二倍体。</p>
+<p>因此组装策略区分：HeLa 按单倍体组装，剩余四株按二倍体拆分两套单倍型。</p>
+<p>对于四种二倍体细胞，利用分型杂合变异将 HiFi 测序 reads 拆分至两套单倍型，拆分后读段连同未分型 reads 用于各自单倍型组装。</p>
+<p>为完善组装结果，全部 HiFi 序列重新比对初版组装序列，捕获初次比对 GRCh38 时遗漏的补充读段，用于二次组装。</p>
+<p>最终完成五种细胞 MHC 单倍型组装，各单倍型基因组长度介于 4.1 Mb~4.7 Mb，和 GRCh38 参考的 4.3 Mb 目标区段长度基本吻合。将各组装单倍型与 GRCh38 比对，绝大部分区段连续性良好；各单倍型 Contig 数量介于 5~16 条。</p>
+<h2>3. 五种细胞 MHC 组装质量评估</h2>
+<p>采用 QUAST 软件评估组装指标：所有组装单倍型可覆盖 GRCh38 绝大多数 MHC 序列，NGA50 均超过 300 kb（NGA50 为比对参考基因组后，能覆盖参考 50% 长度的 Contig 阈值，数值越高组装连续性越好）；序列重复系数趋近于 1，说明组装几乎无冗余错误序列。其中 A549 组装连续性最优，两条单倍型 NGA50 分别为 1107893 bp、759751 bp；HepG2 组装质量最差，推测由测序富集深度偏低所致。</p>
+<p>利用 BUSCO 基于 MHC 区内 82 个进化保守单拷贝直系同源基因（CEG）评估组装完整度：五种细胞组装序列整体完整度约 90%。A549 两条单倍型完整度达 98.8%，仅各 1 个保守基因片段化；HepG2 一号单倍型完整度偏低，82 个保守基因中缺失 13 个。
+进一步采用无参考依赖的 Merqury 软件基于 k-mer 特征校验组装质量：绝大多数单倍型 k-mer 完整度＞90%；A549 组装最优，两套单倍型 k-mer 完整度分别为 93.66%、95.15%，单倍型切换错误率最低。</p>
+<p>依托组装序列使用 Immuannot 开展 HLA 与补体 C4 分型：三种经典 HLA-I 类基因（HLA-A/B/C）除 1 个位点外全部实现 8 位高分辨率分型，序列编辑距离为 0，分型结果优于既往 RNA 测序得到的 4 位分型数据。A549 二号单倍型检出 GRCh38 参考基因组缺失的稀有 HLA-Y 基因，该基因常与 HLA-A*30 连锁，与既往文献报道一致。</p>
+<p>HLAⅡ 区基于 DRB1 联合 DRB3/4/5 完成 DR 单倍型结构解析：A549、K562、HepG2 携带 DR3 单倍型（DRB1*03/11/14 伴 DRB3）；K562 额外携带 DR4 单倍型（DRB104 伴 DRB4）；HepG2 同时存在 DR2 单倍型（DRB115 伴 DRB5）；HeLa 仅携带 DR1 单倍型，无 DRB3/4/5 基因。HepG2 DR2 单倍型 DRB5 上下游序列和 HeLa DR1 单倍型同源性极高，提示二者进化起源相近。</p>
+<p>本研究同时完成 C4 补体基因型鉴定，C4A、C4B 排列模式为 C4A 长片段 - C4B 长片段 - C4A 短片段 - C4B 短片段，和既往研究构型相符。</p>
+<h2>4. 基于组装单倍型解析遗传变异</h2>
+<p>借助高精度分相组装序列全面解析 MHC 区遗传变异，在五种细胞中批量识别单核苷酸变异（SNP）与小片段插入缺失（Indel），绝大多数变异集中在 HLA-I（A/B/C）、HLA-II（DR/DQ/DP）高多态基因周边区域，全部变异均有高可信度 HiFi 长读序列支撑。</p>
+<p>利用组装序列检出短读测序难以发现的大片段结构变异，结构变异在 HLA-DR、DQ 富集程度高于 HLA-I 区；实例：K562 一号单倍型在 29.95 Mb 处存在 1469 bp 缺失，二号单倍型 32.67 Mb 位置存在 968 bp 插入，两处结构变异均被 HiFi 读段证实。</p>
+<h2>5. 依托组装序列解析 MHC 区域非整倍体</h2>
+<p>肿瘤细胞普遍存在染色体臂拷贝数变异，即非整倍体。为解析五种细胞 MHC 非整倍体特征，研究将 GRCh38 参考基因组中原 MHC 序列替换为各细胞专属组装单倍型，构建细胞个性化参考基因组。
+将各细胞全基因组测序数据分别比对通用 GRCh38 与自建个性化参考：全基因组整体比对 reads 总量差异不足 0.01%；但仅聚焦 MHC 区段时，使用个性化参考可提升 2.32%~3.03% 的有效比对 reads，证明定制 MHC 参考可显著改善该区域比对效率。筛选仅唯一比对至单倍型特异性参考的测序 reads，统计各单倍型测序深度。
+以两条单倍型测序深度比值经 log2 转换、10 kb 滑窗平滑后判定拷贝比例：</p>
+<p>A549：两套单倍型测序深度比值 1:1，MHC 区段二倍体拷贝均衡；
+K562：深度比值 3:1，与传统核型分析得出的 2:1 不符，推测 6 号染色体存在来源不明的嵌合片段；
+U2OS、HepG2：两条单倍型深度比均为 2:1，和既往 GTG 显带核型结果保持一致；
+HeLa 仅存单一单倍型，MHC 区域杂合缺失。</p>
+<p>上述非整倍体分型结果反向佐证本研究 MHC 单倍型组装结果可靠。</p>
+<h1>方法</h1>
+<h2>细胞系与细胞培养</h2>
+<p>本研究所用A549（SCSP-503）、HeLa（SCSP-504）、HepG2（SCSP-510）、K562（SCSP-5054）以及U2OS（SCSP5030）细胞系均购自中国科学院干细胞库。所有细胞系均依据中国国家干细胞资源中心建立的质控标准，完成支原体、细菌内毒素、细菌及病毒四项检测。A549、HeLa、U2OS和HepG2细胞采用贴壁单层培养体系，培养使用添加10%胎牛血清、青霉素-链霉素双抗的DMEM培养基（Gibco）；K562细胞为悬浮培养，在T25或T75培养瓶中使用添加10%胎牛血清、青霉素-链霉素双抗的RPMI 1640培养基（Gibco）培养。实验每周定期开展支原体污染检测。 ## 琼脂糖胶包埋细胞制备 本研究在已有实验方案基础上改良，制备可容纳兆碱基级MHC大片段DNA的琼脂糖胶块。简要步骤：收集细胞后使用预冷磷酸盐缓冲液漂洗3次，重悬于L缓冲液（0.1 M EDTA pH8.0、0.01 M Tris-Cl pH7.6、0.02 M NaCl），调整细胞终浓度至约2×10⁷个/mL，细胞悬液42℃孵育5 min。与此同时配制1.2%低熔点琼脂糖，70℃熔化后42℃平衡5 min，随后与细胞悬液按照体积1:1混匀。混合液立即加入胶模，1 mL细胞-琼脂糖混合液分装至10个胶孔，每孔80 μL。胶块置于4℃环境直至凝固。凝固后的琼脂糖胶块转入含0.5 mg/mL蛋白酶K、1%（w/v）十二烷基肌氨酸钠的L缓冲液中，50℃孵育3 h；更换新鲜消化液，继续在50℃条件下孵育12~16 h。消化结束后，使用50倍体积TE缓冲液（10 mM Tris pH8.0、1 mM EDTA）分三次漂洗胶块，总漂洗时长3 h。随后将胶块置于添加40 μg/mL苯甲基磺酰氟的TE缓冲液，室温孵育1 h，再于50℃孵育30 min；再次使用TE缓冲液分三次漂洗（总时长3 h）。处理完毕的胶块可直接用于Cas9酶切，或置于TE缓冲液4℃冷藏备用。 </p>
+<h2>sgRNA设计与体外合成</h2>
+<p>本研究设计两组20 bp向导RNA（sgRNA），靶向MHC区域两侧无多态性基因组序列。第一组靶向区间：6号染色体28.90–33.46 Mb；第二组靶向区间：6号染色体28.58–33.27 Mb，具体位点见图1B。全部sgRNA序列借助CRISPRdirect在线工具筛选。采用NEB的EnGen sgRNA体外合成试剂盒完成sgRNA转录合成，Zymo Research公司RNA纯化试剂盒对产物纯化；使用Nanodrop分光光度计测定纯化后sgRNA浓度，保证后续实验上样精准。 </p>
+<h2>CRISPR体外酶切富集目标MHC片段</h2>
+<p>参照已有方法并优化实验条件，使用化脓性链球菌Cas9核酸酶在胶内对包埋细胞基因组DNA进行靶向切割。预先组装Cas9-sgRNA复合物：4 pmol Cas9蛋白、150 ng sgRNA、6 μL 10×Cas9缓冲液、1 U/μL RNasin RNA酶抑制剂，补无酶水至总体积60 μL，37℃孵育15 min完成复合物组装。在30 μL反应体系中（终浓度Cas9 30 nM、sgRNA 30 nM、含靶位点PCR产物3 nM）验证各组Cas9-sgRNA酶切效率。琼脂糖胶块经10 mM Tris-HCl（pH8.0）漂洗三次后，在1×Cas9缓冲液中浸泡2 h。单次MHC片段分离实验取用四块胶块（约含20 mg基因组DNA），每块胶均分两份，每份40 μL，分别加入60 μL预组装完成的两组Cas9-sgRNA混合液，37℃酶切2 h。酶切终止：替换反应液为含0.5 mg/mL蛋白酶K与1%十二烷基肌氨酸钠的L缓冲液，4℃温和震荡孵育至少1 h。 </p>
+<h2>脉冲场凝胶电泳富集MHC核酸序列</h2>
+<p>Cas9酶切结束后，琼脂糖胶块与<em>Hansenula wingei</em> CHEF DNA分子量标准一同固定于胶梳，嵌入由0.8%琼脂糖、1×TAE缓冲液配制的180 mL凝胶。采用Bio-Rad CHEF-DR III脉冲场电泳系统，电泳参数：夹角106°、场强3 V/cm、固定脉冲切换时间500 s，电泳总时长48 h。电泳结束后，凝胶置于0.1 M NaCl溶液，加入3×GelGreen核酸染料室温染色30 min。切取分子量约2.3 Mb的目的条带，包埋进以1×TAE配制的4%低熔点琼脂糖中。回收条带后，在相同电泳参数（106°、3 V/cm、脉冲500 s）下进行第二轮脉冲电泳，电泳17 h；再次使用3×GelGreen在0.1 M NaCl中室温染色30 min，切取高分子量DNA凝胶条带用于后续DNA回收。 </p>
+<h2>靶向高分子量DNA回收</h2>
+<p>切下的低熔点琼脂糖凝胶置于金属加热模块70℃加热10 min，随后42℃静置5 min使凝胶完全融化。每100 mg（约100 μL）融化胶液中加入4单位琼脂糖酶，轻柔混匀后42℃孵育45 min消化琼脂糖，得到高分子量DNA溶液。与此同时，在6 cm培养皿中加入10 mL TE缓冲液，将0.1 mm孔径Millipore透析膜漂浮在缓冲液表面水合15 min。使用宽口吸头吸取全部DNA溶液，单点滴于透析膜中心，室温透析50 min。透析完成后，宽口吸头转移DNA至1.5 mL离心管，Qubit高灵敏DNA定量试剂盒测定DNA浓度；通过多靶点荧光定量PCR验证目标片段富集效果。 ## 文库构建与上机测序 <strong>10X Genomics文库</strong>：使用Chromium Genome Library &amp; Gel Bead Kit v2试剂盒并优化实验方案。为降低条码碰撞概率，富集后的高分子量DNA与λ噬菌体DNA按1:1混匀，取200 pg混合DNA制备油滴。吸取30 μL油滴混合液，按照试剂盒说明书完成扩增与文库构建；构建完成的文库在Illumina HiSeq X Ten平台测序。 <strong>PacBio HiFi SMRTbell文库</strong>：采用PacBio超低起始量建库流程并加以改良。取20 ng富集纯化后的高分子量DNA，ProNex磁珠纯化后使用Covaris g-Tube片段化；BluePippin片段筛选系统筛选8–12 kb片段，得到平均长度10 kb的最终文库，文库在PacBio Revio测序平台上机。 </p>
+<h2>测序数据预处理与序列比对</h2>
+<p><strong>10X连锁读段数据</strong>：
+采用proc10xG系列脚本去除Gem条码；
+BWA（v0.7.15）比对λ噬菌体参考序列，剔除噬菌体来源读段；
+提取未比对读段，过滤含N碱基、单条码对应读段少于3条的数据，还原原始条码信息；
+处理后数据使用LongRanger（v2.2.2）比对GRCh38参考基因组，
+GATK（v3.8）识别分型变异。</p>
+<p><strong>PacBio HiFi数据</strong>：
+同一样本多批次测序数据通过pbbam（v2.4.0）合并，
+Pbmarkdup（v1.0.0）去除扩增重复序列；
+Minimap2（v2.26r1175）将HiFi读段比对GRCh38；
+DeepVariant（v0.10.0）初筛变异，
+WhatsHap（v2.3）重新分型，</p>
+<p>取两套软件共有杂合变异作为可靠变异集。</p>
+<h2>MHC区域分单倍型从头组装</h2>
+<p>整合10X与PacBio数据交集得到高可信度分型杂合位点；</p>
+<p>除HeLa外，利用分型变异结合WhatsHap将PacBio HiFi读段划分至两个单倍型分组及未分组读段。为保证各组测序深度均匀，以10 kb为窗口筛选窗口内最长读段，下采样至单窗口平均覆盖深度30×。 
+分组后的分型读段联合未分型读段，采用Hifiasm（v0.19.7）分别完成两套单倍型组装；初组装后舍弃长度低于50 kb的Contig。</p>
+<p>由于MHC和GRCh38参考序列差异极大，部分高变异区HiFi读段无法比对参考而丢失，造成组装缺口。为此将全部原始HiFi读段重新比对初组装基因组，回收初次比对参考时遗漏的补充读段；补充读段与原有读段合并，构建最终MHC单倍型序列。 </p>
+<h2>组装结果质量评价</h2>
+<p>Minimap2将组装单倍型比对GRCh38，直观展示目标区段组装连续性。
+使用QUAST（v5.2.0）统计组装指标：总组装长度、最长Contig长度、N50、NGA50、基因组覆盖度、重复率。
+BUSCO（v5.7.0）基于灵长类odb10数据库（2024-01-08版本）内进化保守单拷贝同源基因，评估组装完整度。
+Merqury（v1.4.1）基于k-mer分布开展无参质量评估；依据目标区域总长4,548,949 bp计算最优k-mer值为16.04，对比组装前后k-mer差异，k-mer不一致位点代表组装错误、错配或缺失区域。 </p>
+<h2>遗传变异鉴定</h2>
+<p>Dipcall（v0.3）检测单核苷酸变异与短片段插入缺失，参数优化：①取消xasm5参数，纳入高分化度基因组区域；②设置-z 200000,1000提升比对连续性；③-L 10000限定最小分析区间10 kb，变异结果导出VCF格式。SVIM-asm（v1.0.3）开启二倍体模式识别基因组结构变异。 </p>
+<h2>HLA与C4基因分型</h2>
+<p>Immuannot（2024.04.09版）完成HLA、C4分型；利用immuannot.sh脚本将组装序列分别比对IPD-IMGT/HLA（v3.44）、IPD-KIR（v2.13）、RefSeq（NG_011638.1）三套数据库。
+Mauve软件进行多序列比对与可视化；分析MHC II区序列时，设置种子权重参数22，精准识别反向互补片段。 </p>
+<h2>细胞系专属个性化参考基因组构建</h2>
+<p>从GRCh38参考基因组中剔除6号染色体MHC区间（chr6:28903952–33268517），将各细胞组装得到的两套MHC单倍型序列分别替换原参考序列，生成该细胞两条个性化参考序列，每条参考序列除替换后的MHC区段外，其余序列与GRCh38完全一致。 </p>
+<h2>MHC区域非整倍体检测</h2>
+<p>Trim Galore（v0.6.10，–paired参数，碱基质控阈值q20）对全基因组测序数据质控，去除接头序列与低质量读段。质控后数据使用BWA（v0.7.15）mem算法分别比对细胞专属个性化参考基因组。GATK（v4.2.0）MarkDuplicates去除PCR重复；
+Samtools筛选仅唯一比对至单倍型参考（NM:i:0）的读段，舍弃双单倍型均可匹配的模糊读段。 Samtools depth统计各单倍型每个碱基位点测序深度；
+MUMmer配套dnadiff工具比对单倍型序列与GRCh38对应区段，把单倍型深度坐标转换为GRCh38基因组坐标，便于跨细胞深度可视化。针对两条单倍型间存在变异的位点，计算两组测序深度比值并进行log2转换，采用10 kb滑动窗口对数据平滑处理；对连续区间间空缺位点，沿用窗口端点数值补齐，保证图谱坐标连续。</p></main></body></html>

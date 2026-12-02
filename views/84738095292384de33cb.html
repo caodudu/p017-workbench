@@ -1,0 +1,193 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>02_模型_调研</title><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style><style id="workbench-reading-adapter">img,video{max-width:100%;height:auto} @media(max-width:640px){html{max-width:100vw;overflow-x:hidden}body{max-width:100vw}main{min-width:0!important;max-width:100%!important;padding-left:16px!important;padding-right:16px!important}table{max-width:100%;display:block;overflow:auto}pre{max-width:100%;overflow:auto}input,select,textarea{max-width:100%;font-size:16px!important}.filters{gap:10px!important}.filters label{max-width:100%}h1{font-size:25px!important}.layout{grid-template-columns:1fr!important}.sidebar{max-width:100vw}}
+#wiki-edit,.edit-launch{display:none!important}.local-reference{color:#697784;text-decoration:underline dotted;cursor:help}</style></head><body><main><h1>模型调研</h1>
+<p>调研日期：2026-10-14。P-017 / G-006 / T-014。范围：AlphaGenome及相近的DNA序列功能预测模型能预测什么、已有HLA/MHC/TCR应用，以及课题组单倍型序列积累能够支持哪些问题。本轮没有运行模型，没有分析本课题组样本的功能数据，没有确定研究课题。</p>
+<h2>预测对象</h2>
+<p>AlphaGenome输入人类或小鼠DNA序列，输出与特定实验、组织或细胞样本对应的基因组信号。比较参考序列与替代序列的输出，可以估计变异对这些分子读出的影响。原始论文在26项变异效应评估中有25项达到或超过最强外部对照；这是特定评估集上的结果，不能直接解释为任意HLA变异有相同准确率。<a href="https://doi.org/10.1038/s41586-025-10014-0">原始论文</a></p>
+<p>下表按官方输出定义核对。轨道数包含实验、重复、链方向等区别，667条RNA-seq轨道对应285个独立biosample，不能写成667种细胞类型。<a href="https://www.alphagenomedocs.com/exploring_model_metadata.html">官方元数据</a></p>
+<table>
+<thead>
+<tr>
+<th>输出</th>
+<th>实际预测量</th>
+<th>分辨率</th>
+<th>对当前问题的解释范围</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RNA_SEQ</td>
+<td>标准化RNA-seq读段信号，包含PolyA+、total RNA及部分链特异轨道</td>
+<td>1 bp</td>
+<td>RNA覆盖和聚合后的表达差异；不直接等于细胞表面HLA数量</td>
+</tr>
+<tr>
+<td>CAGE、PROCAP</td>
+<td>转录起始相关信号</td>
+<td>1 bp</td>
+<td>启动子及转录起始差异</td>
+</tr>
+<tr>
+<td>SPLICE_SITES</td>
+<td>剪接供体、受体位点概率</td>
+<td>1 bp</td>
+<td>是否产生或破坏候选剪接位点</td>
+</tr>
+<tr>
+<td>SPLICE_SITE_USAGE</td>
+<td>使用某剪接位点的转录本比例</td>
+<td>1 bp</td>
+<td>位点使用变化</td>
+</tr>
+<tr>
+<td>SPLICE_JUNCTIONS</td>
+<td>剪接连接坐标及预测读段计数</td>
+<td>连接两端定位到碱基</td>
+<td>预测哪些位点连接及连接强度</td>
+</tr>
+<tr>
+<td>ATAC、DNASE</td>
+<td>染色质可及性实验的标准化信号</td>
+<td>1 bp</td>
+<td>某个序列背景下局部可及性差异</td>
+</tr>
+<tr>
+<td>CHIP_HISTONE</td>
+<td>组蛋白标记ChIP-seq相对信号</td>
+<td>128 bp</td>
+<td>与调控状态相关的标记变化</td>
+</tr>
+<tr>
+<td>CHIP_TF</td>
+<td>转录因子ChIP-seq信号</td>
+<td>128 bp</td>
+<td>已有输出轨道覆盖的因子占据变化</td>
+</tr>
+<tr>
+<td>CONTACT_MAPS</td>
+<td>基因组位置之间的相对染色质接触频率</td>
+<td>2,048 bp</td>
+<td>染色质空间接触；与TCR、肽、MHC蛋白之间的接触无关</td>
+</tr>
+</tbody>
+</table>
+<p>这些输出是预测实验信号，不能把所有轨道都称为单碱基分辨率。模型没有直接提供肽—HLA结合亲和力、免疫肽组、TCR—pMHC识别、V(D)J重排概率、克隆扩增或免疫治疗疗效的输出。这一范围判断来自输出定义，不代表这些生物学问题没有专用模型。</p>
+<p>官方API提供predict_sequence，允许提交实际DNA序列；predict_variant则在基因组区间中构造单个REF/ALT变异。完整单倍型内多个变异的联合预测，官方示例通过构建含这些变异的序列完成；逐个变异分数相加不能自动替代整条序列预测。<a href="https://www.alphagenomedocs.com/api/generated/alphagenome.models.dna_client.DnaClient.html">API定义</a>、<a href="https://www.alphagenomedocs.com/faqs.html#can-i-predict-the-combined-effect-of-multiple-variants-in-a-haplotype">单倍型说明</a></p>
+<p>API支持约16 KB、100 KB、500 KB及1 MB的固定序列长度，推荐1 MB。原始论文明确：超过100 kb的远端调控效应仍有困难，细胞条件特异变异效应仍有困难，个人基因组预测没有在原始工作中直接评估。较长输入并不证明窗口内任意调控关系都已准确学习。<a href="https://www.alphagenomedocs.com/faqs.html">FAQ</a>、<a href="https://doi.org/10.1038/s41586-025-10014-0">论文Discussion</a></p>
+<p>raw_score的含义由scorer决定；quantile_score表示与背景变异分布相比的极端程度。分位数0.99不能解读为99%的致病概率、99%的表达改变或机制成立概率。剪接输出也不直接等同于外显子PSI。<a href="https://www.alphagenomedocs.com/faqs.html">官方评分说明</a></p>
+<h2>相近模型</h2>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th>核心输入与输出</th>
+<th>当前用途的依据与限制</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Enformer</td>
+<td>约196.6 kb的模型输入上下文；128 bp分辨率的CAGE及染色质实验轨道</td>
+<td>支持调控元件和变异效应分析；原始输出不包括RNA-seq覆盖和AlphaGenome式剪接连接。其公开封装与后续研究有更长取序列窗口，取序列长度、有效感受野和输出区域须分别理解。<a href="https://doi.org/10.1038/s41592-021-01252-x">原始论文</a></td>
+</tr>
+<tr>
+<td>Borzoi</td>
+<td>524 kb DNA；32 bp分辨率RNA-seq及多种表观轨道</td>
+<td>可由覆盖计算表达、剪接和polyadenylation相关统计量。原论文指出跨组织可变剪接学习仍有限；其全局eQTL表现不构成HLA专门验证。<a href="https://doi.org/10.1038/s41588-024-02053-6">原始论文</a></td>
+</tr>
+<tr>
+<td>SpliceAI</td>
+<td>局部DNA上下文；剪接供体/受体及其获得、丢失效应</td>
+<td>与HLA剪接变异直接相关；不提供全套表达、染色质或免疫识别输出。<a href="https://doi.org/10.1016/j.cell.2018.12.015">原始论文</a></td>
+</tr>
+<tr>
+<td>Pangolin</td>
+<td>位点上下游各约5 kb；剪接位点概率和使用情况</td>
+<td>原模型覆盖心脏、肝、脑和睾丸读出，不能直接称为T细胞专用模型。可作为局部剪接问题的独立对照。<a href="https://doi.org/10.1186/s13059-022-02664-4">原始论文</a></td>
+</tr>
+</tbody>
+</table>
+<p>这里比较的是有明确分子读出监督的序列功能模型。仅凭“DNA基础模型”名称或序列嵌入，不能推定已有上述输出能力。</p>
+<h2>应用证据</h2>
+<h3>单倍型与MHC</h3>
+<p>最贴近当前想法的是bioRxiv同一DOI的修订稿：v2题为“A haplotype-resolved view of human gene regulation”，2025-06-02；v3改为“Somatic epimutations cap genetic determinism in the human diploid chromatin epigenome”，2026-05-08。版本API显示尚未关联正式期刊发表。</p>
+<p>该工作用Fiber-seq研究单倍型可及性，MHC/HLA是直接分析区域；另在GM12878中比较AlphaGenome预测DNase差异与FIRE实测单倍型差异。局部含变异的HSCA元件中报告R=0.69、方向一致率90.6%；局部无变异的元件中预测差异很小。这些数值属于所选GM12878元件集合，正文没有给出HLA专门预测准确率，不能把它们当作MHC性能指标。其“noVar”按峰内无变异定义，不等于整个单倍型没有变异。<a href="https://www.biorxiv.org/content/10.1101/2024.06.14.599122v3.full">v3结果与Fig. S13</a></p>
+<p>据此，已有依据支持“真实单倍型序列可以用于预测和检验染色质差异”，也支持“部分单倍型差异不能由局部序列预测解释”。MHC专门实测与模型全基因组比较在同一研究内出现，尚不能合并成“AlphaGenome已经解决HLA调控”的结论。</p>
+<p>本轮取得v2完整XML；v3原始XML下载返回403，v3上述结果和补充图说明通过出版平台检索可见正文核对并存档。v3的完整模型运行参数没有取得，未复核其代码或原始数值。</p>
+<h3>HLA剪接</h3>
+<p>2023年HLA-C*05:01:01:81Q短文明确使用SpliceAI分析c.74-2A&gt;G，报告0.57分并推测剪接受体破坏。DNA改变经另一套测序确认；作者未通过RNA或抗原表达实验确认功能，命名中的Q保留表达疑问。这是直接HLA使用案例，证据等级为序列确认加功能预测。<a href="https://oskar-bordeaux.fr/bitstream/handle/20.500.12278/200636/Immunoconcept_HLA_%202023_Cargou.pdf?isAllowed=y&amp;sequence=1">原文</a></p>
+<h3>HLA表达</h3>
+<p>一份2022年Berkeley研究报告直接比较个人序列预测与HLA-B实测表达，其Fig. 3.4中Enformer的Spearman相关为0.0112。这是一项技术报告中的单基因结果，不能概括所有HLA，也不能迁移为AlphaGenome失败率；它证明有人已经直接测试过这个问题，并得到有限表现。<a href="https://www2.eecs.berkeley.edu/Pubs/TechRpts/2022/EECS-2022-120.pdf">研究报告Fig. 3.4</a></p>
+<p>HLA表达受非编码变异影响有实验基础。2011年Nature研究发现HLA-C 3′UTR序列差异影响miR-148调控及表面表达。它为非编码HLA功能问题提供生物学依据，未验证AlphaGenome能预测该机制；RNA信号与蛋白表面表达之间的影响也不能省略。<a href="https://doi.org/10.1038/nature09914">原始研究</a></p>
+<h3>疾病注释</h3>
+<p>2026年泛癌预印本报告用AlphaGenome评分6,983个GWAS变异，集合包含HLA富集的chr6位点。研究提供了模型注释用途，但没有给出完整HLA单倍型输入或HLA功能实验验证。其方法把输出描述为4,887条轨道、19种模态，与官方11种输出定义不同；本轮未复核其代码或全部评分，不采用这些数量作为模型规格。<a href="https://www.medrxiv.org/content/10.64898/2026.05.16.26353369v1.full">预印本</a></p>
+<p>2026年强直性脊柱炎研究确实用了AlphaGenome，但Methods列出的五个评分对象为ERAP1、IL23R、B3GNT2、NKAPL和ACTB相关变异。其GWAS有MHC信号，并不证明评分对象就是HLA-B<em>27；作者也没有进行HLA-B</em>27条件分析。这里属于免疫疾病应用，不能列为已验证的HLA直接应用。<a href="https://doi.org/10.3389/fimmu.2026.1859310">Methods及Fig. 6</a></p>
+<h3>TCR相关</h3>
+<p>2023年Cell Genomics研究将Enformer预测与CRISPRi、碱基编辑及报告实验结合，研究TCR刺激后的CD69调控；还使用静息与刺激Jurkat ATAC-seq数据调整模型输出。模型关注CD69调控元件，实验有对预测位置的支持。这是TCR信号背景中的应用，尚未回答TRAV/TRBV胚系变异、V(D)J重排或TCR—pMHC识别。<a href="https://doi.org/10.1016/j.xgen.2023.100318">Methods与Fig. 1—3</a></p>
+<p>截至本轮检索，未找到经过核对的AlphaGenome/Enformer/Borzoi直接预测TCR胚系基因差异对重排或抗原识别作用的原始研究。这个表述限定本轮检索范围，不能据此宣布领域内绝对不存在。</p>
+<p>抗原加工方向还有SpliceAI/Pangolin分析ERAP2 rs2248374的实例，并有THP-1、Jurkat等位替换实验检验表达。它是MHC抗原加工相关基因的实验依据，ERAP2位于chr5，不能称为MHC区域单倍型研究。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10794781/">原始研究</a></p>
+<h2>课题组序列</h2>
+<p>2023年工作已展示CRISPR靶向富集后进行约4.5 Mb MHC单倍型组装，以及以个体参考开展区域定量和等位特异分析的价值。<a href="https://doi.org/10.1038/s41467-022-35389-w">2023论文</a></p>
+<p>2025年工作提供A549、HeLa、HepG2、K562和U2OS的MHC组装。每条组装约4.1—4.7 Mb，含5—10个contig；HeLa按单一单倍型处理，其余四种各两条。论文报告A549单倍型剂量约1:1，HepG2/U2OS约2:1，K562约3:1；这些是论文样本的结果，不能保证其他批次培养物相同。<a href="https://doi.org/10.1016/j.gendis.2025.101603">2025论文Results/Table 1/Fig. 4</a></p>
+<p>公开仓库已实际查询，包含9份MHC FASTA和5份处理脚本。保存了GitHub树及blob标识，尚未下载或逐碱基检查这些FASTA。公开序列存在已确认；本项目实际持有何种额外材料、细胞批次和匹配功能数据仍未知。<a href="https://github.com/Haozhe-Yuan/MHC_Haplotype_Assemble">课题组仓库</a></p>
+<p>组装的明确价值是保留同一条染色体上的变异组合、非编码上下文和结构差异，允许在真实序列背景提出功能问题。完整区域长度超过模型单次窗口，且contig之间的未知连接不能当成连续DNA。K562 hap1的最大contig在论文中为861,931 bp，甚至不足推荐的1 Mb窗口；窗口长度、可用连续序列和缺口会实际限制输入。</p>
+<p>跨细胞系比较还混合了细胞类型、转录因子环境、拷贝数和克隆表观状态。较接近“顺式单倍型效应”的比较是在同一细胞输出背景下比较两条序列；这种比较仍是模型假设下的结果。实测等位差异也须区别序列作用、剂量差异和比对偏差。上述是根据模型输入与组装事实作出的分析，尚无本课题组预测结果证明其大小。</p>
+<p>模型已有某细胞系输出轨道时，同名称公开组学不能自动视为独立验证材料；具体实验、区间和训练使用情况本轮没有逐项核对。短读段HLA定量本身的参考偏差也可能污染用于评估模型的标签，个体化序列不会自动消除这类测量问题。</p>
+<h2>问题判定</h2>
+<table>
+<thead>
+<tr>
+<th>当前问题</th>
+<th>已有真实依据</th>
+<th>仍未得到支持的部分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MHC单倍型是否对应不同的局部可及性及TF占据？</td>
+<td>Fiber-seq直接显示HLA单倍型调控差异；AlphaGenome已有单倍型DNase对照；课题组有分相序列</td>
+<td>课题组9条序列中哪些位点有相应差异，以及HLA专门预测准确率</td>
+</tr>
+<tr>
+<td>HLA启动子、内含子或UTR变异是否改变表达与剪接？</td>
+<td>HLA-C非编码调控实验；SpliceAI的直接HLA案例；模型输出与问题相关</td>
+<td>AlphaGenome对具体等位基因的方向、幅度和表面蛋白效应是否正确</td>
+</tr>
+<tr>
+<td>整条单倍型背景是否改变某个变异的模型效应？</td>
+<td>官方支持多变异序列；分相组装保留真实背景</td>
+<td>是否存在可实测的非加和作用；不能从模型非线性推定生物学互作已成立</td>
+</tr>
+<tr>
+<td>HLA-Y存在/缺失、DRB结构差异是否改变邻近调控？</td>
+<td>2025组装解析这些真实结构差异；模型可以接收替代序列</td>
+<td>大结构变异上的预测可靠性、同源基因归属、未知序列连接与真实因果关系</td>
+</tr>
+<tr>
+<td>模型在哪些HLA区域失效，个体参考是否改善预测？</td>
+<td>复杂区域有参考差异；个人表达评估和独立增强子研究显示模型局限</td>
+<td>目前没有本课题组性能评估，更没有证明某种校准或改进有效</td>
+</tr>
+<tr>
+<td>TCR胚系变异是否改变受体生成和识别？</td>
+<td>TCR信号相关调控有相近模型应用；表达/剪接读出在技术上可提出</td>
+<td>胚系序列到重排、选择、成熟受体及识别之间尚无本轮直接模型证据</td>
+</tr>
+<tr>
+<td>由MHC序列直接预测免疫肽组或TCR识别？</td>
+<td>当前模型没有这些输出</td>
+<td>需要跨越表达、翻译、加工、装载和受体识别多个过程；现有证据不能支撑直接预测</td>
+</tr>
+</tbody>
+</table>
+<p>前两项已有较具体的生物学和方法依据。单倍型背景效应、结构变异调控及模型失效分析可以提出可检验问题，其成立程度尚未在课题组序列上验证。TCR生成、识别和完整免疫功能预测仍有明显的证据跨度；不能以DNA模型能处理该序列为可行性证据。</p>
+<h2>失败证据</h2>
+<p>2023年Nature Genetics对421个个体、3,259个eQTL基因比较发现：Enformer等模型跨基因预测较好，跨个体同一基因的表达预测相关总体接近零，并有方向错误。它针对旧模型，不能原样套用到AlphaGenome，但说明两种评估任务有不同难度。<a href="https://doi.org/10.1038/s41588-023-01574-w">原始研究</a></p>
+<p>2026年AlphaGenome个人表达预印本在300个选定基因上相对Enformer有改善，同时整体弱于用个体数据训练的Elastic Net及Random Forest。选择范围、输入构建及监督条件限制结论；没有报告本课题组MHC单倍型表现。<a href="https://doi.org/10.1101/2025.08.05.668750">预印本</a></p>
+<p>2026年TAL1独立预印本比较122份患者变异/表达资料及PDX实验，AlphaGenome未正确捕捉新分析的downstream enhancer I驱动表达和短转录本，预测RNA-seq/H3K27ac与PDX实测不符。这是免疫肿瘤调控背景中的实际失败案例；不能只引用原始论文的TAL1成功实例。<a href="https://doi.org/10.64898/2026.05.03.722504">Fig. 5及讨论</a></p>
+<p>AlphaGenome Atlas于2026年9月发布预印本，扩展了参考坐标下的预计算变异注释。其分数也不能直接替代含多变异、插入缺失和结构差异的完整MHC单倍型输入；AVI还整合AlphaMissense等信息，不应全称为AlphaGenome单一调控输出。<a href="https://doi.org/10.64898/2026.09.16.26363192">Atlas预印本</a></p>
+<h2>检索核对</h2>
+<p>PubMed使用esearch及esummary，保存原始JSON和查询URL。AlphaGenome检索返回32条，模型名称与HLA/MHC/TCR组合返回6条；返回内容包含同名词和非模型语境，经题名和正文筛选。补充出版平台、bioRxiv/medRxiv、官方文档及GitHub精确词检索，以覆盖正文中提及模型和未被PubMed更新的预印本。原始响应与查询记录保存在03_来源_档案，未将不相关命中列为研究证据。</p>
+<p>对AlphaGenome、五细胞系组装、TAL1、个人表达、强直性脊柱炎、ERAP2、HLA-C调控、CD69、Pangolin、2023组装和Fiber-seq v2取得完整XML；对官方输出、FAQ、API、Enformer及Borzoi取得HTML；HLA-C等位基因短文取得作者存档PDF。对Fiber-seq v3保留版本元数据及可见正文检索记录，未声称取得完整原文。Berkeley技术报告和泛癌预印本的相关段落通过网页检索核对，未复核其全部数据。</p>
+<p>可核对资产包括本报告、4_artifact/5_table/01_证据_对照.tsv及03_来源_档案。已知模型能力、论文已验证结果、作者预测、本轮推断和未核对事项分别记录。当前成果为定向调研，探索任务保持active。</p>
+<h2>2026-10-14 方法补充</h2>
+<p>Fiber-seq定向核对见04_Fiber_核对.md。AlphaGenome单倍型比较已报告，但GM12878输入是否直接来自组装FASTA及其构建参数仍未核实，不能将其当作已公开完整复现流程。课题组公开9份FASTA已经实际下载并核对：记录数范围4—16，HepG2 hap2论文Table 1也为16；原正文“5—10”概述不覆盖全部组装。A549/K562公开文件的记录数或总长度与论文Table 1不同，当前文件实测与论文数值分别保存于02_序列_核对.tsv，未判定差异原因。</p></main></body></html>

@@ -1,0 +1,1465 @@
+{
+  "crossref": {
+    "DOI": "10.1038/s41467-018-04732-5",
+    "title": [
+      "DNA methylation as a mediator of HLA-DRB1*15:01 and a protective variant in multiple sclerosis"
+    ],
+    "author": [
+      {
+        "given": "Lara",
+        "family": "Kular",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yun",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sabrina",
+        "family": "Ruhrmann",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Galina",
+        "family": "Zheleznyakova",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6180-0106",
+        "authenticated-orcid": false,
+        "given": "Francesco",
+        "family": "Marabita",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Gomez-Cabrero",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tojo",
+        "family": "James",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8644-366X",
+        "authenticated-orcid": false,
+        "given": "Ewoud",
+        "family": "Ewing",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Magdalena",
+        "family": "Lindén",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bartosz",
+        "family": "Górnikiewicz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shahin",
+        "family": "Aeinehband",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pernilla",
+        "family": "Stridh",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6134-9404",
+        "authenticated-orcid": false,
+        "given": "Jenny",
+        "family": "Link",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2917-5889",
+        "authenticated-orcid": false,
+        "given": "Till F. M.",
+        "family": "Andlauer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Christiane",
+        "family": "Gasperi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Heinz",
+        "family": "Wiendl",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1231-1928",
+        "authenticated-orcid": false,
+        "given": "Frauke",
+        "family": "Zipp",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ralf",
+        "family": "Gold",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Björn",
+        "family": "Tackenberg",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Frank",
+        "family": "Weber",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bernhard",
+        "family": "Hemmer",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Konstantin",
+        "family": "Strauch",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stefanie",
+        "family": "Heilmann-Heimbach",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Rajesh",
+        "family": "Rawal",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ulf",
+        "family": "Schminke",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Carsten O.",
+        "family": "Schmidt",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5393-2413",
+        "authenticated-orcid": false,
+        "given": "Tim",
+        "family": "Kacprowski",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1530-5811",
+        "authenticated-orcid": false,
+        "given": "Andre",
+        "family": "Franke",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Matthias",
+        "family": "Laudes",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alexander T.",
+        "family": "Dilthey",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Elisabeth G.",
+        "family": "Celius",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Helle B.",
+        "family": "Søndergaard",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jesper",
+        "family": "Tegnér",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hanne F.",
+        "family": "Harbo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Annette B.",
+        "family": "Oturai",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sigurgeir",
+        "family": "Olafsson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1674-9978",
+        "authenticated-orcid": false,
+        "given": "Hannes P.",
+        "family": "Eggertsson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-0756-0767",
+        "authenticated-orcid": false,
+        "given": "Bjarni V.",
+        "family": "Halldorsson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Haukur",
+        "family": "Hjaltason",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Elias",
+        "family": "Olafsson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ingileif",
+        "family": "Jonsdottir",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kari",
+        "family": "Stefansson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tomas",
+        "family": "Olsson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fredrik",
+        "family": "Piehl",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tomas J.",
+        "family": "Ekström",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ingrid",
+        "family": "Kockum",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8364-1991",
+        "authenticated-orcid": false,
+        "given": "Andrew P.",
+        "family": "Feinberg",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Maja",
+        "family": "Jagodic",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Nature Communications"
+    ],
+    "volume": "9",
+    "issue": "1",
+    "page": null,
+    "article-number": "2397",
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2018,
+          6,
+          19
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2018,
+          6,
+          19
+        ]
+      ]
+    },
+    "published-print": null
+  },
+  "europe_pmc": {
+    "doi": "10.1038/s41467-018-04732-5",
+    "id": "29921915",
+    "source": "MED",
+    "pmcid": "PMC6008330",
+    "title": "DNA methylation as a mediator of HLA-DRB1*15:01 and a protective variant in multiple sclerosis.",
+    "pubYear": "2018",
+    "journalInfo": {
+      "issue": "1",
+      "volume": "9",
+      "journalIssueId": 2690598,
+      "dateOfPublication": "2018 Jun",
+      "monthOfPublication": 6,
+      "yearOfPublication": 2018,
+      "journal": {
+        "medlineAbbreviation": "Nat Commun",
+        "title": "Nature communications",
+        "essn": "2041-1723",
+        "issn": "2041-1723",
+        "isoabbreviation": "Nat Commun",
+        "nlmid": "101528555"
+      },
+      "printPublicationDate": "2018-06-01"
+    },
+    "pageInfo": "2397",
+    "firstPublicationDate": "2018-06-19",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Kular L",
+          "lastName": "Kular",
+          "firstName": "Lara",
+          "initials": "L",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-2907-6071"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Liu Y",
+          "lastName": "Liu",
+          "firstName": "Yun",
+          "initials": "Y",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-5753-1265"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Center for Epigenetics, and Departments of Medicine, Biomedical Engineering and Mental Health, Johns Hopkins University, Baltimore, MD, 21205, USA."
+              },
+              {
+                "affiliation": "Key Laboratory of Metabolism and Molecular Medicine, Ministry of Education; Department of Biochemistry and Molecular Biology, Fudan University Shanghai Medical College, 200032, Shanghai, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Ruhrmann S",
+          "lastName": "Ruhrmann",
+          "firstName": "Sabrina",
+          "initials": "S",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0009-0007-4155-2329"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zheleznyakova G",
+          "lastName": "Zheleznyakova",
+          "firstName": "Galina",
+          "initials": "G",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Marabita F",
+          "lastName": "Marabita",
+          "firstName": "Francesco",
+          "initials": "F",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-6180-0106"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Gomez-Cabrero D",
+          "lastName": "Gomez-Cabrero",
+          "firstName": "David",
+          "initials": "D",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-4186-3788"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Unit of Computational Medicine, Department of Medicine, Solna, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "James T",
+          "lastName": "James",
+          "firstName": "Tojo",
+          "initials": "T",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Ewing E",
+          "lastName": "Ewing",
+          "firstName": "Ewoud",
+          "initials": "E",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-8644-366X"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Lindén M",
+          "lastName": "Lindén",
+          "firstName": "Magdalena",
+          "initials": "M",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Górnikiewicz B",
+          "lastName": "Górnikiewicz",
+          "firstName": "Bartosz",
+          "initials": "B",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Aeinehband S",
+          "lastName": "Aeinehband",
+          "firstName": "Shahin",
+          "initials": "S",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Stridh P",
+          "lastName": "Stridh",
+          "firstName": "Pernilla",
+          "initials": "P",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-4855-0039"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Link J",
+          "lastName": "Link",
+          "firstName": "Jenny",
+          "initials": "J",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-6134-9404"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Andlauer TFM",
+          "lastName": "Andlauer",
+          "firstName": "Till F M",
+          "initials": "TFM",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-2917-5889"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Max Planck Institute of Psychiatry, 80804, Munich, Germany."
+              },
+              {
+                "affiliation": "Department of Neurology, Klinikum rechts der Isar, School of Medicine, Technische Universität München, 81675, Munich, Germany."
+              },
+              {
+                "affiliation": "German Competence Network Multiple Sclerosis (KKNMS), Klinikum Rechts der Isar, Technische Universität München, 81675, Munich, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Gasperi C",
+          "lastName": "Gasperi",
+          "firstName": "Christiane",
+          "initials": "C",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-0524-6005"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Neurology, Klinikum rechts der Isar, School of Medicine, Technische Universität München, 81675, Munich, Germany."
+              },
+              {
+                "affiliation": "German Competence Network Multiple Sclerosis (KKNMS), Klinikum Rechts der Isar, Technische Universität München, 81675, Munich, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Wiendl H",
+          "lastName": "Wiendl",
+          "firstName": "Heinz",
+          "initials": "H",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "German Competence Network Multiple Sclerosis (KKNMS), Klinikum Rechts der Isar, Technische Universität München, 81675, Munich, Germany."
+              },
+              {
+                "affiliation": "Department of Neurology with Institute of Translational Neurology, University of Münster, 48149, Münster, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zipp F",
+          "lastName": "Zipp",
+          "firstName": "Frauke",
+          "initials": "F",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-1231-1928"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "German Competence Network Multiple Sclerosis (KKNMS), Klinikum Rechts der Isar, Technische Universität München, 81675, Munich, Germany."
+              },
+              {
+                "affiliation": "Department of Neurology, University Medicine Mainz, Johannes Gutenberg University Mainz, 55122, Mainz, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Gold R",
+          "lastName": "Gold",
+          "firstName": "Ralf",
+          "initials": "R",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "German Competence Network Multiple Sclerosis (KKNMS), Klinikum Rechts der Isar, Technische Universität München, 81675, Munich, Germany."
+              },
+              {
+                "affiliation": "Department of Neurology, St. Josef-Hospital, Ruhr-University Bochum, 44801, Bochum, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Tackenberg B",
+          "lastName": "Tackenberg",
+          "firstName": "Björn",
+          "initials": "B",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "German Competence Network Multiple Sclerosis (KKNMS), Klinikum Rechts der Isar, Technische Universität München, 81675, Munich, Germany."
+              },
+              {
+                "affiliation": "Neuroimmunology Center, Marburg University, 35037, Marburg, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Weber F",
+          "lastName": "Weber",
+          "firstName": "Frank",
+          "initials": "F",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Max Planck Institute of Psychiatry, 80804, Munich, Germany."
+              },
+              {
+                "affiliation": "German Competence Network Multiple Sclerosis (KKNMS), Klinikum Rechts der Isar, Technische Universität München, 81675, Munich, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Hemmer B",
+          "lastName": "Hemmer",
+          "firstName": "Bernhard",
+          "initials": "B",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Neurology, Klinikum rechts der Isar, School of Medicine, Technische Universität München, 81675, Munich, Germany."
+              },
+              {
+                "affiliation": "German Competence Network Multiple Sclerosis (KKNMS), Klinikum Rechts der Isar, Technische Universität München, 81675, Munich, Germany."
+              },
+              {
+                "affiliation": "Munich Cluster for Systems Neurology (SyNergy), 81377, Munich, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Strauch K",
+          "lastName": "Strauch",
+          "firstName": "Konstantin",
+          "initials": "K",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Institute of Genetic Epidemiology, Helmholtz Zentrum München, Neuherberg, Germany and Institute of Medical Informatics, Biometry, and Epidemiology, Chair of Genetic Epidemiology, Ludwig-Maximilians-Universität, 80539, Munich, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Heilmann-Heimbach S",
+          "lastName": "Heilmann-Heimbach",
+          "firstName": "Stefanie",
+          "initials": "S",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Institute of Human Genetics, University Hospital Bonn and Division of Genomics, Life & Brain Research Centre, University of Bonn School of Medicine, 53113, Bonn, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Rawal R",
+          "lastName": "Rawal",
+          "firstName": "Rajesh",
+          "initials": "R",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Institute of Epidemiology and Social Medicine, University of Münster, 48149, Münster, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Schminke U",
+          "lastName": "Schminke",
+          "firstName": "Ulf",
+          "initials": "U",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Neurology, University Medicine Greifswald, 17489, Greifswald, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Schmidt CO",
+          "lastName": "Schmidt",
+          "firstName": "Carsten O",
+          "initials": "CO",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-5266-9396"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Institute for Community Medicine, University Medicine Greifswald, 17489, Greifswald, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Kacprowski T",
+          "lastName": "Kacprowski",
+          "firstName": "Tim",
+          "initials": "T",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-5393-2413"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Interfaculty Institute for Genetics and Functional Genomics, Ernst Moritz Arndt University and University Medicine Greifswald, 17489, Greifswald, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Franke A",
+          "lastName": "Franke",
+          "firstName": "Andre",
+          "initials": "A",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-1530-5811"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Institute of Clinical Molecular Biology, Kiel University, 24105, Kiel, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Laudes M",
+          "lastName": "Laudes",
+          "firstName": "Matthias",
+          "initials": "M",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department I of Internal Medicine, Kiel University, 24105, Kiel, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Dilthey AT",
+          "lastName": "Dilthey",
+          "firstName": "Alexander T",
+          "initials": "AT",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Wellcome Trust Centre for Human Genetics, University of Oxford, Oxford, OX3 7BN, UK."
+              },
+              {
+                "affiliation": "Institute of Medical Microbiology and Hospital Hygiene Heinrich-Heine-University Düsseldorf, 40225, Düsseldorf, Germany."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Celius EG",
+          "lastName": "Celius",
+          "firstName": "Elisabeth G",
+          "initials": "EG",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Neurology, Oslo University Hospital, 0372, Oslo, Norway."
+              },
+              {
+                "affiliation": "Institute of Health and Society, Faculty of Medicine, University of Oslo, 0450, Olso, Norway."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Søndergaard HB",
+          "lastName": "Søndergaard",
+          "firstName": "Helle B",
+          "initials": "HB",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Danish Multiple Sclerosis Center, Department of Neurology, Rigshospitalet, University of Copenhagen, 2100, Copenhagen, Denmark."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Tegnér J",
+          "lastName": "Tegnér",
+          "firstName": "Jesper",
+          "initials": "J",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-9568-5588"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Unit of Computational Medicine, Department of Medicine, Solna, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              },
+              {
+                "affiliation": "Biological and Environmental Sciences and Engineering Division, Computer, Electrical and Mathematical Sciences and Engineering Division, King Abdullah University of Science and Technology, Thuwal, 23955, Saudi Arabia."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Harbo HF",
+          "lastName": "Harbo",
+          "firstName": "Hanne F",
+          "initials": "HF",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Neurology, Oslo University Hospital, 0372, Oslo, Norway."
+              },
+              {
+                "affiliation": "Institute of Clinical Medicine, University of Oslo, 0450, Oslo, Norway."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Oturai AB",
+          "lastName": "Oturai",
+          "firstName": "Annette B",
+          "initials": "AB",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Danish Multiple Sclerosis Center, Department of Neurology, Rigshospitalet, University of Copenhagen, 2100, Copenhagen, Denmark."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Olafsson S",
+          "lastName": "Olafsson",
+          "firstName": "Sigurgeir",
+          "initials": "S",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "deCODE genetics/Amgen Inc, 101, Reykjavik, Iceland."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Eggertsson HP",
+          "lastName": "Eggertsson",
+          "firstName": "Hannes P",
+          "initials": "HP",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-1674-9978"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "deCODE genetics/Amgen Inc, 101, Reykjavik, Iceland."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Halldorsson BV",
+          "lastName": "Halldorsson",
+          "firstName": "Bjarni V",
+          "initials": "BV",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-0756-0767"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "deCODE genetics/Amgen Inc, 101, Reykjavik, Iceland."
+              },
+              {
+                "affiliation": "School of Science and Engineering, Reykjavik University, 101, Reykjavik, Iceland."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Hjaltason H",
+          "lastName": "Hjaltason",
+          "firstName": "Haukur",
+          "initials": "H",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Neurology, Landspitali, The National University of Iceland, 101, Reykjavik, Iceland."
+              },
+              {
+                "affiliation": "Faculty of Medicine, School of Health Sciences, University of Iceland, 101, Reykjavik, Iceland."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Olafsson E",
+          "lastName": "Olafsson",
+          "firstName": "Elias",
+          "initials": "E",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Neurology, Landspitali, The National University of Iceland, 101, Reykjavik, Iceland."
+              },
+              {
+                "affiliation": "Faculty of Medicine, School of Health Sciences, University of Iceland, 101, Reykjavik, Iceland."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Jonsdottir I",
+          "lastName": "Jonsdottir",
+          "firstName": "Ingileif",
+          "initials": "I",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "deCODE genetics/Amgen Inc, 101, Reykjavik, Iceland."
+              },
+              {
+                "affiliation": "Faculty of Medicine, School of Health Sciences, University of Iceland, 101, Reykjavik, Iceland."
+              },
+              {
+                "affiliation": "Department of Immunology, Landspitali, The National University Hospital of Iceland, 101, Reykjavik, Iceland."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Stefansson K",
+          "lastName": "Stefansson",
+          "firstName": "Kari",
+          "initials": "K",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "deCODE genetics/Amgen Inc, 101, Reykjavik, Iceland."
+              },
+              {
+                "affiliation": "Faculty of Medicine, School of Health Sciences, University of Iceland, 101, Reykjavik, Iceland."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Olsson T",
+          "lastName": "Olsson",
+          "firstName": "Tomas",
+          "initials": "T",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-2938-1877"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Piehl F",
+          "lastName": "Piehl",
+          "firstName": "Fredrik",
+          "initials": "F",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-8329-5219"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Ekström TJ",
+          "lastName": "Ekström",
+          "firstName": "Tomas J",
+          "initials": "TJ",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Kockum I",
+          "lastName": "Kockum",
+          "firstName": "Ingrid",
+          "initials": "I",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-0867-4726"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Feinberg AP",
+          "lastName": "Feinberg",
+          "firstName": "Andrew P",
+          "initials": "AP",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-8364-1991"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Center for Epigenetics, and Departments of Medicine, Biomedical Engineering and Mental Health, Johns Hopkins University, Baltimore, MD, 21205, USA. afeinberg@jhu.edu."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Jagodic M",
+          "lastName": "Jagodic",
+          "firstName": "Maja",
+          "initials": "M",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Clinical Neuroscience, Center for Molecular Medicine, Karolinska Institutet, 171 77, Stockholm, Sweden. Maja.Jagodic@ki.se."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1038/s41467-018-04732-5"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6008330"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC6008330?pdf=render"
+        }
+      ]
+    }
+  },
+  "crossref_url": "https://api.crossref.org/works/10.1038/s41467-018-04732-5",
+  "europe_pmc_query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs13046-026-03679-6%22+OR+DOI%3A%2210.1016%2Fj.gendis.2025.101603%22+OR+DOI%3A%2210.1101%2F2025.08.03.668363%22+OR+DOI%3A%2210.1093%2Fbib%2Fbbae247%22+OR+DOI%3A%2210.1038%2Fs41416-024-02712-9%22+OR+DOI%3A%2210.1038%2Fs41698-024-00579-w%22+OR+DOI%3A%2210.1038%2Fs41467-022-35389-w%22+OR+DOI%3A%2210.1038%2Fs41380-019-0588-9%22+OR+DOI%3A%2210.1186%2Fs13148-021-01110-9%22+OR+DOI%3A%2210.1093%2Fnar%2Fgkz134%22+OR+DOI%3A%2210.1016%2Fj.neuroscience.2019.03.023%22+OR+DOI%3A%2210.1176%2Fappi.ajp.2018.17121360%22+OR+DOI%3A%2210.1038%2Fs41467-018-04732-5%22+OR+DOI%3A%2210.1186%2Fs13148-017-0401-z%22+OR+DOI%3A%2210.1186%2Fs13075-017-1276-2%22+OR+DOI%3A%2210.1186%2Fs13072-016-0055-7%22+OR+DOI%3A%2210.1016%2Fj.ajhg.2014.02.011%22+OR+DOI%3A%2210.1038%2Fnbt.2487%22+OR+DOI%3A%2210.1016%2Fj.immuni.2007.09.005%22+OR+DOI%3A%2210.3899%2Fjrheum.191404%22+OR+DOI%3A%2210.1016%2Fj.gendis.2018.01.002%22+OR+DOI%3A%2210.1007%2F978-1-4419-0296-2_13%22+OR+DOI%3A%2210.1093%2Fbioinformatics%2Fbtad055%22&format=json&resultType=core&pageSize=100",
+  "retrieved_date": "2026-09-30",
+  "jats_front_path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2018_NatCommun_MS_HLA_DRB1/04_作者_证据.xml",
+  "jats_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6008330/fullTextXML"
+}

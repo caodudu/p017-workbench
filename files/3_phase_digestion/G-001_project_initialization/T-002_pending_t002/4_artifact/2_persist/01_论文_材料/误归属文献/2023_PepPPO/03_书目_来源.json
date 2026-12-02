@@ -1,0 +1,390 @@
+{
+  "crossref": {
+    "DOI": "10.1093/bioinformatics/btad055",
+    "title": [
+      "Binding peptide generation for MHC Class I proteins with deep reinforcement learning"
+    ],
+    "author": [
+      {
+        "given": "Ziqi",
+        "family": "Chen",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Machine Learning Department, NEC Labs America , Princeton, NJ 08540, USA"
+          },
+          {
+            "name": "Computer Science and Engineering Department, The Ohio State University , Columbus, OH 43210, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Baoyi",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Chemical and Biomolecular Engineering Department, Rice University , Houston, TX 77005, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hongyu",
+        "family": "Guo",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Digital Technologies Research Centre, National Research Council Canada , Ottawa, ON K1A 0R6, Canada"
+          },
+          {
+            "name": "School of Electrical Engineering and Computer Science, University of Ottawa , Ottawa, ON K1N 6N5, Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Prashant",
+        "family": "Emani",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Medicine, Yale University , New Haven, CT 06520, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Trevor",
+        "family": "Clancy",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "NEC OncoImmunity AS, Oslo Cancer Cluster , Oslo 0379, Norway"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chongming",
+        "family": "Jiang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Medicine, Baylor College of Medicine , Houston, TX 06520, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mark",
+        "family": "Gerstein",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Medicine, Yale University , New Haven, CT 06520, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6842-1165",
+        "authenticated-orcid": false,
+        "given": "Xia",
+        "family": "Ning",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Computer Science and Engineering Department, The Ohio State University , Columbus, OH 43210, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5002-3417",
+        "authenticated-orcid": false,
+        "given": "Chao",
+        "family": "Cheng",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Medicine, Baylor College of Medicine , Houston, TX 06520, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Martin Renqiang",
+        "family": "Min",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Machine Learning Department, NEC Labs America , Princeton, NJ 08540, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Bioinformatics"
+    ],
+    "volume": "39",
+    "issue": "2",
+    "page": null,
+    "article-number": "btad055",
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          24
+        ]
+      ]
+    }
+  },
+  "europe_pmc": {
+    "doi": "10.1093/bioinformatics/btad055",
+    "id": "36692135",
+    "source": "MED",
+    "title": "Binding peptide generation for MHC Class I proteins with deep reinforcement learning.",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Chen Z",
+          "lastName": "Chen",
+          "firstName": "Ziqi",
+          "initials": "Z",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0009-0007-4778-8826"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Machine Learning Department, NEC Labs America, Princeton, NJ 08540, USA."
+              },
+              {
+                "affiliation": "Computer Science and Engineering Department, The Ohio State University, Columbus, OH 43210, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zhang B",
+          "lastName": "Zhang",
+          "firstName": "Baoyi",
+          "initials": "B",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Chemical and Biomolecular Engineering Department, Rice University, Houston, TX 77005, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Guo H",
+          "lastName": "Guo",
+          "firstName": "Hongyu",
+          "initials": "H",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-7663-2421"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Digital Technologies Research Centre, National Research Council Canada, Ottawa, ON K1A 0R6, Canada."
+              },
+              {
+                "affiliation": "School of Electrical Engineering and Computer Science, University of Ottawa, Ottawa, ON K1N 6N5, Canada."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Emani P",
+          "lastName": "Emani",
+          "firstName": "Prashant",
+          "initials": "P",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "School of Medicine, Yale University, New Haven, CT 06520, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Clancy T",
+          "lastName": "Clancy",
+          "firstName": "Trevor",
+          "initials": "T",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-9896-0613"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "NEC OncoImmunity AS, Oslo Cancer Cluster, Oslo 0379, Norway."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Jiang C",
+          "lastName": "Jiang",
+          "firstName": "Chongming",
+          "initials": "C",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-2566-3313"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Baylor College of Medicine, Houston, TX 06520, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Gerstein M",
+          "lastName": "Gerstein",
+          "firstName": "Mark",
+          "initials": "M",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "School of Medicine, Yale University, New Haven, CT 06520, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Ning X",
+          "lastName": "Ning",
+          "firstName": "Xia",
+          "initials": "X",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-6842-1165"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Computer Science and Engineering Department, The Ohio State University, Columbus, OH 43210, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Cheng C",
+          "lastName": "Cheng",
+          "firstName": "Chao",
+          "initials": "C",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-5002-3417"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Medicine, Baylor College of Medicine, Houston, TX 06520, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Min MR",
+          "lastName": "Min",
+          "firstName": "Martin Renqiang",
+          "initials": "MR",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-8563-6133"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Machine Learning Department, NEC Labs America, Princeton, NJ 08540, USA."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "pubYear": "2023",
+    "journalInfo": {
+      "issue": "2",
+      "volume": "39",
+      "journalIssueId": 3500856,
+      "dateOfPublication": "2023 Feb",
+      "monthOfPublication": 2,
+      "yearOfPublication": 2023,
+      "journal": {
+        "medlineAbbreviation": "Bioinformatics",
+        "title": "Bioinformatics (Oxford, England)",
+        "essn": "1367-4811",
+        "issn": "1367-4803",
+        "isoabbreviation": "Bioinformatics",
+        "nlmid": "9808944"
+      },
+      "printPublicationDate": "2023-02-01"
+    }
+  },
+  "retrieved_date": "2026-09-30"
+}

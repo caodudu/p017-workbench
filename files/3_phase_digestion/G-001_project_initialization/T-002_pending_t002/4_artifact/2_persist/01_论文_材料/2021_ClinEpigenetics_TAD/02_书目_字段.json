@@ -1,0 +1,65 @@
+{
+  "archive_id": "2021_ClinEpigenetics_TAD",
+  "title": "Altered DNA methylation pattern reveals epigenetic regulation of Hox genes in thoracic aortic dissection and serves as a biomarker in disease diagnosis",
+  "authors": [
+    "Peiru Liu",
+    "Jing Zhang",
+    "Duo Du",
+    "Dandan Zhang",
+    "Zelin Jin",
+    "Wenqing Qiu",
+    "Xiushi Zhou",
+    "Shulong Dong",
+    "Mengyu Zhou",
+    "Heyu Zhao",
+    "Wei Zhang",
+    "Jiakang Ma",
+    "Shaoyang Sun",
+    "Weiguo Fu",
+    "Yun Liu",
+    "Lixin Wang"
+  ],
+  "journal_or_book": "Clinical Epigenetics",
+  "publication_year": "2021",
+  "volume": "13",
+  "issue": "1",
+  "pages_or_article_number": "124",
+  "doi": "10.1186/s13148-021-01110-9",
+  "pmid": "34103071",
+  "pmcid": "PMC8186232",
+  "liu_role": "共同通讯作者",
+  "liu_role_evidence": "JATS Yun Liu关联_fncrsp93pmc__；PDF第1页通信作者列Weiguo Fu、Yun Liu与Lixin Wang。",
+  "subject_terms_from_title": "胸主动脉夹层；DNA甲基化；Hox基因；诊断标志物",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2021_ClinEpigenetics_TAD/01_论文_原文.pdf",
+      "sha256": "dfe63529ad589a915d7aa31c1f2e96066bf755403e5adefae69166348cd26e3d",
+      "pages": 13,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2021_2021_ClinEpigenetics_TAD.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2021_ClinEpigenetics_TAD",
+    "year": 2021,
+    "title": "Altered DNA methylation pattern reveals epigenetic regulation of Hox genes in thoracic aortic dissection and serves as a biomarker in disease diagnosis",
+    "doi": "10.1186/s13148-021-01110-9",
+    "role": "Co-corresponding author; lab page marks Yun Liu*",
+    "source": "Lab page #26",
+    "status": "exists",
+    "file": "2021_2021_ClinEpigenetics_TAD.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1186/s13148-021-01110-9",
+    "europe_pmc": "https://europepmc.org/article/MED/34103071"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": "2021-06-08",
+    "crossref_print": "2021-12",
+    "europe_pmc_first_publication": "2021-06-08"
+  },
+  "download_attempts": []
+}

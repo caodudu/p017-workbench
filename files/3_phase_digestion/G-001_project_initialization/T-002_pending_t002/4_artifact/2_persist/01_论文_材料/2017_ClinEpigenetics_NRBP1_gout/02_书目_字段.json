@@ -1,0 +1,55 @@
+{
+  "archive_id": "2017_ClinEpigenetics_NRBP1_gout",
+  "title": "DNA hypomethylation of a transcription factor binding site within the promoter of a gout risk gene NRBP1 upregulates its expression by inhibition of TFAP2A binding",
+  "authors": [
+    "Zaihua Zhu",
+    "Weida Meng",
+    "Peiru Liu",
+    "Xiaoxia Zhu",
+    "Yun Liu",
+    "Hejian Zou"
+  ],
+  "journal_or_book": "Clinical Epigenetics",
+  "publication_year": "2017",
+  "volume": "9",
+  "issue": "1",
+  "pages_or_article_number": "99",
+  "doi": "10.1186/s13148-017-0401-z",
+  "pmid": "28932319",
+  "pmcid": "PMC5603049",
+  "liu_role": "共同通讯作者",
+  "liu_role_evidence": "JATS Yun Liu作者节点corresp=yes；PDF第1页Yun Liu与Hejian Zou均有星号。",
+  "subject_terms_from_title": "痛风；NRBP1；启动子低甲基化；TFAP2A结合",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2017_ClinEpigenetics_NRBP1_gout/01_论文_原文.pdf",
+      "sha256": "ffda8b4ecee84d088a6fd0a0b66d7acc7279dfe7fbcf55a0b7175be0ed095c48",
+      "pages": 9,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2017_2017_ClinEpigenetics_NRBP1_gout.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2017_ClinEpigenetics_NRBP1_gout",
+    "year": 2017,
+    "title": "DNA hypomethylation of a transcription factor binding site within the promoter of a gout risk gene NRBP1 upregulates its expression by inhibition of TFAP2A binding",
+    "doi": "10.1186/s13148-017-0401-z",
+    "role": "Co-corresponding author; lab page marks Liu Y*",
+    "source": "Lab page #11",
+    "status": "exists",
+    "file": "2017_2017_ClinEpigenetics_NRBP1_gout.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1186/s13148-017-0401-z",
+    "europe_pmc": "https://europepmc.org/article/MED/28932319"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": "2017-09-15",
+    "crossref_print": "2017-12",
+    "europe_pmc_first_publication": "2017-09-15"
+  },
+  "download_attempts": []
+}

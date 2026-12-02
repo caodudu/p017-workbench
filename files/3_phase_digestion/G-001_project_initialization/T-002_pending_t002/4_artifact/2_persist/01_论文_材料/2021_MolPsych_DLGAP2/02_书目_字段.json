@@ -1,0 +1,73 @@
+{
+  "archive_id": "2021_MolPsych_DLGAP2",
+  "title": "Genotype-dependent epigenetic regulation of DLGAP2 in alcohol use and dependence",
+  "authors": [
+    "Weida Meng",
+    "Louise K Sjöholm",
+    "Olga Kononenko",
+    "Nicole Tay",
+    "Dandan Zhang",
+    "Daniil Sarkisyan",
+    "Jennifer R Geske",
+    "Alex Ing",
+    "Wenqing Qiu",
+    "Hiroyuki Watanabe",
+    "Radwa Almamoun",
+    "Helge Frieling",
+    "Stefan Bleich",
+    "Donghong Cui",
+    "Joanna M Biernacka",
+    "R Dayne Mayfield",
+    "Yongjun Dang",
+    "Victor M Karpyak",
+    "Gunter Schumann",
+    "IMAGEN Consortium",
+    "Georgy Bakalkin",
+    "Tomas J Ekström",
+    "Joelle Rüegg",
+    "Yun Liu"
+  ],
+  "journal_or_book": "Molecular Psychiatry",
+  "publication_year": "2021",
+  "volume": "26",
+  "issue": "8",
+  "pages_or_article_number": "4367-4382",
+  "doi": "10.1038/s41380-019-0588-9",
+  "pmid": "31745236",
+  "pmcid": null,
+  "liu_role": "共同通讯作者；同等贡献作者之一",
+  "liu_role_evidence": "PDF第1页通讯名单列Tomas J. Ekström与Yun Liu；同等贡献名单同时包含首位与末位作者，共10人。不将该混合名单直接标成共同第一作者。",
+  "subject_terms_from_title": "DLGAP2；基因型依赖表观调控；酒精使用及依赖",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2021_MolPsych_DLGAP2/01_论文_原文.pdf",
+      "sha256": "3cb2e7a71f744d89f77e63cd1a5bde8e20e5e3c5462f33b35ec5bf748b067956",
+      "pages": 16,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2021_2021_MolPsych_DLGAP2.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2021_MolPsych_DLGAP2",
+    "year": 2021,
+    "title": "Genotype-dependent epigenetic regulation of DLGAP2 in alcohol use and dependence",
+    "doi": "10.1038/s41380-019-0588-9",
+    "role": "Co-first and co-corresponding author; lab page marks Liu Y#,*",
+    "source": "Lab page #27",
+    "status": "exists",
+    "file": "2021_2021_MolPsych_DLGAP2.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1038/s41380-019-0588-9",
+    "europe_pmc": "https://europepmc.org/article/MED/31745236"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": "2019-11-19",
+    "crossref_print": "2021-08",
+    "europe_pmc_first_publication": "2019-11-19"
+  },
+  "download_attempts": []
+}

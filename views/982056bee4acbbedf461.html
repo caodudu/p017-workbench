@@ -1,0 +1,165 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>04_Fiber_核对</title><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style><style id="workbench-reading-adapter">img,video{max-width:100%;height:auto} @media(max-width:640px){html{max-width:100vw;overflow-x:hidden}body{max-width:100vw}main{min-width:0!important;max-width:100%!important;padding-left:16px!important;padding-right:16px!important}table{max-width:100%;display:block;overflow:auto}pre{max-width:100%;overflow:auto}input,select,textarea{max-width:100%;font-size:16px!important}.filters{gap:10px!important}.filters label{max-width:100%}h1{font-size:25px!important}.layout{grid-template-columns:1fr!important}.sidebar{max-width:100vw}}
+#wiki-edit,.edit-launch{display:none!important}.local-reference{color:#697784;text-decoration:underline dotted;cursor:help}</style></head><body><main><h1>Fiber核对</h1>
+<p>2026-10-14。P-017 / G-006 / T-014。当前范围：Fiber-seq研究如何进行AlphaGenome单倍型比较，HLA/MHC实验到底验证到哪一层，以及与课题组单倍型积累的差别。本文为定向方法核对，未开展模型运行或生物学复现。</p>
+<h2>来源版本</h2>
+<p>研究DOI为10.1101/2024.06.14.599122。前轮取得的是2025-06-02的v2完整XML；本轮讨论AlphaGenome和质粒实验采用2026-05-08的v3可见正文、Methods和补充图注。v3完整PDF/XML仍未取得，不把v2补写成v3。</p>
+<p>另取得作者2026-05-27发布的10页FIRE方法说明PDF。正文图表代码仓库mrvollger/fire-figures的main分支固定到commit <code>01e9345dd15ef9e203b8f7e816b441e3627995f8</code>，48个代码/说明文件逐个与Git blob校验相符，全文搜索AlphaGenome、predict_sequence、rs9271894、plasmid均没有命中。此结论仅覆盖已核对的main版本，不能推定作者从未编写相应代码。分支/标签API请求受到速率限制，本轮没有完整检查其他分支。</p>
+<p>作者UCSC数据仓库README写有“Cell, in press”；本轮没有取得对应正式期刊全文或发表DOI，不将该表述升级为已核对的正式发表事实。此前报告记录的是bioRxiv版本API状态。</p>
+<h2>两类预测</h2>
+<p>Fiber-seq先对实际染色质施加Hia5甲基转移酶，在可接近的DNA上添加m6A标记，再通过PacBio长读段同时读取DNA序列和标记模式。这里的m6A是DNA实验标记。单条读段对应一条染色质分子，不等同于一个带细胞条形码的单细胞。</p>
+<p>FIRE根据已测量的m6A模式、片段及局部特征识别单分子候选调控元件；方法说明明确其分类特征不依赖底层DNA序列或基因组位置。随后把分子比对、分相、按位点聚合，形成单倍型实测可及性。AlphaGenome的输入才是DNA序列，输出为预测DNase信号。两个模型的任务和证据来源必须分别理解。<a href="https://doi.org/10.5281/zenodo.20415765">作者方法说明</a>，p.3特征、p.9 percent actuation；<a href="https://github.com/fiberseq/FIRE">FIRE仓库</a></p>
+<p>因此，FIRE中出现“预测”不表示整篇研究只在计算机内模拟染色质。FIRE判定来自实测分子标记；AlphaGenome判定来自序列功能模型。</p>
+<h2>已知流程</h2>
+<p>按本轮来源锚点记录：F001为v3 AlphaGenome结果段，F002为Fig. S13图注，F003为分相Methods，F004为作者方法说明p.9。完整定位与来源文件见05_Fiber_来源/01_来源_定位.json。</p>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>原文可以核对的实施</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>识别序列差异</td>
+<td>DeepVariant v1.5.0调用SNV/indel，pbsv调用SV</td>
+<td>F003</td>
+</tr>
+<tr>
+<td>读段分相</td>
+<td>HiPhase形成相位块；有父母短读段时使用meryl k=31及trio信息归属父源/母源</td>
+<td>F003</td>
+</tr>
+<tr>
+<td>实测可及性</td>
+<td>每个位点具有FIRE元件的读段数除以覆盖该位点的读段数，即percent actuation</td>
+<td>F004</td>
+</tr>
+<tr>
+<td>识别HSCA</td>
+<td>两条单倍型各至少10条Fiber-seq读段；比较有/无FIRE元件的计数，Fisher双侧检验并作BH校正</td>
+<td>v3 Methods：Haplotype-selective peaks</td>
+</tr>
+<tr>
+<td>模型对照样本</td>
+<td>GM12878；比较HSCA-withVar和HSCA-noVar元件</td>
+<td>F001</td>
+</tr>
+<tr>
+<td>模型读出</td>
+<td>AlphaGenome预测的DNase单倍型差异，与FIRE实测可及性单倍型差异比较</td>
+<td>F001、F002</td>
+</tr>
+<tr>
+<td>比较统计</td>
+<td>Pearson相关、方向一致性；非印记集合中按有无变异及变异数量分层</td>
+<td>F002</td>
+</tr>
+</tbody>
+</table>
+<p>可明确描述的计算对象是：实测差异ΔA=A(hap1)−A(hap2)，预测差异ΔD=D(hap1)−D(hap2)，再比较两者。DNase与FIRE具有不同单位，相关性或方向一致性不等于预测出了准确的绝对开放比例。</p>
+<p>作者报告withVar集合R=0.69、方向一致率90.6%。Fig. S13图注注明：展示时把展示横轴限制到[-0.5,0.5]，相关和回归使用未截断数据；方向统计排除FIRE差异为零的峰；主要比较排除印记位点。这里是筛选后的GM12878元件比较，没有HLA单独性能统计。<a href="https://www.biorxiv.org/content/10.1101/2024.06.14.599122v3.full">v3结果及Fig. S13</a></p>
+<p>withVar/noVar按所评估元件内有无异质变异区分。noVar不能解释为整个1 Mb模型窗口、相位块或单倍型都没有差异。模型在noVar集合差异很小，结合跨组织差异等证据支持作者的表观突变解释；单凭模型不响应不能排除远端顺式因素或模型失效。</p>
+<h2>输入缺口</h2>
+<p>对“具体怎么把单倍型序列用于AlphaGenome”，目前只能确认他们进行了两个单倍型的预测差异比较。以下实施细节未能从已取得来源确认：</p>
+<table>
+<thead>
+<tr>
+<th>具体字段</th>
+<th>本轮核对结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GM12878输入来源</td>
+<td>未说明直接使用de novo FASTA、GRCh38加分相VCF构建consensus，或其他序列来源</td>
+</tr>
+<tr>
+<td>实际输入和调用</td>
+<td>未取得predict_sequence/predict_variant调用、模型版本、窗口长度和取序列规则</td>
+</tr>
+<tr>
+<td>纳入的变异</td>
+<td>图注明确分析集合按SNV/SV数量分层；这不证明模型输入实际重建了全部SV或indel</td>
+</tr>
+<tr>
+<td>indel/SV坐标</td>
+<td>未取得双单倍型坐标对应、输出重新对应和缺口处理实现</td>
+</tr>
+<tr>
+<td>DNase轨道与聚合</td>
+<td>未取得具体轨道ID、相应ontology、峰内或窗口内聚合与归一化公式</td>
+</tr>
+<tr>
+<td>重复性</td>
+<td>没有取得Fig. S13原始预测表、完整评分脚本、模型输出或独立复算结果</td>
+</tr>
+</tbody>
+</table>
+<p>FIRE方法说明没有出现AlphaGenome，也没有补足以上字段。不能把官方通常推荐的1 Mb窗口、GM12878 DNase轨道或常见consensus流程写成作者已经采用的方法。</p>
+<p>COLO829BL在论文中有Verkko组装，ST001肝/肺供者有hifiasm组装；这些组装的明确用途是把同一供者不同细胞/组织的Fiber-seq分到一致的两条单倍型。它们与GM12878 AlphaGenome比较属于不同分析对象。文章同时具有组装和AlphaGenome结果，不能由此证明预测输入直接来自这些组装。</p>
+<p>上一轮“真实单倍型序列用于模型比较”的解释须保留这层限制：比较已经报告，完整FASTA直接输入及其构建方式尚未核实。这是对方法可确认程度的收窄，前轮原始记录保留。</p>
+<h2>HLA验证</h2>
+<h3>天然差异</h3>
+<p>研究在淋巴母细胞、活化CD8+ T细胞、成纤维细胞和甲状腺样本中比较单倍型染色质。HLA区域的单倍型选择性可及性在免疫细胞中富集，并具有细胞背景差异。这证明所测样本存在HLA区域染色质差异，不直接证明HLA表达或呈递差异。</p>
+<p>HLA-DQA1上游rs9271894案例把大量连锁变异进一步定位到一个E-box及相邻CCAAT-box的足迹差异。图注包含三个供者约30倍覆盖的CD8+ T细胞HLA-DQA1/HLA-DQB1区域比较，以及一个供者两条单倍型的分子占据比例。这提供了天然序列背景下的位点关联与足迹证据；因子身份仅凭足迹与motif不能完全确定。<a href="https://www.biorxiv.org/content/10.1101/2024.06.14.599122v3.full">v3 HLA结果、Fig. 4及Discussion</a></p>
+<h3>构建实验</h3>
+<p>v3新增四种质粒：H2_ref、H1_wild、1_edit及3_edit。Methods描述合成相应序列、Gibson组装到pEF-GFP骨架，并把等摩尔混合质粒转入HEK293T，48小时后做plasmid Fiber-seq。读出是质粒上的DNA足迹与核小体占据，不能因骨架含GFP而将实验称为已完成HLA表达报告测定。</p>
+<p>Fig. S12B—D比较H2_ref与其他三种构建。包含C&gt;T E-box变异的构建在启动子附近表现出较高核小体占据，H1_wild、1_edit和3_edit之间近似相同；这增强了rs9271894对局部染色质改变的实验支持。数据在3 kb区域展示，分析按每读段核小体数匹配抽样，并校正H1_wild相对于其他构建的3 bp缺失。确切构建序列和全部改动需依补充表核对，本轮没有取得该表，不补写3_edit的三个具体碱基。<a href="https://www.biorxiv.org/content/10.1101/2024.06.14.599122v3.full">v3 Methods：Plasmid construction、Cell culture and transfection、Differential nucleosome occupancy analysis；Fig. S12</a></p>
+<p>质粒比较有控制序列变化的价值，但HEK293T和游离质粒环境与原代CD8+ T细胞的内源染色体环境不同。本轮核对没有发现该位点的内源CRISPR替换、HLA-DQA1 RNA定量、表面HLA定量、肽呈递或TCR响应实验。Discussion也明确保留对免疫细胞功能影响的未知。</p>
+<p>HLA-DQA1质粒结果与GM12878 AlphaGenome Fig. S13是两条证据线。本轮未发现作者报告AlphaGenome对该位点实验结果的单独预测和命中验证，不能把二者自动接为“模型预测HLA变异并经实验成功验证”。</p>
+<h2>资产差别</h2>
+<p>对课题组2023、2025论文与公开组装采用前轮取得的完整原文；本轮对公开FASTA增加文件内容核对，结果记录于4_artifact/5_table/02_序列_核对.tsv。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>Fiber-seq研究</th>
+<th>课题组已有MHC组装积累</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主要材料</td>
+<td>实测长分子染色质、序列变异、分相结果，部分供者另有全基因组组装</td>
+<td>CRISPR靶向富集、HiFi/linked-read及MHC区域分相组装</td>
+</tr>
+<tr>
+<td>直接确定的对象</td>
+<td>同一分子上的DNA身份和开放/占据模式</td>
+<td>两条序列的变异组合、结构差异及区域剂量</td>
+</tr>
+<tr>
+<td>区域覆盖</td>
+<td>全基因组染色质；MHC为重点区域；组装样本与模型比较样本须分开</td>
+<td>约4.1—4.7 Mb MHC区域，公开9条组装</td>
+</tr>
+<tr>
+<td>功能标签</td>
+<td>有匹配样本的FIRE开放比例、TF足迹及部分构建比较</td>
+<td>两篇组装论文不等于已具有同批次Fiber-seq、等位特异RNA或ATAC标签；本项目额外材料仍未知</td>
+</tr>
+<tr>
+<td>HLA实验</td>
+<td>天然单倍型足迹；HLA-DQA1位点质粒核小体比较</td>
+<td>组装质量、变异结构、HLA分型、区域非整倍体等实测</td>
+</tr>
+<tr>
+<td>模型验证</td>
+<td>GM12878预测/实测染色质差异；HLA专门性能未报告，输入实现未核实</td>
+<td>尚无本任务的模型预测或匹配功能验证结果</td>
+</tr>
+<tr>
+<td>连续性和剂量</td>
+<td>具体取序列方法未知；COLO829BL组装用于一致分相</td>
+<td>每条有多个contig，当前公开FASTA与论文表格部分不一致；肿瘤细胞系有不同单倍型剂量；不直接等同于普通二倍体的等量两条序列</td>
+</tr>
+</tbody>
+</table>
+<p>本轮实读公开9份FASTA，逐文件与固定仓库树的Git blob散列一致。当前记录数依次为：A549两条5/7，HeLa一条6，HepG2两条9/16，K562两条11/4，U2OS两条9/9；总长度约4.09—4.60 Mb。全部记录均无N字符，这不证明记录间的连接或缺失区段已知。</p>
+<p>2025论文正文概述每条5—10个contig，但Table 1的HepG2 hap2为16。本轮还发现A549两个单倍型与K562两个单倍型的公开FASTA记录数或总长度与Table 1不同。未查明是发布版本调整、筛选规则还是组装更新，不认定任一版本错误。统计表保留两组值及差额，不能把当前仓库当成论文Table 1的完全相同输入。</p>
+<p>课题组已经有对高多态MHC序列、结构及连锁背景的直接刻画。Fiber-seq研究增加的核心证据是“哪条单倍型上的哪些分子真的呈现何种染色质状态”，并对某个候选位点做构建比较。两者的差别集中在功能测量和验证层次，不能解释为课题组序列资产没有价值，也不能解释为拥有组装就已经拥有功能结论。</p>
+<p>论文Data availability还列有K562 Fiber-seq公开测序记录SRX20077598、SRX20077599、SRX20077600，与课题组细胞系名称重叠。这只确认存在同名细胞系的公开Fiber-seq数据。本轮没有下载其BAM或核对培养批次、MHC基因型与课题组组装是否一致，也没有证据显示作者对K562做了上述AlphaGenome比较。</p>
+<h2>核对边界</h2>
+<p>作者方法说明PDF已经完整提取，并视觉检查p.9开放比例公式；作者代码快照通过Git blob校验。v3正文、Methods和图注使用出版平台可见检索记录核对，没有取得完整PDF/XML、补充表4或Fig. S13预测数据。部分检索结果中的Fig. 4正文与图注面板编号存在不一致，因此本文保留“Fig. 4区域/足迹”和“Fig. S12/S13”定位，不借用旧版编号把新增实验错误归入旧图。</p>
+<p>本轮能够确认实测与模型比较的对象、HLA实验读出及资产层次差别；AlphaGenome输入构建、调用参数和聚合实现仍属于明确的未核实细节。</p></main></body></html>

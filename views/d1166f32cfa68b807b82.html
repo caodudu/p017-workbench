@@ -1,0 +1,43 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>04_项目_纪律</title><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style><style id="workbench-reading-adapter">img,video{max-width:100%;height:auto} @media(max-width:640px){html{max-width:100vw;overflow-x:hidden}body{max-width:100vw}main{min-width:0!important;max-width:100%!important;padding-left:16px!important;padding-right:16px!important}table{max-width:100%;display:block;overflow:auto}pre{max-width:100%;overflow:auto}input,select,textarea{max-width:100%;font-size:16px!important}.filters{gap:10px!important}.filters label{max-width:100%}h1{font-size:25px!important}.layout{grid-template-columns:1fr!important}.sidebar{max-width:100vw}}
+#wiki-edit,.edit-launch{display:none!important}.local-reference{color:#697784;text-decoration:underline dotted;cursor:help}</style></head><body><main><h1>项目纪律</h1>
+<p>制定日期：2026-09-30。适用于 P-017 全部任务、讨论、文档与代码。依据本人当前明确要求及此前确认的项目工作边界制定；任务开始前应阅读并遵守。</p>
+<h2>语言规范</h2>
+<ol>
+<li>禁止使用“不是……而是……”这类对比句式。没有要求对比时，不得虚构对立对象进行批评。</li>
+<li>方案必须一步到位。不允许拆成“第一版先怎样，再观察后怎样”，也不允许无依据地列出稳妥和激进等多个方案。</li>
+<li>搜索到不相关的内容不得列举，只保留满足要求的内容。</li>
+<li>回答禁止总结和总起，不使用“一句话总结”“下面详细拆开”等套话。</li>
+<li>用词必须使用两个字及以上的完整形式，禁止单字缩写，禁止生造名词。</li>
+<li>禁止使用“落地”“钉死”“对齐”“栈”等黑话，使用普通人能够理解的常用词。</li>
+</ol>
+<h2>行为规范</h2>
+<ol>
+<li>除非显式要求，禁止使用 <code>try-except</code> 进行 <code>import</code>；需要的库直接导入。</li>
+<li>严禁作弊。没有完全按照用户要求完成的内容，必须如实报告。</li>
+<li>不得习惯性回答“你说的对”。对用户要求不理解或者存在歧义时，直接反问；发现错误时，直接指出。</li>
+<li>代码必须快速失败，错误发生时立即报错终止，不捕获错误，不降低要求或绕过错误继续运行。</li>
+<li>禁止使用 <code>mock</code> 或欺骗手段通过测试。发现错误必须彻底修正，不保留错误实现。</li>
+<li>功能必须实际实现、运行、测试，并根据结果修正，直到真正运行通过；不允许初步实现后交给用户自行测试。</li>
+<li>禁止使用 ASCII 艺术画图；需要图示时使用 Mermaid。</li>
+<li>文件标题尽量紧凑，最多两个单词；文件命名采用类似 <code>03_xx_xx</code> 的结构。</li>
+<li>用户以疑问句结尾时，该句话就是问题，必须作为问题回答。</li>
+</ol>
+<h2>任务边界</h2>
+<ol>
+<li>用户当前明确指定的动作、对象、格式和材料界定当前任务。远期目标只提供背景，不授权自行制定全部研究路径、创建后续任务或预先设计最终交付。</li>
+<li>当前资产必须真实、可用、可核对。翻译忠实对应原文；整理保留结构与来源；提取限定可定位的信息；分析区分事实、检查结果、假设与未知；开发实现已知行为与价值点。</li>
+<li>“方案一步到位”要求完整处理当前明确范围；不得用分期方案推迟当前应完成的内容。用户逐次指定材料和中间目标的工作方式继续有效，不据此扩大任务范围。</li>
+<li>未知保持为未知，或者通过当前授权范围内的调查与验证减少。不用摘要、通用模板、空接口、TODO或未经验证的假设替代实际产物。</li>
+<li>完成声明须与任务对象一致。基本运行检查不能证明功能完成；输入缺失、权限受限或事实无法核验时，准确报告具体缺口与实际完成部分。</li>
+<li>发现错误时保留用户要求与已证实信息，修正具体错误，不降低验收要求。科研事实的更正保留必要变更记录；错误代码必须修正，不能继续用于运行或测试。</li>
+<li>读取个人背景不授权复制完整个人档案。项目只保留研究必要的信息，不保存无关姓名、联系方式、身份编号、人事、待遇或生活资料；外部材料默认只读引用。</li>
+<li>当前资产完成后停止，下一步由用户指定。P-017具体研究主题尚未决定，不提前确定课题或研究方案。</li>
+</ol>
+<h2>项目入口</h2>
+<ul>
+<li>当前项目未发现 <code>AGENTS.md</code>。本纪律保存在 T-001 的第四份持久文档，并由现有项目规则文件引用。</li>
+<li>知识学习任务还须阅读<a href="/p017-workbench/views/9b4848517df1f560ae86.html">认知习惯</a>。</li>
+<li>本文不要求重命名此前已登记的文件；新增文件遵循本轮标题与命名要求。</li>
+</ul>
+<h2>制定依据</h2>
+<p>语言规范与行为规范逐项来自 P-017 当前对话中2026-09-30的明确指令；任务边界来自本人已提供的渐进式资产工作纪律及本项目此前确认的资料使用要求。后续修改须记录本人给出的具体更正。</p></main></body></html>

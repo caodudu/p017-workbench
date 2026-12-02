@@ -1,0 +1,164 @@
+{
+  "crossref": {
+    "DOI": "10.1007/978-1-4419-0296-2_13",
+    "title": [
+      "Temporal and Spatial Regulation of V(D)J Recombination: Interactions of Extrinsic Factors with the RAG Complex"
+    ],
+    "author": [
+      {
+        "given": "Yun",
+        "family": "Liu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Li",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stephen",
+        "family": "Desiderio",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Advances in Experimental Medicine and Biology",
+      "V(D)J Recombination"
+    ],
+    "volume": null,
+    "issue": null,
+    "page": "157-165",
+    "article-number": null,
+    "type": "book-chapter",
+    "published": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "published-online": null,
+    "published-print": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    }
+  },
+  "europe_pmc": {
+    "doi": "10.1007/978-1-4419-0296-2_13",
+    "id": "19731809",
+    "source": "MED",
+    "pmcid": "PMC2875152",
+    "title": "Temporal and spatial regulation of V(D)J recombination: interactions of extrinsic factors with the RAG complex.",
+    "pubYear": "2009",
+    "journalInfo": {
+      "volume": "650",
+      "journalIssueId": 1648509,
+      "dateOfPublication": "2009 ",
+      "monthOfPublication": 0,
+      "yearOfPublication": 2009,
+      "journal": {
+        "medlineAbbreviation": "Adv Exp Med Biol",
+        "title": "Advances in experimental medicine and biology",
+        "essn": "2214-8019",
+        "issn": "0065-2598",
+        "isoabbreviation": "Adv Exp Med Biol",
+        "nlmid": "0121103"
+      },
+      "printPublicationDate": "2009-01-01"
+    },
+    "pageInfo": "157-165",
+    "firstPublicationDate": "2009-01-01",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Liu Y",
+          "lastName": "Liu",
+          "firstName": "Yun",
+          "initials": "Y",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-5753-1265"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Molecular Biology and Genetics, Institute for Cell Engineering, The Johns Hopkins University School of Medicine, Baltimore, Maryland 21205, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zhang L",
+          "lastName": "Zhang",
+          "firstName": "Li",
+          "initials": "L"
+        },
+        {
+          "fullName": "Desiderio S",
+          "lastName": "Desiderio",
+          "firstName": "Stephen",
+          "initials": "S"
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1007/978-1-4419-0296-2_13"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC2875152"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC2875152?pdf=render"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1007/978-1-4419-0296-2_13"
+        }
+      ]
+    }
+  },
+  "crossref_url": "https://api.crossref.org/works/10.1007/978-1-4419-0296-2_13",
+  "europe_pmc_query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs13046-026-03679-6%22+OR+DOI%3A%2210.1016%2Fj.gendis.2025.101603%22+OR+DOI%3A%2210.1101%2F2025.08.03.668363%22+OR+DOI%3A%2210.1093%2Fbib%2Fbbae247%22+OR+DOI%3A%2210.1038%2Fs41416-024-02712-9%22+OR+DOI%3A%2210.1038%2Fs41698-024-00579-w%22+OR+DOI%3A%2210.1038%2Fs41467-022-35389-w%22+OR+DOI%3A%2210.1038%2Fs41380-019-0588-9%22+OR+DOI%3A%2210.1186%2Fs13148-021-01110-9%22+OR+DOI%3A%2210.1093%2Fnar%2Fgkz134%22+OR+DOI%3A%2210.1016%2Fj.neuroscience.2019.03.023%22+OR+DOI%3A%2210.1176%2Fappi.ajp.2018.17121360%22+OR+DOI%3A%2210.1038%2Fs41467-018-04732-5%22+OR+DOI%3A%2210.1186%2Fs13148-017-0401-z%22+OR+DOI%3A%2210.1186%2Fs13075-017-1276-2%22+OR+DOI%3A%2210.1186%2Fs13072-016-0055-7%22+OR+DOI%3A%2210.1016%2Fj.ajhg.2014.02.011%22+OR+DOI%3A%2210.1038%2Fnbt.2487%22+OR+DOI%3A%2210.1016%2Fj.immuni.2007.09.005%22+OR+DOI%3A%2210.3899%2Fjrheum.191404%22+OR+DOI%3A%2210.1016%2Fj.gendis.2018.01.002%22+OR+DOI%3A%2210.1007%2F978-1-4419-0296-2_13%22+OR+DOI%3A%2210.1093%2Fbioinformatics%2Fbtad055%22&format=json&resultType=core&pageSize=100",
+  "retrieved_date": "2026-09-30"
+}

@@ -1,0 +1,159 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>21_领域_脉络</title><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style><style id="workbench-reading-adapter">img,video{max-width:100%;height:auto} @media(max-width:640px){html{max-width:100vw;overflow-x:hidden}body{max-width:100vw}main{min-width:0!important;max-width:100%!important;padding-left:16px!important;padding-right:16px!important}table{max-width:100%;display:block;overflow:auto}pre{max-width:100%;overflow:auto}input,select,textarea{max-width:100%;font-size:16px!important}.filters{gap:10px!important}.filters label{max-width:100%}h1{font-size:25px!important}.layout{grid-template-columns:1fr!important}.sidebar{max-width:100vw}}
+#wiki-edit,.edit-launch{display:none!important}.local-reference{color:#697784;text-decoration:underline dotted;cursor:help}</style></head><body><main><h1>本文的领域定义与关键论文脉络</h1>
+<p>对象：Mantena et al., <em>A multi-ethnic reference map of T cell receptor germline diversity reveals evidence of natural selection on alpha chain genes</em>, Nature Communications 17, 7233 (2026)。<a href="https://doi.org/10.1038/s41467-026-73730-9">原文来源</a>；本地原文为01_论文_材料/01_组会_论文.pdf。</p>
+<p>核对日期：2026-10-10。以下内容依据本地完整论文核对；页码优先使用期刊印刷页码，图号和小节名用于定位。这里的“关键论文”指对本文的对象、测量能力或结果解释有明确承接关系的工作，不是按被引次数排序，也不是该领域全部论文的穷尽列表。</p>
+<h2>1. 领域如何定义</h2>
+<p>本文的核心领域可以界定为：<strong>人类TCR胚系遗传多样性的免疫基因组学与群体遗传学</strong>。研究对象是个人从父母继承的TCR基因片段及其等位基因：TRA/D、TRB、TRG基因座中的V、D、J序列，以及影响重排或表达的leader、剪接位点、重组信号序列（RSS）。问题是这些变异在人群中如何分布、是否受到自然选择，以及是否对应T细胞功能差异。</p>
+<p>这个定义来自本文实际分析：以2,719人的HiFi数据和分相组装构建胚系等位基因图谱；比较人群频率与编码差异；检测选择信号；再用单细胞TCR和CITE-seq资料检验等位基因与细胞表型的关联。依据为本文Results的“Population-scale discovery of TCR genetic diversity”、Fig. 1–6及Methods。</p>
+<p>需要区分三个相邻对象：</p>
+<table>
+<thead>
+<tr>
+<th>对象</th>
+<th>研究的问题</th>
+<th>与本文的关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HLA/MHC遗传多样性</td>
+<td>抗原呈递分子的遗传变异及其作用</td>
+<td>HLA是TCR识别的配对系统，也是本文比较选择信号时使用的参照；本文没有建立HLA等位基因图谱。</td>
+</tr>
+<tr>
+<td>TCR repertoire多样性</td>
+<td>重排后克隆、CDR3、αβ配对、扩增及抗原特异性</td>
+<td>它是胚系基因使用的结果，也可反向推断胚系等位基因；重排后克隆序列多样性不等于个人继承的胚系等位基因多样性。</td>
+</tr>
+<tr>
+<td>单细胞免疫表型</td>
+<td>CD4/CD8身份、记忆状态、受体表面丰度等</td>
+<td>本文使用它连接胚系变异与表型；单细胞测量是验证层，不是本文领域的全部定义。</td>
+</tr>
+</tbody>
+</table>
+<p>因此，本文与MHC/HLA方向的具体连接是<strong>抗原识别系统另一侧的遗传变异</strong>。论文的群体图谱、自然选择和T细胞表型关联需要分别理解，不能仅用“TCR测序”或“免疫多样性”概括。</p>
+<h2>2. 关键阶段与论文对应</h2>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>具体问题的推进</th>
+<th>代表工作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单基因功能线索</td>
+<td>胚系非编码差异是否对应V基因使用差异</td>
+<td>Posnett 1994</td>
+</tr>
+<tr>
+<td>基因座群体测量</td>
+<td>多个人群中的变异、连锁不平衡和选择能否被系统测量</td>
+<td>Subrahmanyan 2001；Mackelprang 2006</td>
+</tr>
+<tr>
+<td>统一参考与注释</td>
+<td>不同实验中的基因、等位基因和序列位置如何比较</td>
+<td>Lefranc/IMGT 2003</td>
+</tr>
+<tr>
+<td>编码变异的直接功能证据</td>
+<td>天然TCR等位基因能否改变同一抗原系统中的识别</td>
+<td>Gras 2010</td>
+</tr>
+<tr>
+<td>扩大变异发现的两条技术路线</td>
+<td>从基因组短读长恢复基因序列；从重排后的AIRR-seq推断胚系</td>
+<td>Luo 2019；Omer 2022</td>
+</tr>
+<tr>
+<td>长读长与分相组装</td>
+<td>同源性高的TCR基因座能否按两条染色体准确解析</td>
+<td>Rodriguez 2022</td>
+</tr>
+<tr>
+<td>四条链、祖源与功能连接</td>
+<td>表达的胚系等位基因如何对应人群差异、古人类渗入和配体反应</td>
+<td>Corcoran 2023</td>
+</tr>
+<tr>
+<td>大规模公共长读长资源</td>
+<td>多祖源、高质量组装如何成为群体研究输入</td>
+<td>HPRC/Liao 2023；All of Us/Mahmoud 2024</td>
+</tr>
+</tbody>
+</table>
+<p>这些不是相互替代的单线升级。基因组测量、表达序列推断、标准化参考和功能实验分别解决不同问题。本文把这些已有能力连接到规模更大、覆盖四条TCR链的胚系图谱上。</p>
+<h2>3. 逐篇核对：解决了什么，本文承接了什么</h2>
+<h3>3.1 Posnett et al., 1994：RSS差异与V基因使用的早期人类证据</h3>
+<p><strong>论文</strong>：<em>Level of human TCRBV3S1 (V beta 3) expression correlates with allelic polymorphism in the spacer region of the recombination signal sequence</em>. J Exp Med 179:1707–1711。<a href="https://doi.org/10.1084/jem.179.5.1707">出版来源</a>；<a  class="local-reference" title="本地来源附件，未随阅读版发布">本地PDF</a>。</p>
+<p><strong>具体工作</strong>：比较TCRBV3的两种胚系等位基因，差异为RSS的23 bp spacer中的一个C/T位点。在家系和无亲缘供者中测量外周血BV3阳性T细胞比例。CD3⁺CD4⁺细胞中的平均BV3比例为：allele 2纯合8.1%，杂合4.7%，allele 1纯合1.2%。位置：论文p.1707摘要及结果图。</p>
+<p><strong>解决的问题</strong>：提供了胚系DNA差异与成熟T细胞V基因使用偏倚的可测量联系，说明只比较重排后编码序列会遗漏相关的非编码变异。</p>
+<p><strong>本文承接</strong>：本文ref.27直接引用这篇论文，连同ref.28–30说明RSS等调控序列可以影响使用或功能。因此，本文除核心编码区的一字段等位基因外，还对包含leader、剪接和RSS的扩展基因单元定义二字段等位基因。定位：本文Results首节及Methods的等位基因定义。</p>
+<p><strong>证据边界</strong>：原论文提出spacer改变重组效率的解释，主要依据天然等位基因与细胞比例的关联，不能写成已完成该位点编辑后的因果验证。BV3阳性细胞比例与本文Fig.6b的单细胞表面CD3丰度也不是同一表型。</p>
+<h3>3.2 Subrahmanyan et al., 2001：TRB变异、LD和中性检验</h3>
+<p><strong>论文</strong>：<em>Sequence Variation and Linkage Disequilibrium in the Human T-Cell Receptor β (TCRB) Locus</em>. Am J Hum Genet 69:381–395。<a href="https://doi.org/10.1086/321297">出版来源</a>；<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1235310/">PMC全文</a>；<a  class="local-reference" title="本地来源附件，未随阅读版发布">本地PDF</a>。</p>
+<p><strong>具体工作</strong>：对TRB基因座内跨越553 kb的63个V基因进行靶向重测序。正文Subjects and Methods说明为四个人群各10人，共40人；每人实际扫描55,848 bp，不是把553 kb全部连续测序。发现279个SNP，含9个使V片段失去功能的变异；比较人群频率、LD、长纯合区域，并与中性共祖模拟比较。定位：p.381摘要、Subjects and Methods、Results、Fig.1–7。</p>
+<p><strong>解决的问题</strong>：建立多个人群的TRB序列变异与LD实测基础，也提供一个解释限制：观察到LD“块”本身并不足以证明选择。该研究所见LD空间异质性与中性模拟接近；Tajima's D和McDonald–Kreitman检验没有检出显著偏离中性。</p>
+<p><strong>本文承接</strong>：本文同样处理人群差异、失功能等位基因和选择，但覆盖全部TCR链，使用长读长分相，并把等位基因和人群选择分析扩展到更大样本。这里是领域对象与问题的延续，不是数据复用关系。本文参考文献未直接列出此文；2006年TRA/D论文直接引用它作为TRB变异图谱前序工作。</p>
+<p><strong>证据边界</strong>：不能把2001年结果写成已经证明TRB受到正选择，或将本文TRA选择结果视为对它的简单否定。两篇的基因座、样本规模和检验不同。</p>
+<h3>3.3 Lefranc, 2003：IMGT提供可比较的基因与等位基因参考</h3>
+<p><strong>论文</strong>：<em>IMGT, the international ImMunoGeneTics database</em>. Nucleic Acids Res 31:307–310。<a href="https://doi.org/10.1093/nar/gkg085">出版来源</a>；<a  class="local-reference" title="本地来源附件，未随阅读版发布">本地PDF</a>。</p>
+<p><strong>具体工作</strong>：介绍整合IG、TR、MHC序列、基因图谱、遗传多态性和结构信息的IMGT系统，包括IMGT/GENE-DB及序列分析工具，使用标准化术语和专家注释组织资料。定位：p.307摘要及数据库介绍。IMGT创建于1989年，2003年是这里引用的系统介绍论文，不是数据库创建年份。</p>
+<p><strong>解决的问题</strong>：为跨实验比较基因身份、等位基因及序列单元提供共同参考。它解决的是标准化，不等于人群等位基因已经采样完整。</p>
+<p><strong>本文承接</strong>：本文ref.26直接引用它，按IMGT序列单元划分编码与扩展基因区，并把未出现于所用IMGT/GENE-DB版本的序列标为novel。本文同时采用VDJbase/OGRDB临时命名规则命名新序列，并未仅沿用IMGT正式等位基因编号。定位：本文Results首节、Methods。</p>
+<p><strong>证据边界</strong>：“数据库未收录”与“首次观察到”不同。本文的novel集合中，127个V等位基因和19个J等位基因已经在Corcoran 2023中独立观察到。</p>
+<h3>3.4 Mackelprang et al., 2006：TRA/D的群体图谱与选择信号</h3>
+<p><strong>论文</strong>：<em>Sequence diversity, natural selection and linkage disequilibrium in the human T cell receptor alpha/delta locus</em>. Hum Genet 119:255–266。<a href="https://doi.org/10.1007/s00439-005-0111-z">出版来源</a>；<a  class="local-reference" title="本地来源附件，未随阅读版发布">本地PDF</a>。</p>
+<p><strong>具体工作</strong>：四个人群各10人，共40人，重测序57个TRA/D V基因及其启动子、leader、内含子、RSS和侧翼；每人扫描55,822 bp，发现284个SNP。分析不同序列区域的杂合度、群体频率、Fst、LD与推断单倍型，并比较HapMap和Perlegen对V基因变异的覆盖。定位：p.256–260，Fig.1–3。</p>
+<p><strong>解决的问题</strong>：揭示TRA/D V基因内变异不能由稀疏基因组标记完整代表；发现中国样本相对其他样本在约78 kb区域内的16个SNP有高Fst，结合单倍型多样性支持定向选择解释。该区域包含11个V基因，其中包括TRAV30和TRAV26-2。定位：p.259–260、Discussion p.262。</p>
+<p><strong>本文承接</strong>：本文ref.11直接引用它。本文进一步用较大人群样本检测TRA的正选择和平衡选择，通过iSAFE及LD把正选择信号连接到TRAV26-2剪接受体变异和TRAV30 framework 3非同义变异两个候选。两篇实际涉及的基因有重叠，因此不能将本文描述为首次在人类TRA发现自然选择。定位：本文Fig.4及对应Results；2006年Fig.2和p.259列出的基因。</p>
+<p><strong>证据边界</strong>：基因重叠不证明两篇定位到同一因果变异；2006年没有完成单一驱动位点的功能验证，本文也明确因两候选紧密连锁而难以确定真正驱动。2006年的约12,000年扫荡时间估计与本文候选变异的起源年龄不是同一量，不能直接比较成“时间矛盾”。</p>
+<h3>3.5 Gras et al., 2010：天然编码等位基因改变抗原识别</h3>
+<p><strong>论文</strong>：<em>Allelic polymorphism in the T cell receptor and its impact on immune responses</em>. J Exp Med 207:1555–1567。<a href="https://doi.org/10.1084/jem.20100603">出版来源</a>；<a  class="local-reference" title="本地来源附件，未随阅读版发布">本地PDF</a>。</p>
+<p><strong>具体工作</strong>：在识别HLA-B<em>3501呈递的EBV肽HPVGEADYFEY的TK3 TCR体系中，比较TRBV9</em>01与<em>02。两者存在Q55H替换；研究结合结构、结合测量和细胞功能实验分析其对原肽及变异肽识别的影响。</em>02对应较弱的识别。定位：Results中的TRBV9多态性、结构与功能实验。</p>
+<p><strong>解决的问题</strong>：在具体pMHC体系中把天然TCR编码多态性连接到识别功能，使“发现序列差异”与“证明功能影响”之间有了实验桥梁。</p>
+<p><strong>本文承接</strong>：本文ref.32用于解释CDR多态性可能影响表位识别的生物学意义；本文Fig.2扩展了变异分布，Fig.6扩展到细胞身份与受体丰度关联。定位：本文“Coding diversity in TCR genes”。</p>
+<p><strong>证据边界</strong>：Gras的结论属于特定TCR–肽–HLA体系，不证明所有等位基因均改变抗原识别。本文也没有对全部新等位基因逐一进行结构或功能验证。</p>
+<h3>3.6 Luo et al., 2019：短读长的人群TRBV变异图谱</h3>
+<p><strong>论文</strong>：<em>Worldwide genetic variation of the IGHV and TRBV immune receptor gene families in humans</em>. Life Sci Alliance 2:e201800221。<a href="https://doi.org/10.26508/lsa.201800221">出版来源</a>；<a  class="local-reference" title="本地来源附件，未随阅读版发布">本地PDF</a>。</p>
+<p><strong>具体工作</strong>：使用Simons Genome Diversity Project的全基因组短读长数据，对来自逾100个人群的286人分析TRBV；IGHV分支的样本数为109人。通过基因序列恢复、等位基因及拷贝数分析比较全球分布。高度相似的部分旁系同源基因无法可靠分开，分析中合并了TRBV4-2/4-3等组。定位：摘要、Methods、TRBV变异及拷贝数结果。</p>
+<p><strong>解决的问题</strong>：把TRBV胚系多样性拓展到全球人群层面，提供地域差异及拷贝数变异证据；同时显示短读长条件下基因分辨率受到同源序列限制。</p>
+<p><strong>本文承接</strong>：本文ref.19把它置于短读长研究及技术限制的背景中。本文从局部基因序列恢复推进到长读长分相组装，在TRA/D、TRB和TRG中统一发现等位基因；本文并未复用SGDP的286人作为其2,719人队列。</p>
+<p><strong>证据边界</strong>：此前已有286人的TRBV基因组研究，不能把本文引言“最大研究少于50人”脱离其引用与完整覆盖条件，改写成“此前所有TCR人群研究均不足50人”或“此前没有人群规模研究”。</p>
+<h3>3.7 Omer et al., 2022：从AIRR-seq反向推断TRB胚系</h3>
+<p><strong>论文</strong>：<em>T cell receptor beta germline variability is revealed by inference from repertoire data</em>. Genome Med 14:2。<a href="https://doi.org/10.1186/s13073-021-01008-4">出版来源</a>；<a  class="local-reference" title="本地来源附件，未随阅读版发布">本地PDF</a>。年份为2022，DOI中的2021不是正式发表年份。</p>
+<p><strong>具体工作</strong>：整合四组AIRR-seq数据：28人和25人的全长数据，以及219人与786人的部分序列数据；分别合计53人与1,005人。用IgDiscover、TIgGER等进行等位基因和基因型推断，报告39个未记录TRBV多态性及31个未记录5′UTR序列，使用独立基因组资料支持部分推断。另发现TRBD2等位基因与TRBD2/TRBJ2使用比例显著相关。定位：摘要、Table 1、Methods、Fig.4。</p>
+<p><strong>解决的问题</strong>：证明重排后的受体资料不仅能研究克隆，还能反向发现胚系差异；同时明确全长与部分序列的推断信息量不同。</p>
+<p><strong>本文承接</strong>：本文ref.21直接引用这一分支。本文通过基因组组装直接读取胚系序列，再以单细胞TCR数据验证部分常见等位基因进入真实repertoire。两者是不同入口的互补证据；本文不是沿用Omer的AIRR推断流程生成主图谱。</p>
+<p><strong>证据边界</strong>：部分序列不能分辨测序范围外的变异；重排后数据不能直接恢复已在重排过程中移除的RSS。TRBD2与基因使用关联也不能自动归因于该单个碱基的直接作用，邻近变异的LD需要区分。</p>
+<h3>3.8 Rodriguez et al., 2022：TCR基因座的长读长分相解析</h3>
+<p><strong>论文</strong>：<em>Targeted long-read sequencing facilitates phased diploid assembly and genotyping of the human T cell receptor alpha, delta, and beta loci</em>. Cell Genom 2:100228。<a href="https://doi.org/10.1016/j.xgen.2022.100228">出版来源</a>；<a  class="local-reference" title="本地来源附件，未随阅读版发布">本地PDF</a>。</p>
+<p><strong>具体工作</strong>：靶向捕获TRA/D与TRB，进行PacBio HiFi测序、分相组装和基因型分析；测序对象为两个父母子女三人家系加5名无亲缘供者，共11人。用于新等位基因比较的无亲缘样本为9人。利用家系检查遗传一致性，发现84个未记录V/D/J/C等位基因，其中79个为V/D/J，5个为C。定位：Table 1、Results的分相组装与等位基因发现、相关补充表。</p>
+<p><strong>解决的问题</strong>：在复杂同源基因座中直接恢复两条染色体的序列与基因型，识别短读长容易错配或遗漏的区域，从技术上使完整胚系测量更可靠。</p>
+<p><strong>本文承接</strong>：本文ref.22直接引用这一长读长技术基础。本文使用公共全基因组HiFi及组装，样本扩展到2,719人，并纳入TRG；主图谱聚焦V/D/J，不包含C等位基因。这里是技术能力的延续，不等于本文直接复用了该靶向捕获方案。</p>
+<p><strong>证据边界</strong>：11名测序对象、9名无亲缘分析对象和84个新等位基因属于三个不同统计单位。原文未捕获TRG，不能说它已完整测量四条TCR链。</p>
+<h3>3.9 Corcoran et al., 2023：四条链的表达胚系、古人类渗入及功能验证</h3>
+<p><strong>论文</strong>：<em>Archaic humans have contributed to large-scale variation in modern human T cell receptor genes</em>. Immunity 56:635–652.e6。<a href="https://doi.org/10.1016/j.immuni.2023.01.026">出版来源</a>；<a  class="local-reference" title="本地来源附件，未随阅读版发布">正式版PDF</a>。本节依据2023正式版，不依据2022预印本替代。</p>
+<p><strong>具体工作</strong>：在45名供者的TRA/TRB/TRG/TRD表达资料中推断胚系等位基因，供者包括11名非洲、13名欧洲、11名南亚和10名东亚背景者；报告175个新增V/J等位基因。采用Sanger、家系、双胞胎及外部基因组资料核验；借助1KGP和古人类基因组识别三个尼安德特人渗入区域。定位：p.635–644，Fig.1–5。</p>
+<p>该工作还发现TRAV26-2剪接受体rs2242542的失功能变异，与该基因频繁的单侧或双侧表达缺失相对应；并在相同CDR3γ、J、C和δ链背景中比较TRGV4<em>02与渗入等位基因TRGV4</em>02_S0072。两种受体表面表达和抗CD3刺激反应相近，但后者对BTNL3/BTNL8靶细胞的受体下调及NFAT/NF-κB报告反应较弱。定位：p.639、p.646，Fig.2及Fig.7，STAR Methods。</p>
+<p><strong>解决的问题</strong>：把四条链的表达胚系差异、人群分布、古人类来源以及一个特定配体体系的功能结果接在同一研究中。</p>
+<p><strong>本文承接</strong>：本文ref.12直接引用它，并报告127个V和19个J新于所用IMGT版本的等位基因曾在该研究中独立观察到。本文以基因组测量扩展频率和失功能图谱；TRAV26-2剪接受体变异又出现在本文正选择候选中。它承接的是已有的序列及表达证据，并加入较大样本中的选择定位，不能写成首次发现该变异或其失功能意义。</p>
+<p><strong>证据边界</strong>：Corcoran的TRGV4古人类渗入及BTNL3反应实验，与本文TRA的正选择/平衡选择属于不同基因座和不同问题；不能合并为“同一选择机制已被功能证明”。</p>
+<h2>4. 规模跃迁所依赖的资源论文</h2>
+<p>以下两篇是数据基础设施节点，应与TCR领域的具体发现分开阅读。</p>
+<h3>4.1 Liao et al., 2023：HPRC人类泛基因组初稿</h3>
+<p><strong>论文</strong>：<em>A draft human pangenome reference</em>. Nature 617:312–324。<a href="https://doi.org/10.1038/s41586-023-05896-x">出版来源</a>；<a  class="local-reference" title="本地来源附件，未随阅读版发布">本地PDF</a>。</p>
+<p><strong>具体工作与问题</strong>：构建47名个体的分相二倍体组装，即94条单倍体序列，展示多样化参考对单一线性参考缺失序列、结构变异和变异分析的改进。定位：摘要及资源构建结果。</p>
+<p><strong>本文承接</strong>：本文ref.24引用HPRC资源背景，但实际使用HPRC release 2的227名个体。不能把2023初稿的47人写成本文HPRC输入人数，也不能说本文主方法是泛基因组图比对；本文主图谱由单倍型组装中的TCR基因序列建立。</p>
+<h3>4.2 Mahmoud et al., 2024：All of Us长读长技术试点</h3>
+<p><strong>论文</strong>：<em>Utility of long-read sequencing for All of Us</em>. Nat Commun 15:837。<a href="https://doi.org/10.1038/s41467-024-44804-3">出版来源</a>；<a  class="local-reference" title="本地来源附件，未随阅读版发布">本地PDF</a>。</p>
+<p><strong>具体工作与问题</strong>：在小规模技术试点中比较短读长与长读长对复杂医学相关基因、小变异及结构变异的检测，包含HapMap样本和两个AoU控制样本、八组数据，并提出可扩展的云端变异检测流程。定位：摘要、样本与平台比较、Methods。</p>
+<p><strong>本文承接</strong>：本文ref.25引用这一技术背景，实际使用All of Us CDRv8的2,492人HiFi资料，与HPRC的227人合计2,719人。2024试点论文没有直接报告这个2,492人TCR队列；数据发行版与技术试点论文必须区分。</p>
+<h2>5. 本文在这些工作之间的位置</h2>
+<p><strong>图谱层</strong>：此前有TRB或TRA/D重测序、286人TRBV短读长研究、较大数量的部分AIRR序列推断，以及45人四链表达胚系研究。本文的明确增量是对2,719人公共HiFi/分相组装进行统一的四链V/D/J胚系分析，并纳入扩展基因单元。其一字段总量为638个V、6个D、160个J等位基因；其中常见集合为326个V、6个D、109个J。常见定义为至少一个五大祖源组频率≥0.01；约93%的覆盖是rarefaction对各祖源组常见等位基因的估计，不是所有稀有变异或所有人类群体的完整覆盖。定位：Fig.1及Results首节。</p>
+<p><strong>进化层</strong>：自然选择并非从本文才进入TCR胚系研究。2001年TRB工作给出中性检验，2006年TRA/D工作给出区域选择信号，2023年工作给出古人类渗入证据。本文区分基因组间密码子多样化、个别基因的人类平衡选择和正选择，并用较大样本及精细定位加强TRA候选解释。MEME、BetaScan与iSAFE检验的对象不同；“多样化选择显著”不能自动推出“某个人类等位基因受正选择”。定位：Fig.3–4、Methods的选择分析。</p>
+<p><strong>表型层</strong>：1994年的基因使用关联、2010年的特定pMHC识别实验和2023年的TRGV4–BTNL功能实验，已经确立胚系差异可以具有生物学后果。本文Fig.6进一步检验等位基因与CD4/CD8身份、表面受体丰度的关联。CD4/CD8分析来自522名供者的外周单细胞资料，以转录分群身份作为结果变量，不是直接追踪胸腺内细胞分化，也不是对等位基因进行编辑后的因果实验。此前作者团队的记忆形成工作另见<a  class="local-reference" title="本地来源附件，未随阅读版发布">05_2024_TCR记忆形成.pdf</a>及<a href="/p017-workbench/views/65b5061dc1833bd70952.html">01_作者_脉络.md</a>；本文ref.73直接引用该工作，但记忆状态与CD4/CD8身份不能混为一个结果。</p>
+<p>这些证据支持把本文定位为：<strong>将既有TCR胚系变异与功能线索推进到多祖源、四链、较大规模参考图谱，并连接选择分析和细胞表型关联的研究</strong>。这一定位不要求把已有研究抹去，也不把图谱规模当成功能因果证明。</p></main></body></html>

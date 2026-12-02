@@ -1,0 +1,75 @@
+{
+  "archive_id": "2024_npJPrecOnc_TLS_deep_learning",
+  "title": "Deep learning on tertiary lymphoid structures in hematoxylin-eosin predicts cancer prognosis and immunotherapy response",
+  "authors": [
+    "Ziqiang Chen",
+    "Xiaobing Wang",
+    "Zelin Jin",
+    "Bosen Li",
+    "Dongxian Jiang",
+    "Yanqiu Wang",
+    "Mengping Jiang",
+    "Dandan Zhang",
+    "Pei Yuan",
+    "Yahui Zhao",
+    "Feiyue Feng",
+    "Yicheng Lin",
+    "Liping Jiang",
+    "Chenxi Wang",
+    "Weida Meng",
+    "Wenjing Ye",
+    "Jie Wang",
+    "Wenqing Qiu",
+    "Houbao Liu",
+    "Dan Huang",
+    "Yingyong Hou",
+    "Xuefei Wang",
+    "Yuchen Jiao",
+    "Jianming Ying",
+    "Zhihua Liu",
+    "Yun Liu"
+  ],
+  "journal_or_book": "npj Precision Oncology",
+  "publication_year": "2024",
+  "volume": "8",
+  "issue": "1",
+  "pages_or_article_number": "73",
+  "doi": "10.1038/s41698-024-00579-w",
+  "pmid": "38519580",
+  "pmcid": "PMC10959936",
+  "liu_role": "末位作者、共同通讯作者",
+  "liu_role_evidence": "JATS Yun Liu关联_fncrsp93pmc__，注释为Corresponding author。",
+  "subject_terms_from_title": "H&E病理；三级淋巴结构；深度学习；预后与免疫治疗反应",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2024_npJPrecOnc_TLS_deep_learning/01_论文_原文.pdf",
+      "sha256": "1a2580e556b0e051e5d3ab43ab44bbe8816fbbe5c4e759b2209e38f7db888497",
+      "pages": 11,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2024_2024_npJPrecOnc_TLS_deep_learning.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2024_npJPrecOnc_TLS_deep_learning",
+    "year": 2024,
+    "title": "Deep learning on tertiary lymphoid structures in hematoxylin-eosin predicts cancer prognosis and immunotherapy response",
+    "doi": "10.1038/s41698-024-00579-w",
+    "role": "Co-corresponding author; lab page marks Liu Y*",
+    "source": "Lab page #37",
+    "status": "exists",
+    "file": "2024_2024_npJPrecOnc_TLS_deep_learning.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1038/s41698-024-00579-w",
+    "europe_pmc": "https://europepmc.org/article/MED/38519580"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": "2024-03-22",
+    "crossref_print": null,
+    "europe_pmc_first_publication": "2024-03-22"
+  },
+  "download_attempts": []
+}

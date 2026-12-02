@@ -1,0 +1,76 @@
+{
+  "archive_id": "2023_NatCommun_MHC_CRISPR_assembly",
+  "title": "CRISPR-based targeted haplotype-resolved assembly of a megabase region",
+  "authors": [
+    "Taotao Li",
+    "Duo Du",
+    "Dandan Zhang",
+    "Yicheng Lin",
+    "Jiakang Ma",
+    "Mengyu Zhou",
+    "Weida Meng",
+    "Zelin Jin",
+    "Ziqiang Chen",
+    "Haozhe Yuan",
+    "Jue Wang",
+    "Shulong Dong",
+    "Shaoyang Sun",
+    "Wenjing Ye",
+    "Bosen Li",
+    "Houbao Liu",
+    "Zhao Zhang",
+    "Yuchen Jiao",
+    "Zhi Xie",
+    "Wenqing Qiu",
+    "Yun Liu"
+  ],
+  "journal_or_book": "Nature Communications",
+  "publication_year": "2023",
+  "volume": "14",
+  "issue": "1",
+  "pages_or_article_number": "22",
+  "doi": "10.1038/s41467-022-35389-w",
+  "pmid": "36596772",
+  "pmcid": "PMC9810730",
+  "liu_role": "末位作者、共同通讯作者",
+  "liu_role_evidence": "JATS作者节点corresp=yes；PDF第1页通信名单列Wenqing Qiu与Yun Liu。",
+  "subject_terms_from_title": "CRISPR靶向富集；百万碱基区域；单倍型分辨组装",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2023_NatCommun_MHC_CRISPR_assembly/01_论文_原文.pdf",
+      "sha256": "dab1c29217ece5613c8da25efe4079633679c77d6c186b98ebc554e8cc45e2a0",
+      "pages": 15,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2023_2023_NatCommun_MHC_CRISPR_assembly.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2023_NatCommun_MHC_CRISPR_assembly",
+    "year": 2023,
+    "title": "CRISPR-based targeted haplotype-resolved assembly of a megabase region",
+    "doi": "10.1038/s41467-022-35389-w",
+    "role": "Co-corresponding author; lab page marks Yun Liu*",
+    "source": "Lab page #30",
+    "status": "exists",
+    "file": "2023_2023_NatCommun_MHC_CRISPR_assembly.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1038/s41467-022-35389-w",
+    "europe_pmc": "https://europepmc.org/article/MED/36596772"
+  },
+  "legacy_digests": [
+    {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/3_document/01_论文_档案/2023_NatCommun_MHC_CRISPR_assembly/02_既有_整理.md",
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/3_消化/CRISPR-based targeted haplotype-resolved assembly of a megabase region.md",
+      "sha256": "705d01fc440c2c8e4cc1c7fdc68d852ee558410cfae7b34b607bf8a6b35bf3b3"
+    }
+  ],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": "2023-01-03",
+    "crossref_print": null,
+    "europe_pmc_first_publication": "2023-01-03"
+  },
+  "download_attempts": []
+}

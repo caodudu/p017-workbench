@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P017 · MHC 研究工作台</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<button class="edge-trigger edge-left" id="edge-left" aria-label="显示左侧导航" title="显示左侧导航"></button>
+<button class="edge-trigger edge-top" id="edge-top" aria-label="显示顶部工具栏" title="显示顶部工具栏"></button>
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#home"><span class="brand-symbol">p<span>017</span></span><span class="brand-name">MHC 研究<small>PROJECT WORKSPACE</small></span></a>
+  <div class="nav-caption">工作空间</div><nav id="navigation" aria-label="主导航"></nav>
+  <div class="sidebar-bottom"><button id="favorites-nav" class="nav-item"><span data-icon="star"></span>我的收藏</button><button id="project-nav" class="nav-item"><span data-icon="folder"></span>项目背景</button><div class="local-note"><span class="local-dot"></span>项目阅读 · 按需加载<small>内容来自各任务的独立资产</small></div></div>
+</aside>
+<div class="workspace">
+  <header class="topbar"><button class="icon-button mobile-menu" aria-label="打开导航" id="mobile-menu" data-icon="menu"></button><div class="breadcrumb">P017 <span>/</span> <b id="crumb">项目总览</b></div><div class="top-actions"><label class="search"><span data-icon="search"></span><input id="search" type="search" placeholder="搜索内容与入口" aria-label="搜索内容与入口"><kbd>/</kbd></label><button class="update-button" id="update"><span data-icon="refresh"></span><span>内容更新</span></button></div></header>
+  <main id="content" tabindex="-1"><div class="loading">正在读取项目资产…</div></main>
+  <section id="reader" hidden aria-label="内容阅读区"><div class="reader-toolbar"><button id="back" class="back-button"><span data-icon="grid"></span>返回目录</button><div class="reader-title"><strong id="reader-name"></strong><span id="reader-type"></span></div><div class="reader-actions"><button class="icon-button" id="reader-star" aria-label="收藏" data-icon="star"></button><button class="icon-button" id="source" aria-label="查看来源" data-icon="info"></button><a class="text-button" id="raw" target="_blank" rel="noopener">独立阅读</a><button class="icon-button" id="focus" aria-label="专注阅读" data-icon="expand"></button></div></div><div id="source-panel" hidden></div><div class="frame-wrap"><iframe id="frame" title="项目资产阅读"></iframe><div class="frame-loading" id="frame-loading">正在打开内容…</div></div></section>
+</div>
+<div id="overlay" hidden><section class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title"><header><div><span class="eyebrow">COLLECTION</span><h2 id="drawer-title">内容更新</h2></div><button class="icon-button" id="close-drawer" aria-label="关闭" data-icon="close"></button></header><p class="drawer-description">查看当前线上版本与收录范围。</p><div class="drawer-search"><input id="candidate-search" type="search" placeholder="查找待收录材料"></div><div id="candidates"></div><footer id="refresh-time"></footer></section></div>
+<div id="toast" role="status" hidden></div>
+<script>window.STATIC_MODE=true;</script><script src="app.js"></script>
+</body></html>

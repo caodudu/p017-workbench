@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "updated": "2026-07-31",
+  "note": "教材编号登记表（2_textbook）。统一引用格式：tb001 章节1.1。版本/主编信息仅记录可核实来源，未核实项为 null 并在 note 中标注待核对。",
+  "textbooks": [
+    {
+      "id": "tb001",
+      "title": "Janeway's Immunobiology",
+      "authors": ["Kenneth Murphy", "Casey Weaver", "Leslie Berg"],
+      "edition": "10th",
+      "language": "en",
+      "file": "tb001_Janeway_Immunobiology_10th_ed.pdf",
+      "edition_source": "ISBN 9780393884678（W.W. Norton, 2022）；文件名未标注版本",
+      "note": "免疫学核心教材（英文原版）"
+    },
+    {
+      "id": "tb002",
+      "title": "詹韦免疫生物学（原书第十版）",
+      "authors": ["K. 墨菲", "C. 韦弗", "L. 伯格"],
+      "edition": "10th",
+      "language": "zh",
+      "file": "tb002_詹韦免疫生物学_中文第十版.pdf",
+      "edition_source": "文件名标注原书第十版",
+      "toc": "tb002_目录.md",
+      "note": "即 tb001 的中文版"
+    },
+    {
+      "id": "tb003",
+      "title": "Cellular and Molecular Immunology",
+      "authors": ["Abul K. Abbas", "Andrew H. Lichtman", "Shiv Pillai"],
+      "edition": null,
+      "language": "en",
+      "file": "tb003_Cellular_and_Molecular_Immunology_Abbas.pdf",
+      "edition_source": null,
+      "note": "版本待核对（PDF 元数据未含版本号）"
+    },
+    {
+      "id": "tb004",
+      "title": "Basic Immunology: Functions and Disorders of the Immune System",
+      "authors": ["Abul K. Abbas", "Andrew H. Lichtman"],
+      "edition": null,
+      "language": "en",
+      "file": "tb004_Basic_Immunology_Abbas.pdf",
+      "edition_source": null,
+      "note": "版本待核对（PDF 元数据未含版本号）"
+    },
+    {
+      "id": "tb005",
+      "title": "The Immune System",
+      "authors": ["Peter Parham"],
+      "edition": "4th",
+      "language": "en",
+      "file": "tb005_The_Immune_System_Parham_4th_ed.pdf",
+      "edition_source": "文件名标注第4版",
+      "note": ""
+    },
+    {
+      "id": "tb006",
+      "title": "How the Immune System Works",
+      "authors": ["Lauren M. Sompayrac"],
+      "edition": "7th (2022)",
+      "language": "en",
+      "file": "tb006_How_the_Immune_System_Works_Sompayrac_7th_ed.pdf",
+      "edition_source": "文件名标注 2022, 7th Edition",
+      "note": ""
+    },
+    {
+      "id": "tb007",
+      "title": "医学免疫学（第9版）",
+      "authors": null,
+      "edition": "9th",
+      "language": "zh",
+      "file": "tb007_医学免疫学_人卫第9版.pdf",
+      "edition_source": "文件名标注第9版",
+      "toc": "tb007_目录.md",
+      "note": "人卫规划教材；主编信息待核对"
+    },
+    {
+      "id": "tb008",
+      "title": "The Compatibility Gene: How Our Bodies Fight Disease, Attract Others, and Define Our Selves",
+      "authors": ["Daniel M. Davis"],
+      "edition": null,
+      "language": "en",
+      "file": "tb008_The_Compatibility_Gene_Davis.pdf",
+      "edition_source": null,
+      "note": "科普书，主题即 MHC/HLA；无版本标注"
+    },
+    {
+      "id": "tb009",
+      "title": "你为什么与众不同：相容性基因",
+      "authors": ["Daniel M. Davis"],
+      "edition": null,
+      "language": "zh",
+      "file": "tb009_你为什么与众不同_相容性基因_中文版.pdf",
+      "edition_source": null,
+      "note": "即 tb008 的中文版；译者：石海英、谢芸、郑晓石"
+    },
+    {
+      "id": "tb010",
+      "title": "The Beautiful Cure: Harnessing Your Body's Natural Defences",
+      "authors": ["Daniel M. Davis"],
+      "edition": null,
+      "language": "en",
+      "file": "tb010_The_Beautiful_Cure_Davis.pdf",
+      "edition_source": null,
+      "note": "科普书；无版本标注"
+    },
+    {
+      "id": "tb011",
+      "title": "完美治愈：激发自身免疫力",
+      "authors": ["Daniel M. Davis"],
+      "edition": null,
+      "language": "zh",
+      "file": "tb011_完美治愈_激发自身免疫力_中文版.pdf",
+      "edition_source": null,
+      "note": "即 tb010 的中文版"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "document": "21_领域_脉络.md",
+  "checked": "2026-10-10",
+  "papers": [
+    {
+      "file": "papers/09_1994_RSS表达差异.pdf",
+      "doi": "10.1084/jem.179.5.1707",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2191499.1/PMC2191499.1.pdf",
+      "version": "正式出版PDF",
+      "pages": 5,
+      "bytes": 523252,
+      "sha256": "839d5c8eae0489a3d6e0db721910334b05f56a682fd6fac6a34986ce66b49059"
+    },
+    {
+      "file": "papers/19_2006_TRA_D群体选择.pdf",
+      "doi": "10.1007/s00439-005-0111-z",
+      "source_url": "https://link.springer.com/content/pdf/10.1007/s00439-005-0111-z?utm_source=clarivate&getft_integrator=clarivate",
+      "version": "正式出版PDF",
+      "pages": 12,
+      "bytes": 569948,
+      "sha256": "2fd133b9c66c009c91f1b5085c04b962d3f378e07e54e8c861f29bedc7e4aad3"
+    },
+    {
+      "file": "papers/12_2010_TCR等位功能.pdf",
+      "doi": "10.1084/jem.20100603",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2901058.1/PMC2901058.1.pdf",
+      "version": "正式出版PDF",
+      "pages": 13,
+      "bytes": 3802327,
+      "sha256": "34d9e71367d50be377ad49b4bcbba96402ee5262ecf2542e7ad51edc02c9f4bd"
+    },
+    {
+      "file": "papers/13_2019_TRBV全球变异.pdf",
+      "doi": "10.26508/lsa.201800221",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6391684.1/PMC6391684.1.pdf",
+      "version": "正式出版PDF",
+      "pages": 9,
+      "bytes": 1627688,
+      "sha256": "743aa4b622949dab360f8dc721fba95dd1c795a80af147a52c95e9f462b75feb"
+    },
+    {
+      "file": "papers/14_2022_TRB等位推断.pdf",
+      "doi": "10.1186/s13073-021-01008-4",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8740489.1/PMC8740489.1.pdf",
+      "version": "正式出版PDF",
+      "pages": 19,
+      "bytes": 2401225,
+      "sha256": "845180a7b565f016d3f2d786f6e43d82d2e474a2e9da39c301e5df8669130d31"
+    },
+    {
+      "file": "papers/15_2022_TCR长读组装.pdf",
+      "doi": "10.1016/j.xgen.2022.100228",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9903726.1/PMC9903726.1.pdf",
+      "version": "正式出版PDF",
+      "pages": 16,
+      "bytes": 3821282,
+      "sha256": "58fbad3c9bde57be34bf435bba064b9f26fe636b328f8aac55024e9270c2aaa7"
+    },
+    {
+      "file": "papers/16_2022_TCR古人类预印本.pdf",
+      "doi": "10.1101/2022.08.25.505097",
+      "source_url": "https://www.biorxiv.org/content/10.1101/2022.08.25.505097v1.full.pdf",
+      "version": "2022-08-25预印本；正式论文为2023年，作者及内容有更新",
+      "pages": 41,
+      "bytes": 7092249,
+      "sha256": "78a851cdd199dbadcdcbb46f34912b3382be6c28ca5f26bd458659d4a4f5916c"
+    },
+    {
+      "file": "papers/20_2023_TCR古人类正式版.pdf",
+      "doi": "10.1016/j.immuni.2023.01.026",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S1074761323000389",
+      "version": "正式出版PDF，含图文摘要与STAR Methods e1–e6",
+      "pages": 25,
+      "bytes": 8903686,
+      "sha256": "301e2d6146f00e56550e2b816bac1fe44c94f952c35477ce5cc5a0986a75a1ef"
+    },
+    {
+      "file": "papers/17_2023_人类泛基因组.pdf",
+      "doi": "10.1038/s41586-023-05896-x",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10172123.1/PMC10172123.1.pdf",
+      "version": "PMC存档PDF，含扩展数据",
+      "pages": 63,
+      "bytes": 26984481,
+      "sha256": "f850d6528541c068348f53497a9b8cf2f88db95b58c25bf1ed8ecb52bfb5972e"
+    },
+    {
+      "file": "papers/18_2024_AllofUs长读长.pdf",
+      "doi": "10.1038/s41467-024-44804-3",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10822842.1/PMC10822842.1.pdf",
+      "version": "正式出版PDF",
+      "pages": 13,
+      "bytes": 1987142,
+      "sha256": "08288964ea77d109932a69fd76f6b1572863e7dd6340529de115ba824d2f6e3e"
+    },
+    {
+      "file": "papers/10_2003_IMGT数据库.pdf",
+      "doi": "10.1093/nar/gkg085",
+      "source_url": "https://www.imgt.org/PDF/NAR/31_307-310_2003.pdf",
+      "version": "正式出版PDF",
+      "pages": 4,
+      "bytes": 63622,
+      "sha256": "03694ffcb026fb9408b50d5fbf910530b32254f889a4f2624e7238b83cb94cc5"
+    },
+    {
+      "file": "papers/11_2001_TRB群体变异.pdf",
+      "doi": "10.1086/321297",
+      "source_url": "https://www.sciencedirect.com/science/article/pii/S0002929707610842",
+      "version": "正式出版PDF",
+      "pages": 15,
+      "bytes": 4354136,
+      "sha256": "98f8bf8e2bd760308a1ab1f6fc9d4c1fc1b308ab6685630092afa09efae54fe0"
+    }
+  ],
+  "main_paper_doi": "10.1038/s41467-026-73730-9",
+  "existing_functional_paper": "05_2024_TCR记忆形成.pdf",
+  "metadata_and_fulltext_records": "../../.领域_核对/",
+  "selection_rule": "与本文研究对象、测量能力或结果解释有明确承接关系，非被引次数排名或穷尽清单"
+}

@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>02_TCR当前缺陷与样本量核对</title><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style><style id="workbench-reading-adapter">img,video{max-width:100%;height:auto} @media(max-width:640px){html{max-width:100vw;overflow-x:hidden}body{max-width:100vw}main{min-width:0!important;max-width:100%!important;padding-left:16px!important;padding-right:16px!important}table{max-width:100%;display:block;overflow:auto}pre{max-width:100%;overflow:auto}input,select,textarea{max-width:100%;font-size:16px!important}.filters{gap:10px!important}.filters label{max-width:100%}h1{font-size:25px!important}.layout{grid-template-columns:1fr!important}.sidebar{max-width:100vw}}
+#wiki-edit,.edit-launch{display:none!important}.local-reference{color:#697784;text-decoration:underline dotted;cursor:help}</style></head><body><main><h1>TCR胚系研究样本量与“少于50人”表述核对</h1>
+<p>核对日期：2026-10-11。本文正式版引言中“largest studies … fewer than 50 individuals”引用Ref10、12、22、23；编号依据本地正式版JATS全文。</p>
+<h2>该句直接引用的研究</h2>
+<table>
+<thead>
+<tr>
+<th>引文</th>
+<th>论文</th>
+<th style="text-align: right;">TCR供者数</th>
+<th>数据类型与范围</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ref10</td>
+<td>Corcoran &amp; Karlsson Hedestam, Current Opinion in Immunology, 2024</td>
+<td style="text-align: right;">不适用</td>
+<td>综述，没有独立队列</td>
+</tr>
+<tr>
+<td>Ref12</td>
+<td>Corcoran et al., Immunity, 2023</td>
+<td style="text-align: right;">45</td>
+<td>重排后表达的TCR αβγδ转录本；四个人群；以1000 Genomes DNA作验证</td>
+</tr>
+<tr>
+<td>Ref22</td>
+<td>Rodriguez et al., Cell Genomics, 2022</td>
+<td style="text-align: right;">11</td>
+<td>靶向HiFi长读长；TRA/D与TRB的定相组装；两组三口之家和五名无关个体</td>
+</tr>
+<tr>
+<td>Ref23</td>
+<td>Zhang et al., PLOS Computational Biology, 2021</td>
+<td style="text-align: right;">1</td>
+<td>健康供者HV31；多平台组装八个复杂免疫区域，含三个TCR区域</td>
+</tr>
+<tr>
+<td>本文</td>
+<td>Mantena et al., Nature Communications, 2026</td>
+<td style="text-align: right;">2,719</td>
+<td>利用公共HiFi长读长建立多族群TCR V、D、J胚系参考图谱</td>
+</tr>
+</tbody>
+</table>
+<p>来源及逐项证据见配套CSV。人数指供者，不指克隆、细胞、单倍型或基因座。后三篇原始研究不是同一种数据，不应画成统一长读长队列比较。</p>
+<h2>不能将“少于50人”扩展为全部前期研究的上限</h2>
+<p>Ref12的45人研究并非长读长基因组队列，因此“少于50人”不是严格指长读长研究。原文没有给出用于排除其他研究的明确质量阈值或纳入规则；不能代替作者补写“只有高质量研究才计入”的定义。</p>
+<p>而且，本文其他引文确实包含超过50人的胚系分析：Ref19 Luo 2019为286名TRBV供者；Ref20 Mikelov 2024为134名全长TRA/TRB AIRR-seq供者；Ref21 Omer 2022仅全长TRB数据集即有53人，另有部分序列数据。千人基因组的pmTR研究Dekker 2022报告2,548人、26个人群。它们各自的解析对象和限制不同，但不能被当作不存在。</p>
+<p>因此，若把原文那句话理解为“所有既有TCR胚系变异研究最多不足50人”，范围过宽，与上述已核实研究不符。已经核实的有限结论是：该句列举的三篇原始研究分别为1、11和45名供者；早期直接长读长基因座解析的两篇列举研究规模为1与11人。</p>
+<h2>下一页可呈现的缺陷</h2>
+<ul>
+<li>技术限制：高度同源重复序列使短读长发生多重比对，限制位点归属、等位基因与结构变异的可靠解析。不能写成短读长完全没有产出；Ref19和pmTR已得到有价值的结果。</li>
+<li>规模与解析范围的限制：列举的直接长读长组装研究只有1和11名供者；45人的repertoire研究覆盖表达序列，不能完整恢复未重排基因座。千人规模短读长资源解决部分变异问题，但不等于千人规模高质量定相组装。</li>
+<li>资源缺口：在这些不同路径已有成果的基础上，仍缺少兼具大规模、多族群与可靠胚系等位基因解析的统一参考图谱。</li>
+</ul>
+<p>“既有胚系参考资源对等位基因、结构变异及族群分布的覆盖仍不完整”可以作为缺陷概括。本文主要建立V、D、J等位基因图谱，不能据此声称它完整解决了全部结构变异。</p></main></body></html>

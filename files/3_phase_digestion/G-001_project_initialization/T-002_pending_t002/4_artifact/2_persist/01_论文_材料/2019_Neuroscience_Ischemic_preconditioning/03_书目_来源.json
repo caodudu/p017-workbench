@@ -1,0 +1,348 @@
+{
+  "crossref": {
+    "DOI": "10.1016/j.neuroscience.2019.03.023",
+    "title": [
+      "Profiling the Gene Expression and DNA Methylation in the Mouse Brain after Ischemic Preconditioning"
+    ],
+    "author": [
+      {
+        "given": "Menghua",
+        "family": "Cai",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yan",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Zinan",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jonathan",
+        "family": "Josephs-Spaulding",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yu",
+        "family": "Zhou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yu",
+        "family": "Hu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Hui",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yun",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Wei",
+        "family": "He",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Jianmin",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Neuroscience"
+    ],
+    "volume": "406",
+    "issue": null,
+    "page": "249-261",
+    "article-number": null,
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          5
+        ]
+      ]
+    },
+    "published-online": null,
+    "published-print": {
+      "date-parts": [
+        [
+          2019,
+          5
+        ]
+      ]
+    }
+  },
+  "europe_pmc": {
+    "doi": "10.1016/j.neuroscience.2019.03.023",
+    "id": "30902679",
+    "source": "MED",
+    "pmcid": null,
+    "title": "Profiling the Gene Expression and DNA Methylation in the Mouse Brain after Ischemic Preconditioning.",
+    "pubYear": "2019",
+    "journalInfo": {
+      "volume": "406",
+      "journalIssueId": 2816409,
+      "dateOfPublication": "2019 May",
+      "monthOfPublication": 5,
+      "yearOfPublication": 2019,
+      "journal": {
+        "medlineAbbreviation": "Neuroscience",
+        "title": "Neuroscience",
+        "essn": "1873-7544",
+        "issn": "0306-4522",
+        "isoabbreviation": "Neuroscience",
+        "nlmid": "7605074"
+      },
+      "printPublicationDate": "2019-05-01"
+    },
+    "pageInfo": "249-261",
+    "firstPublicationDate": "2019-03-19",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Cai M",
+          "lastName": "Cai",
+          "firstName": "Menghua",
+          "initials": "M",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Immunology, Research Center on Pediatric Development and Diseases, Institute of Basic Medical Sciences, Chinese Academy of Medical Sciences and School of Basic Medicine, Peking Union Medical College, State Key Laboratory of Medical Molecular Biology, Beijing, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zhu Y",
+          "lastName": "Zhu",
+          "firstName": "Yan",
+          "initials": "Y",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-3347-3045"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Environmental Health & Engineering, Johns Hopkins Bloomberg School of Public Health, Baltimore, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Li Z",
+          "lastName": "Li",
+          "firstName": "Zinan",
+          "initials": "Z",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Immunology, Research Center on Pediatric Development and Diseases, Institute of Basic Medical Sciences, Chinese Academy of Medical Sciences and School of Basic Medicine, Peking Union Medical College, State Key Laboratory of Medical Molecular Biology, Beijing, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Josephs-Spaulding J",
+          "lastName": "Josephs-Spaulding",
+          "firstName": "Jonathan",
+          "initials": "J",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-9828-0685"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Environmental Health & Engineering, Johns Hopkins Bloomberg School of Public Health, Baltimore, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zhou Y",
+          "lastName": "Zhou",
+          "firstName": "Yu",
+          "initials": "Y",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Immunology, Research Center on Pediatric Development and Diseases, Institute of Basic Medical Sciences, Chinese Academy of Medical Sciences and School of Basic Medicine, Peking Union Medical College, State Key Laboratory of Medical Molecular Biology, Beijing, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Hu Y",
+          "lastName": "Hu",
+          "firstName": "Yu",
+          "initials": "Y",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Immunology, Research Center on Pediatric Development and Diseases, Institute of Basic Medical Sciences, Chinese Academy of Medical Sciences and School of Basic Medicine, Peking Union Medical College, State Key Laboratory of Medical Molecular Biology, Beijing, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Chen H",
+          "lastName": "Chen",
+          "firstName": "Hui",
+          "initials": "H",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Immunology, Research Center on Pediatric Development and Diseases, Institute of Basic Medical Sciences, Chinese Academy of Medical Sciences and School of Basic Medicine, Peking Union Medical College, State Key Laboratory of Medical Molecular Biology, Beijing, China."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Liu Y",
+          "lastName": "Liu",
+          "firstName": "Yun",
+          "initials": "Y",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-5753-1265"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medicine Sciences, Fudan University, Shanghai, China. Electronic address: yliu39@fudan.edu.cn."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "He W",
+          "lastName": "He",
+          "firstName": "Wei",
+          "initials": "W",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Immunology, Research Center on Pediatric Development and Diseases, Institute of Basic Medical Sciences, Chinese Academy of Medical Sciences and School of Basic Medicine, Peking Union Medical College, State Key Laboratory of Medical Molecular Biology, Beijing, China. Electronic address: heweingd@126.com."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Zhang J",
+          "lastName": "Zhang",
+          "firstName": "Jianmin",
+          "initials": "J",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Immunology, Research Center on Pediatric Development and Diseases, Institute of Basic Medical Sciences, Chinese Academy of Medical Sciences and School of Basic Medicine, Peking Union Medical College, State Key Laboratory of Medical Molecular Biology, Beijing, China. Electronic address: jzhang42@163.com."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "doi",
+          "site": "Unpaywall",
+          "url": "https://doi.org/10.1016/j.neuroscience.2019.03.023"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1016/j.neuroscience.2019.03.023"
+        }
+      ]
+    }
+  },
+  "crossref_url": "https://api.crossref.org/works/10.1016/j.neuroscience.2019.03.023",
+  "europe_pmc_query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs13046-026-03679-6%22+OR+DOI%3A%2210.1016%2Fj.gendis.2025.101603%22+OR+DOI%3A%2210.1101%2F2025.08.03.668363%22+OR+DOI%3A%2210.1093%2Fbib%2Fbbae247%22+OR+DOI%3A%2210.1038%2Fs41416-024-02712-9%22+OR+DOI%3A%2210.1038%2Fs41698-024-00579-w%22+OR+DOI%3A%2210.1038%2Fs41467-022-35389-w%22+OR+DOI%3A%2210.1038%2Fs41380-019-0588-9%22+OR+DOI%3A%2210.1186%2Fs13148-021-01110-9%22+OR+DOI%3A%2210.1093%2Fnar%2Fgkz134%22+OR+DOI%3A%2210.1016%2Fj.neuroscience.2019.03.023%22+OR+DOI%3A%2210.1176%2Fappi.ajp.2018.17121360%22+OR+DOI%3A%2210.1038%2Fs41467-018-04732-5%22+OR+DOI%3A%2210.1186%2Fs13148-017-0401-z%22+OR+DOI%3A%2210.1186%2Fs13075-017-1276-2%22+OR+DOI%3A%2210.1186%2Fs13072-016-0055-7%22+OR+DOI%3A%2210.1016%2Fj.ajhg.2014.02.011%22+OR+DOI%3A%2210.1038%2Fnbt.2487%22+OR+DOI%3A%2210.1016%2Fj.immuni.2007.09.005%22+OR+DOI%3A%2210.3899%2Fjrheum.191404%22+OR+DOI%3A%2210.1016%2Fj.gendis.2018.01.002%22+OR+DOI%3A%2210.1007%2F978-1-4419-0296-2_13%22+OR+DOI%3A%2210.1093%2Fbioinformatics%2Fbtad055%22&format=json&resultType=core&pageSize=100",
+  "retrieved_date": "2026-09-30"
+}

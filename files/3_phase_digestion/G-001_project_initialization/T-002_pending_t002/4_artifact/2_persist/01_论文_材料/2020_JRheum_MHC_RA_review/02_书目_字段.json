@@ -1,0 +1,61 @@
+{
+  "archive_id": "2020_JRheum_MHC_RA_review",
+  "title": "DNA Methylation of the MHC Region in Rheumatoid Arthritis: Perspectives and Challenges",
+  "authors": [
+    "Wenqing Qiu",
+    "Yun Liu"
+  ],
+  "journal_or_book": "The Journal of Rheumatology",
+  "publication_year": "2020",
+  "volume": "47",
+  "issue": "11",
+  "pages_or_article_number": "1597-1599",
+  "doi": "10.3899/jrheum.191404",
+  "pmid": "33139520",
+  "pmcid": null,
+  "liu_role": "末位作者、共同通讯作者",
+  "liu_role_evidence": "新取得正式PDF第1页：作者Wenqing Qiu、Yun Liu；通讯地址说明对应W. Qiu或Y. Liu。",
+  "subject_terms_from_title": "MHC区域；DNA甲基化；类风湿关节炎",
+  "material_status": "有效PDF（本轮新增下载）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2020_JRheum_MHC_RA_review/01_论文_原文.pdf",
+      "sha256": "cdabfe784354f960f309e083d4a250da4a44a07384156171c3095fc2404532e6",
+      "pages": 3,
+      "origin": "https://www.jrheum.org/content/jrheum/47/11/1597.full.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2020_JRheum_MHC_RA_review",
+    "year": 2020,
+    "title": "DNA Methylation of the MHC Region in Rheumatoid Arthritis: Perspectives and Challenges",
+    "doi": "10.3899/jrheum.191404",
+    "role": "Last/senior author candidate review",
+    "source": "Lab page review #4",
+    "status": "not_found",
+    "file": "",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.3899/jrheum.191404",
+    "europe_pmc": "https://europepmc.org/article/MED/33139520"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": "2020-11-02",
+    "crossref_print": "2020-11-01",
+    "europe_pmc_first_publication": "2020-11-01"
+  },
+  "download_attempts": [
+    {
+      "url": "https://www.jrheum.org/content/jrheum/47/11/1597.full.pdf",
+      "retrieved_utc": "2026-09-30T07:33:58.919206+00:00",
+      "status": 200,
+      "final_url": "https://www.jrheum.org/content/jrheum/47/11/1597.full.pdf",
+      "content_type": "application/pdf",
+      "bytes": 252757,
+      "result": "validated PDF with expected DOI"
+    }
+  ]
+}

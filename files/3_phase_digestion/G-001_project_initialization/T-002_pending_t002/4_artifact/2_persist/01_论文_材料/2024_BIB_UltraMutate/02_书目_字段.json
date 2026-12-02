@@ -1,0 +1,59 @@
+{
+  "archive_id": "2024_BIB_UltraMutate",
+  "title": "Integrating Reinforcement Learning and Monte Carlo Tree Search for enhanced neoantigen vaccine design",
+  "authors": [
+    "Yicheng Lin",
+    "Jiakang Ma",
+    "Haozhe Yuan",
+    "Ziqiang Chen",
+    "Xingyu Xu",
+    "Mengping Jiang",
+    "Jialiang Zhu",
+    "Weida Meng",
+    "Wenqing Qiu",
+    "Yun Liu"
+  ],
+  "journal_or_book": "Briefings in Bioinformatics",
+  "publication_year": "2024",
+  "volume": "25",
+  "issue": "3",
+  "pages_or_article_number": "bbae247",
+  "doi": "10.1093/bib/bbae247",
+  "pmid": "38770719",
+  "pmcid": "PMC11107383",
+  "liu_role": "末位作者、通讯作者",
+  "liu_role_evidence": "JATS Yun Liu关联cor1；PDF第1页星号及Corresponding author注释。",
+  "subject_terms_from_title": "新抗原疫苗设计；强化学习；蒙特卡洛树搜索",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2024_BIB_UltraMutate/01_论文_原文.pdf",
+      "sha256": "6bf09279bec59c84b268f404c8185b140fc7d6be9e34807df5f4421b3aa5f13b",
+      "pages": 11,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2024_2024_BIB_UltraMutate.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2024_BIB_UltraMutate",
+    "year": 2024,
+    "title": "Integrating Reinforcement Learning and Monte Carlo Tree Search for enhanced neoantigen vaccine design",
+    "doi": "10.1093/bib/bbae247",
+    "role": "Last/senior author candidate; lab page highlighted",
+    "source": "Lab page #39",
+    "status": "exists",
+    "file": "2024_2024_BIB_UltraMutate.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1093/bib/bbae247",
+    "europe_pmc": "https://europepmc.org/article/MED/38770719"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": "2024-05-20",
+    "crossref_print": "2024-03-27",
+    "europe_pmc_first_publication": "2024-03-01"
+  },
+  "download_attempts": []
+}

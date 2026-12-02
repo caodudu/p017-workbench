@@ -1,0 +1,89 @@
+{
+  "archive_id": "2019_Neuroscience_Ischemic_preconditioning",
+  "title": "Profiling the Gene Expression and DNA Methylation in the Mouse Brain after Ischemic Preconditioning",
+  "authors": [
+    "Menghua Cai",
+    "Yan Zhu",
+    "Zinan Li",
+    "Jonathan Josephs-Spaulding",
+    "Yu Zhou",
+    "Yu Hu",
+    "Hui Chen",
+    "Yun Liu",
+    "Wei He",
+    "Jianmin Zhang"
+  ],
+  "journal_or_book": "Neuroscience",
+  "publication_year": "2019",
+  "volume": "406",
+  "issue": null,
+  "pages_or_article_number": "249-261",
+  "doi": "10.1016/j.neuroscience.2019.03.023",
+  "pmid": "30902679",
+  "pmcid": null,
+  "liu_role": "作者；旧实验室页记为共同通讯作者",
+  "liu_role_evidence": "Crossref与Europe PMC均列Yun Liu，作者名单第8位。旧HTML条目18有Liu Y*；Europe PMC作者单位附通信地址。原论文通讯注释未取得，本轮未独立确认共同通讯标记。",
+  "subject_terms_from_title": "小鼠脑；缺血预适应；基因表达；DNA甲基化",
+  "material_status": "正文未取得；书目档案已建立",
+  "files": {},
+  "old_record": {
+    "id": "2019_Neuroscience_Ischemic_preconditioning",
+    "year": 2019,
+    "title": "Profiling the Gene Expression and DNA Methylation in the Mouse Brain after Ischemic Preconditioning",
+    "doi": "10.1016/j.neuroscience.2019.03.023",
+    "role": "Co-corresponding author; lab page marks Liu Y*",
+    "source": "Lab page #18",
+    "status": "not_found",
+    "file": "",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1016/j.neuroscience.2019.03.023",
+    "europe_pmc": "https://europepmc.org/article/MED/30902679"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": null,
+    "crossref_print": "2019-05",
+    "europe_pmc_first_publication": "2019-03-19"
+  },
+  "download_attempts": [
+    {
+      "url": "https://api.elsevier.com/content/article/PII:S0306452219301745?httpAccept=text/xml",
+      "retrieved_utc": "2026-09-30T07:33:56.713301+00:00",
+      "status": 429,
+      "final_url": "https://api.elsevier.com/content/article/PII:S0306452219301745?httpAccept=text/xml",
+      "content_type": "application/json",
+      "bytes": 180,
+      "result": "not a usable PDF"
+    },
+    {
+      "url": "https://api.elsevier.com/content/article/PII:S0306452219301745?httpAccept=text/plain",
+      "retrieved_utc": "2026-09-30T07:33:58.022643+00:00",
+      "status": 400,
+      "final_url": "https://api.elsevier.com/content/article/PII:S0306452219301745?httpAccept=text/plain",
+      "content_type": "text/xml;charset=UTF-8",
+      "bytes": 159,
+      "result": "not a usable PDF"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0306452219301745/pdfft",
+      "retrieved_utc": "2026-09-30T07:33:59.204179+00:00",
+      "status": 403,
+      "final_url": "https://www.sciencedirect.com/science/article/pii/S0306452219301745/pdfft",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 832803,
+      "result": "not a usable PDF"
+    },
+    {
+      "url": "https://api.elsevier.com/content/article/doi/10.1016/j.neuroscience.2019.03.023?httpAccept=application/pdf",
+      "retrieved_utc": "2026-09-30T07:34:00.695672+00:00",
+      "status": 406,
+      "final_url": "https://api.elsevier.com/content/article/doi/10.1016/j.neuroscience.2019.03.023?httpAccept=application/pdf",
+      "content_type": "text/xml",
+      "bytes": 162,
+      "result": "not a usable PDF"
+    }
+  ]
+}

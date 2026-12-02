@@ -1,0 +1,30 @@
+{
+  "archive_id": "2023_PepPPO",
+  "title": "Binding peptide generation for MHC Class I proteins with deep reinforcement learning",
+  "authors": [
+    "Ziqi Chen",
+    "Baoyi Zhang",
+    "Hongyu Guo",
+    "Prashant Emani",
+    "Trevor Clancy",
+    "Chongming Jiang",
+    "Mark Gerstein",
+    "Xia Ning",
+    "Chao Cheng",
+    "Martin Renqiang Min"
+  ],
+  "doi": "10.1093/bioinformatics/btad055",
+  "publication_year": "2023",
+  "journal_or_book": "Bioinformatics",
+  "volume": "39",
+  "issue": "2",
+  "pages_or_article_number": "btad055",
+  "liu_role": "作者名单无Yun Liu；排除课题组论文归属",
+  "material_status": "书目身份档案；未补入课题组正文库",
+  "old_record_id": "2025_bioRxiv_AlphaVacc",
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1093/bioinformatics/btad055",
+    "europe_pmc": "https://europepmc.org/article/MED/36692135"
+  },
+  "collected_at": "2026-09-30"
+}

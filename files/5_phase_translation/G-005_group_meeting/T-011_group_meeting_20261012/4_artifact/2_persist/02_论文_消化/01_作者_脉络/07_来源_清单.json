@@ -1,0 +1,151 @@
+{
+  "checked_on": "2026-10-10",
+  "article": {
+    "doi": "10.1038/s41467-026-73730-9",
+    "pdf": "../../01_论文_材料/01_组会_论文.pdf",
+    "text": "../../.作者_核对/01_本文_全文.txt"
+  },
+  "papers": [
+    {
+      "file": "papers/02_2018_iSAFE方法.pdf",
+      "title": "Identifying the Favored Mutation in a Positive Selective Sweep",
+      "doi": "10.1038/nmeth.4606",
+      "pmcid": "PMC6231406",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6231406.1/PMC6231406.1.pdf",
+      "source_listing": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC6231406.",
+      "version": "author_manuscript",
+      "bytes": 775689,
+      "pages": 17,
+      "sha256": "4aff08b8eab08e989bf7e1456228a5bab54ab7aa7e2e5abd51b400f2e759873c",
+      "metadata_sources": [
+        {
+          "url": "https://api.crossref.org/works/10.1038%2Fnmeth.4606",
+          "raw_response": "../../.作者_核对/05_iSAFE_crossref.json"
+        },
+        {
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6231406&retmode=xml",
+          "raw_response": "../../.作者_核对/05_iSAFE.xml"
+        }
+      ],
+      "relationship": "本文参考文献50，直接方法使用"
+    },
+    {
+      "file": "papers/03_2022_TiRP调节命运.pdf",
+      "title": "Repertoire analyses reveal T cell receptor sequence features that influence T cell fate",
+      "doi": "10.1038/s41590-022-01129-x",
+      "pmcid": "PMC8904286",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8904286.1/PMC8904286.1.pdf",
+      "source_listing": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC8904286.",
+      "version": "author_manuscript",
+      "bytes": 5156935,
+      "pages": 50,
+      "sha256": "495a18a8165faf72cc56254e08442086db3d947b771c8c91e3433e43a2a4d894",
+      "metadata_sources": [
+        {
+          "url": "https://api.crossref.org/works/10.1038%2Fs41590-022-01129-x",
+          "raw_response": "../../.作者_核对/02_TiRP_crossref.json"
+        },
+        {
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8904286&retmode=xml",
+          "raw_response": "../../.作者_核对/02_TiRP.xml"
+        }
+      ],
+      "relationship": "团队前期研究；本文未直接引用，记忆形成论文Introduction引用"
+    },
+    {
+      "file": "papers/04_2022_HLA序列选择.pdf",
+      "title": "HLA autoimmune risk alleles restrict the hypervariable region of T cell receptors",
+      "doi": "10.1038/s41588-022-01032-z",
+      "pmcid": "PMC9010379",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9010379.1/PMC9010379.1.pdf",
+      "source_listing": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC9010379.",
+      "version": "author_manuscript",
+      "bytes": 3316491,
+      "pages": 37,
+      "sha256": "e47853963e35f83b2d54bd2775464133417f2fa6e1fdb52bb95ebdc433b72e0e",
+      "metadata_sources": [
+        {
+          "url": "https://api.crossref.org/works/10.1038%2Fs41588-022-01032-z",
+          "raw_response": "../../.作者_核对/03_HLA_crossref.json"
+        },
+        {
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9010379&retmode=xml",
+          "raw_response": "../../.作者_核对/03_HLA.xml"
+        }
+      ],
+      "relationship": "团队前期研究；本文未直接引用或复用"
+    },
+    {
+      "file": "papers/05_2024_TCR记忆形成.pdf",
+      "title": "The T cell receptor sequence influences the likelihood of T cell memory formation",
+      "doi": "10.1016/j.celrep.2024.115098",
+      "pmcid": "PMC11785489",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11785489.1/PMC11785489.1.pdf",
+      "source_listing": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC11785489.",
+      "version": "author_manuscript",
+      "bytes": 1999652,
+      "pages": 40,
+      "sha256": "70f0d8ab03aa8717d09b19970a719138e2559853505b81ef1fdcc178c42818e2",
+      "metadata_sources": [
+        {
+          "url": "https://api.crossref.org/works/10.1016%2Fj.celrep.2024.115098",
+          "raw_response": "../../.作者_核对/04_memory_crossref.json"
+        },
+        {
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11785489&retmode=xml",
+          "raw_response": "../../.作者_核对/04_memory.xml"
+        }
+      ],
+      "relationship": "本文参考文献73，直接结果引用与分析方法承接"
+    },
+    {
+      "file": "papers/06_2025_OASIS多组学.pdf",
+      "title": "Deciphering state-dependent immune features from multi-layer omics data at single-cell resolution",
+      "doi": "10.1038/s41588-025-02266-3",
+      "pmcid": "PMC12339405",
+      "source_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12339405.1/PMC12339405.1.pdf",
+      "source_listing": "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC12339405.",
+      "version": "published_article",
+      "bytes": 20054353,
+      "pages": 37,
+      "sha256": "9e18d706031b94a78f34832a57118086f97d741f5eb9ad6f8e4ffbfd454c937d",
+      "metadata_sources": [
+        {
+          "url": "https://api.crossref.org/works/10.1038%2Fs41588-025-02266-3",
+          "raw_response": "../../.作者_核对/06_Edahiro_crossref.json"
+        },
+        {
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12339405&retmode=xml",
+          "raw_response": "../../.作者_核对/06_Edahiro.xml"
+        }
+      ],
+      "relationship": "本文参考文献99，直接数据使用"
+    }
+  ],
+  "searches": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22The%20T%20cell%20receptor%20sequence%20influences%20the%20likelihood%20of%20T%20cell%20memory%20formation%22&format=json&resultType=core&pageSize=100",
+      "query": "TITLE:\"The T cell receptor sequence influences the likelihood of T cell memory formation\"",
+      "raw_response": "../../.作者_核对/memory.json"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/s41588-025-02266-3&format=json&resultType=core&pageSize=100",
+      "query": "DOI:10.1038/s41588-025-02266-3",
+      "raw_response": "../../.作者_核对/edahiro.json"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038/nmeth.4606&format=json&resultType=core&pageSize=100",
+      "query": "DOI:10.1038/nmeth.4606",
+      "raw_response": "../../.作者_核对/akbari.json"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH_LAST%3ARaychaudhuri%20AND%20%28T%20cell%20receptor%20OR%20TCR%29&format=json&resultType=core&pageSize=100",
+      "query": "AUTH_LAST:Raychaudhuri AND (T cell receptor OR TCR)",
+      "raw_response": "../../.作者_核对/author.json"
+    }
+  ],
+  "lab_sources": [
+    "https://research.bidmc.org/immunogenomics/publications",
+    "https://raychaudhurilab.broadinstitute.org/publications/year?page=2"
+  ]
+}

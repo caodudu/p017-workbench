@@ -1,0 +1,51 @@
+{
+  "archive_id": "2018_GenesDis_DNA_methylation_review",
+  "title": "DNA methylation in human diseases",
+  "authors": [
+    "Zelin Jin",
+    "Yun Liu"
+  ],
+  "journal_or_book": "Genes & Diseases",
+  "publication_year": "2018",
+  "volume": "5",
+  "issue": "1",
+  "pages_or_article_number": "1-8",
+  "doi": "10.1016/j.gendis.2018.01.002",
+  "pmid": "30258928",
+  "pmcid": "PMC6147084",
+  "liu_role": "末位作者、通讯作者",
+  "liu_role_evidence": "JATS Yun Liu关联cor1；PDF第1页Yun Liu星号、通讯作者注释。",
+  "subject_terms_from_title": "DNA甲基化；人类疾病",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2018_GenesDis_DNA_methylation_review/01_论文_原文.pdf",
+      "sha256": "9da47e4928ecbbd69be19a04ac6dc6f8de2eedefa1b1efb0014f5cc9bf542247",
+      "pages": 8,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2018_2018_GenesDis_DNA_methylation_review.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2018_GenesDis_DNA_methylation_review",
+    "year": 2018,
+    "title": "DNA methylation in human diseases",
+    "doi": "10.1016/j.gendis.2018.01.002",
+    "role": "Last/senior author candidate review",
+    "source": "Lab page review #3",
+    "status": "exists",
+    "file": "2018_2018_GenesDis_DNA_methylation_review.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1016/j.gendis.2018.01.002",
+    "europe_pmc": "https://europepmc.org/article/MED/30258928"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": null,
+    "crossref_print": "2018-03",
+    "europe_pmc_first_publication": "2018-01-31"
+  },
+  "download_attempts": []
+}

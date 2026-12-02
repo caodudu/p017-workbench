@@ -1,0 +1,459 @@
+{
+  "crossref": {
+    "DOI": "10.1038/nbt.2487",
+    "title": [
+      "Epigenome-wide association data implicate DNA methylation as an intermediary of genetic risk in rheumatoid arthritis"
+    ],
+    "author": [
+      {
+        "given": "Yun",
+        "family": "Liu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Martin J",
+        "family": "Aryee",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Leonid",
+        "family": "Padyukov",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "M Daniele",
+        "family": "Fallin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Espen",
+        "family": "Hesselberg",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Arni",
+        "family": "Runarsson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lovisa",
+        "family": "Reinius",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nathalie",
+        "family": "Acevedo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Margaret",
+        "family": "Taub",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marcus",
+        "family": "Ronninger",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Klementy",
+        "family": "Shchetynsky",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Annika",
+        "family": "Scheynius",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Juha",
+        "family": "Kere",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lars",
+        "family": "Alfredsson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lars",
+        "family": "Klareskog",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tomas J",
+        "family": "Ekström",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Andrew P",
+        "family": "Feinberg",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Nature Biotechnology"
+    ],
+    "volume": "31",
+    "issue": "2",
+    "page": "142-147",
+    "article-number": null,
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2013,
+          1,
+          20
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2013,
+          1,
+          20
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2013,
+          2
+        ]
+      ]
+    }
+  },
+  "europe_pmc": {
+    "doi": "10.1038/nbt.2487",
+    "id": "23334450",
+    "source": "MED",
+    "pmcid": "PMC3598632",
+    "title": "Epigenome-wide association data implicate DNA methylation as an intermediary of genetic risk in rheumatoid arthritis.",
+    "pubYear": "2013",
+    "journalInfo": {
+      "issue": "2",
+      "volume": "31",
+      "journalIssueId": 2008883,
+      "dateOfPublication": "2013 Feb",
+      "monthOfPublication": 2,
+      "yearOfPublication": 2013,
+      "journal": {
+        "medlineAbbreviation": "Nat Biotechnol",
+        "title": "Nature biotechnology",
+        "essn": "1546-1696",
+        "issn": "1087-0156",
+        "isoabbreviation": "Nat Biotechnol",
+        "nlmid": "9604648"
+      },
+      "printPublicationDate": "2013-02-01"
+    },
+    "pageInfo": "142-147",
+    "firstPublicationDate": "2013-01-20",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Liu Y",
+          "lastName": "Liu",
+          "firstName": "Yun",
+          "initials": "Y",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-5753-1265"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Center for Epigenetics, Johns Hopkins University School of Medicine, Baltimore, Maryland, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Aryee MJ",
+          "lastName": "Aryee",
+          "firstName": "Martin J",
+          "initials": "MJ"
+        },
+        {
+          "fullName": "Padyukov L",
+          "lastName": "Padyukov",
+          "firstName": "Leonid",
+          "initials": "L",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-2950-5670"
+          }
+        },
+        {
+          "fullName": "Fallin MD",
+          "lastName": "Fallin",
+          "firstName": "M Daniele",
+          "initials": "MD"
+        },
+        {
+          "fullName": "Hesselberg E",
+          "lastName": "Hesselberg",
+          "firstName": "Espen",
+          "initials": "E"
+        },
+        {
+          "fullName": "Runarsson A",
+          "lastName": "Runarsson",
+          "firstName": "Arni",
+          "initials": "A"
+        },
+        {
+          "fullName": "Reinius L",
+          "lastName": "Reinius",
+          "firstName": "Lovisa",
+          "initials": "L"
+        },
+        {
+          "fullName": "Acevedo N",
+          "lastName": "Acevedo",
+          "firstName": "Nathalie",
+          "initials": "N",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-5154-2964"
+          }
+        },
+        {
+          "fullName": "Taub M",
+          "lastName": "Taub",
+          "firstName": "Margaret",
+          "initials": "M"
+        },
+        {
+          "fullName": "Ronninger M",
+          "lastName": "Ronninger",
+          "firstName": "Marcus",
+          "initials": "M"
+        },
+        {
+          "fullName": "Shchetynsky K",
+          "lastName": "Shchetynsky",
+          "firstName": "Klementy",
+          "initials": "K",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-4578-5588"
+          }
+        },
+        {
+          "fullName": "Scheynius A",
+          "lastName": "Scheynius",
+          "firstName": "Annika",
+          "initials": "A",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-5520-990X"
+          }
+        },
+        {
+          "fullName": "Kere J",
+          "lastName": "Kere",
+          "firstName": "Juha",
+          "initials": "J",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-1974-0271"
+          }
+        },
+        {
+          "fullName": "Alfredsson L",
+          "lastName": "Alfredsson",
+          "firstName": "Lars",
+          "initials": "L",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0003-1688-6697"
+          }
+        },
+        {
+          "fullName": "Klareskog L",
+          "lastName": "Klareskog",
+          "firstName": "Lars",
+          "initials": "L",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-9601-6186"
+          }
+        },
+        {
+          "fullName": "Ekström TJ",
+          "lastName": "Ekström",
+          "firstName": "Tomas J",
+          "initials": "TJ"
+        },
+        {
+          "fullName": "Feinberg AP",
+          "lastName": "Feinberg",
+          "firstName": "Andrew P",
+          "initials": "AP",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0002-8364-1991"
+          }
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "html",
+          "site": "Unpaywall",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/3598632"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1038/nbt.2487"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC3598632"
+        },
+        {
+          "availability": "Open access",
+          "availabilityCode": "OA",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC3598632?pdf=render"
+        }
+      ]
+    }
+  },
+  "crossref_url": "https://api.crossref.org/works/10.1038/nbt.2487",
+  "europe_pmc_query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs13046-026-03679-6%22+OR+DOI%3A%2210.1016%2Fj.gendis.2025.101603%22+OR+DOI%3A%2210.1101%2F2025.08.03.668363%22+OR+DOI%3A%2210.1093%2Fbib%2Fbbae247%22+OR+DOI%3A%2210.1038%2Fs41416-024-02712-9%22+OR+DOI%3A%2210.1038%2Fs41698-024-00579-w%22+OR+DOI%3A%2210.1038%2Fs41467-022-35389-w%22+OR+DOI%3A%2210.1038%2Fs41380-019-0588-9%22+OR+DOI%3A%2210.1186%2Fs13148-021-01110-9%22+OR+DOI%3A%2210.1093%2Fnar%2Fgkz134%22+OR+DOI%3A%2210.1016%2Fj.neuroscience.2019.03.023%22+OR+DOI%3A%2210.1176%2Fappi.ajp.2018.17121360%22+OR+DOI%3A%2210.1038%2Fs41467-018-04732-5%22+OR+DOI%3A%2210.1186%2Fs13148-017-0401-z%22+OR+DOI%3A%2210.1186%2Fs13075-017-1276-2%22+OR+DOI%3A%2210.1186%2Fs13072-016-0055-7%22+OR+DOI%3A%2210.1016%2Fj.ajhg.2014.02.011%22+OR+DOI%3A%2210.1038%2Fnbt.2487%22+OR+DOI%3A%2210.1016%2Fj.immuni.2007.09.005%22+OR+DOI%3A%2210.3899%2Fjrheum.191404%22+OR+DOI%3A%2210.1016%2Fj.gendis.2018.01.002%22+OR+DOI%3A%2210.1007%2F978-1-4419-0296-2_13%22+OR+DOI%3A%2210.1093%2Fbioinformatics%2Fbtad055%22&format=json&resultType=core&pageSize=100",
+  "retrieved_date": "2026-09-30"
+}

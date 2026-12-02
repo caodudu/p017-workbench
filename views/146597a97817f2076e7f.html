@@ -1,0 +1,141 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>05_数据_调研</title><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style><style id="workbench-reading-adapter">img,video{max-width:100%;height:auto} @media(max-width:640px){html{max-width:100vw;overflow-x:hidden}body{max-width:100vw}main{min-width:0!important;max-width:100%!important;padding-left:16px!important;padding-right:16px!important}table{max-width:100%;display:block;overflow:auto}pre{max-width:100%;overflow:auto}input,select,textarea{max-width:100%;font-size:16px!important}.filters{gap:10px!important}.filters label{max-width:100%}h1{font-size:25px!important}.layout{grid-template-columns:1fr!important}.sidebar{max-width:100vw}}
+#wiki-edit,.edit-launch{display:none!important}.local-reference{color:#697784;text-decoration:underline dotted;cursor:help}</style></head><body><main><h1>TCR FR 胚系变异：覆盖规模、数据获取及表型分析能力</h1>
+<p>核对日期：2026-10-13。P-017 / G-006 / T-012。本轮按本人明确要求，重新筛选覆盖大量TCR胚系变异或提供可用数据的原始研究。已有02_FR_调研.md保留，本文件记录数据层面的核对。</p>
+<h2>本轮判断</h2>
+<p>目前找到的资源能够分别支撑三种分析：天然FR变异的序列与人群分布；天然遗传变异与受体库、细胞表型的关联；人工FR替换的实验效应。<strong>本轮没有找到覆盖多个天然V基因、大量天然FR位点，并为每个位点提供独立表达、结合和信号测量的公开数据集。</strong>这是本次定向检索的结果，不能据此断言此类数据不存在。</p>
+<p>对当前问题最直接的天然表型资源，是组会论文重新分析的三个5′单细胞VDJ队列；最容易直接取得的天然多allele序列和人群计数，是pmTR补充表与公开FASTA；Russell 2022提供规模较大的基因型—重排表型配对数据；Rosenberg 2024提供公开的人工突变扫描数据。它们承担的证据职责不同。</p>
+<p>下文的“可分析”是依据文件字段、测序覆盖和实验设计作出的适用性判断；本轮未重新计算关联或突变效应。人数、allele数量、氨基酸位置数量和替换数量分别记录，不能相互代替。多数天然图谱论文报告allele总量，没有直接交付统一编号后的独立FR变异位点总数。</p>
+<h2>一、天然胚系变异</h2>
+<h3>N01　Mantena 2026：大规模图谱与单细胞表型分析</h3>
+<p>原始研究：<a href="https://doi.org/10.1038/s41467-026-73730-9">A multi-ethnic reference map of T cell receptor germline diversity reveals evidence of natural selection on alpha chain genes</a>。基因组图谱包含2,719人：All of Us 2,492人、HPRC 227人。功能关联另用522名单细胞供者；这两部分不是同一批供者的配对长读基因组与单细胞数据。</p>
+<p><strong>实际数据与获取。</strong><a href="https://github.com/SreekarMantena/tcrdiversity">参考库</a>的allele_seqs_v1.0.fasta.zip已下载解压，共288条FASTA记录。含allele名称、编码序列和读段支持数；例如头部的19329是支持读段计数，不是携带者人数或人群频率。README限定为经过表达验证的常见allele，不能把这288条当作论文全部发现。补充xlsx已下载：SupData1列出数据来源与测序accession，SupData2列出基因。<a href="https://github.com/SreekarMantena/tcrdiversity-analysis">分析仓库</a>有allele分析、单细胞重处理、质控及回归代码；所读脚本依赖的datasets6.rds、valid_genes_by_chain.rds未见于仓库，不能称为已公开完整逐细胞分析矩阵。All of Us个体基因组受访问权限限制；HPRC基因组有<a href="https://data.humanpangenome.org/">公开入口</a>。</p>
+<p><strong>FR—表型能力。</strong>单细胞分析以重排序列匹配V allele，并连接CD4/CD8转录分群；论文报告7个V基因的allele与CD8归属相关。TRAV8-6另有FR3 IMGT66/67差异及表面表达关联。大规模关联支持天然allele与细胞表型有关，但不同allele的多处编码差异、连锁调控差异和配对受体背景没有全部拆开；不能将7个基因都写成已证实的独立FR功能位点。正文93.1% TRAV、97.9% TRBV是“存在FR非同义变异的基因比例”，不是allele比例，也没有按FR/CDR长度归一化。</p>
+<h3>N02　三个单细胞队列：序列能否与细胞表型对应</h3>
+<table>
+<thead>
+<tr>
+<th>队列</th>
+<th>数据对象与规模</th>
+<th>获取核对</th>
+<th>FR—表型适用性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1038/s41588-025-02266-3">Edahiro 2025</a></td>
+<td>原研究235名日本供者，多组学、scRNA、蛋白与受体库；Mantena使用234人、约80万T细胞</td>
+<td>原文列JGA JGAS000783/JGAD000925，以及此前子集；NBDC hum0197需申请；基因型在EGA EGAS00001008016。公开eQTL统计和浏览器不等于公开个体VDJ原始序列</td>
+<td>同供者遗传背景与细胞状态丰富；具备连接V序列、细胞表型和宿主基因型的资料基础。TCR区域准确分型仍须单独核对；原研究的HLA/受体库关联不自动等于FR效应</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.cell.2022.01.012">COMBAT 2022</a></td>
+<td>COVID-19及对照多组学血液图谱；Mantena使用122人、约40万T细胞。单细胞GEX、ADT、VDJ、临床严重度</td>
+<td>原始TCR VDJ为EGA EGAD00001007965，GEX为EGAD00001008007，需DAC授权。处理数据在<a href="https://doi.org/10.5281/zenodo.6120249">Zenodo 6120249</a>，原文说明含TCR氨基酸序列、患者克隆汇总、diversity、Kmer、cytotoxicity score；本轮该Zenodo API请求超时，未检查其具体表头</td>
+<td>有细胞状态及疾病表型；原始5′VDJ支持覆盖V区的重处理。公开处理表是否含完整FR核苷酸序列与可连接的cell barcode，本轮未核实；氨基酸或CDR3表不能替代完整V序列。补充表里的EGAC00001002240是访问委员会编号</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.immuni.2023.10.013">Terekhova 2023</a></td>
+<td>166名健康供者、317份纵向样本、25–85岁；约200万PBMC，Mantena使用约100万T细胞。scRNA/TCR/BCR、20种蛋白标记、年龄与细胞亚群</td>
+<td><a href="https://www.synapse.org/Synapse:syn49637038">Synapse syn49637038</a>；<a href="https://registry.opendata.aws/singlecellhumanbloodatlas/">官方AWS目录</a>明确列fastq.gz、clonotype CSV、RDS/H5AD矩阵、metadata CSV与FCS，资源标为Controlled Access。已核对文件类别，未登录下载个体文件</td>
+<td>可连接V序列与CD4/CD8、记忆/初始状态、年龄、克隆扩增及纵向变化。不是现成的胚系二倍体分型表；供者内表达序列推断与细胞克隆选择会影响结果</td>
+</tr>
+</tbody>
+</table>
+<p>这三个队列是真实使用过的天然allele—细胞表型资料，信息密度高于只有CDR3与V基因名称的数据。原论文已证明能够从其VDJ资料进行allele匹配；本轮没有把处理表达矩阵的可视化入口视为完整VDJ文件已取得。</p>
+<h3>N03　pmTR，Dekker 2022：公开序列及人群计数最完整的一类</h3>
+<p>原始研究：<a href="https://doi.org/10.1038/s41435-022-00171-x">pmTR database: population matched germline allelic variants of T-cell receptor loci</a>。2,548人、26个人群、5个超级人群；论文的功能基因集合包含205 TRAV、249 TRBV、16 TRGV及5 TRDV alleles，采用至少4条单倍型支持的筛选口径。</p>
+<p><strong>实际数据与获取。</strong><a href="https://pmtrig.lumc.nl/">pmTR网站</a>可访问，本轮未核对其交互导出；出版商<a href="https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41435-022-00171-x/MediaObjects/41435_2022_171_MOESM2_ESM.xlsx">补充xlsx</a>已实际下载，含7张表。S2 TRA、S3 TRB等包含allele ID、IMGT对应、置信级别、完整SEQUENCE、多个既有资源的对应关系、26个人群的单倍型计数及AFR/AMR/EAS/EUR/SAS汇总；还提供RSS等区域资料。AS1为已知、AS2为新allele且≥19条支持单倍型、AS3为4–18条。<a href="https://github.com/JulianDekker/PMalleleFinder">PMalleleFinder代码</a>公开。</p>
+<p><strong>FR—表型能力。</strong>可直接支撑多基因FR变异定位、同义/非同义分类、人群分布及与CDR的比较。这里的“functional”是序列/基因注释，不是实测表达、亲和力或信号。表中没有同个体的T细胞状态、受体使用比例或实验功能；单靠该表无法完成FR—功能关联。底层短读VCF、参考缺失和同源基因分辨率限制也不能忽略。</p>
+<h3>N04　Corcoran 2023：跨四类TCR链的天然参考序列</h3>
+<p>原始研究：<a href="https://doi.org/10.1016/j.immuni.2023.01.026">Archaic humans have contributed to large-scale variation in modern human T cell receptor genes</a>。45名供者、4个祖源组，报告175个新增V/J alleles；包含α、β、γ、δ链。</p>
+<p><strong>实际数据与获取。</strong><a href="https://gkhlab.gitlab.io/tcr/sequences/">作者序列下载页</a>公开各基因段FASTA。本轮实际取得TRAV 135条、TRBV 131条；这是当前下载文件记录数，含既有与新增序列，不能等同175个新增alleles。还提供<a href="https://gkhlab.gitlab.io/tcr/populations/">人群展示页</a>。本轮没有核实原始AIRR读段与完整供者元数据的下载条件。</p>
+<p><strong>FR—表型能力。</strong>公开V序列可用于天然FR位点目录、跨资源一致性核对。文章的TRGV4—BTNL3反应实验属于γδTCR的特定天然差异，不能推广为大量αβTCR FR—HLA功能测量。FASTA本身不带每个allele的实验功能值。</p>
+<h3>N05　Omer 2022：可直接取得的个体分型与受体使用表</h3>
+<p>原始研究：<a href="https://doi.org/10.1186/s13073-021-01008-4">T cell receptor beta germline variability is revealed by inference from repertoire data</a>。DS1全长28人、DS2单细胞25人；DS3部分V序列219个分型；DS4部分V序列786个分型。论文另一段TRBD2分析写768人，不能将其与786个分型口径混用。报告39个未记录TRBV allele及31个上游序列。</p>
+<p><strong>实际数据与获取。</strong><a href="https://github.com/omaviv/TCR_genotype/tree/master/figures/data">作者数据目录</a>公开。已实际下载核对：</p>
+<ul>
+<li>full_length_undocumented_alleles.tsv：24行，字段含FULL_ALLELE_NAME、DS1_subjects、DS2_subjects、gapped_sequence、ungapped_sequence及外部资源对应；该文件24行不是全论文39个新增allele总数。</li>
+<li>HCV_Genotypes_filtered.tab：2,037行，字段GENE、ALLELES、COUNTS、TOTAL、GENOTYPED_ALLELES、SUBJECT及推断质控量。</li>
+<li>Adaptive_TRBJ_gene_usage.tab：49,262行，字段j_gene、productive、vj_in_frame、N、subject。</li>
+<li>仓库另列大队列分型表、D/J配对表、部分V序列allele表；本轮未下载全部大表。</li>
+</ul>
+<p><strong>FR—表型能力。</strong>这是有供者ID和使用计数的资源，可分析推断allele与受体使用关系；全长小队列能够识别更多FR差异。DS3/DS4大队列覆盖不足，全长FR1/FR2等位点不能由短CDR3邻域恢复。TRBD2—TRBJ使用偏倚有证据，但位置是D段，不能写成FR蛋白效应。AIRR表达推断不等于直接测到二倍体基因组：未表达、低丰度、同源比对及引物偏倚都会影响分型。</p>
+<h3>N06　Russell 2022：多遗传位点与productive/non-productive重排表型</h3>
+<p>原始研究：<a href="https://doi.org/10.7554/eLife.73475">Combining genotypes and T cell receptor distributions to infer genetic loci determining V(D)J recombination probabilities</a>。发现队列398人，SNP芯片及插补后超过3,500万SNP/indel，平均每人235,054条不同TCRβ核苷酸序列；约18% non-productive。独立验证队列94人，有α/β受体库，但只有2个与发现分析重叠的验证SNP，不能当作另一套全基因组FR分型。</p>
+<p><strong>实际数据与获取。</strong>原始发现基因型为dbGaP phs001918，受权限控制；处理数据<a href="https://doi.org/10.5281/zenodo.5719520">Zenodo 5719520</a>本轮API确认open，列emerson_parsed_TCRB.tgz（3.49 GB）、emerson_snp_rs_data.tsv（1.59 GB）、gwas_id_mapping.tsv、祖源PC与TRBD2 allele表。验证资料<a href="https://doi.org/10.5281/zenodo.5719516">Zenodo 5719516</a>也为open，列SNP基因型TSV、α/β解析受体库及PC表；原始验证受体库PRJNA762269。<a href="https://github.com/phbradley/tcr-gwas">分析代码</a>公开。因此，不能简单把整个资源归类为“基因型均不可公开取得”。本轮核对仓库说明及Zenodo文件清单，未下载数GB的完整矩阵。</p>
+<p><strong>FR—表型能力。</strong>现成表型包括V/D/J使用、剪切、N插入、P核苷酸，分别分析productive与non-productive；这是区分重排层面与后续蛋白选择的有用资料。现有受体库以CDR3邻域为主，不能直接读出全部FR；SNP/插补矩阵也不等于准确的完整V allele及拷贝数分型。其关联可能来自RSS、调控、结构变异或连锁，不能直接归因于FR。94人验证集的2个SNP尤其不能承担大量FR位点分析。</p>
+<h3>N07　Huang 2026 gAIRR-wgs：1,492人图谱，个体分型受限</h3>
+<p>原始研究：<a href="https://doi.org/10.1093/bib/bbag441">gAIRR-wgs</a>。Taiwan Biobank 1,492人，782个TR alleles，其中450个IMGT未收录；109个新增TRV allele频率超过1%。另以HPRC组装作校验。</p>
+<p><strong>实际数据与获取。</strong><a href="https://github.com/AnthonyDNA/gAIRR-wgs">代码</a>公开；论文指向的<a href="https://doi.org/10.5281/zenodo.17596404">Zenodo 17596404</a>本轮API确认为restricted，files列表为空。原始TWB访问需审批，不能把“存入Zenodo”写成公开下载个体矩阵。Supplementary Table包含论文结果，但本轮未取得其xlsx，不能将其当作已检查的完整序列/频率表。</p>
+<p><strong>FR—表型能力。</strong>大样本天然分型及频率资源；论文没有交付配对的FR表达/结合实验或受体库功能读出。仅取得分型仍只能分析遗传分布。TWB可能存在其他表型并不等于已获可连接的当前数据。</p>
+<h3>N08　Rodriguez 2023：公开长读段可核对完整FR与连锁背景</h3>
+<p>原始研究：<a href="https://doi.org/10.1016/j.xgen.2022.100228">Targeted long-read sequencing facilitates phased diploid assembly and genotyping of the human T cell receptor alpha, delta, and beta loci</a>。测序11人，含两个亲子三人组及5名无关供者；allele统计用9个互不相关的样本，不能把测序人数写成9。</p>
+<p><strong>实际数据与获取。</strong>原始BAM在SRA PRJNA555323，代码<a href="https://doi.org/10.5281/zenodo.7173321">Zenodo 7173321</a>；论文提供相位组装、变异和allele表。已核对全文数据声明及accession，未下载BAM。</p>
+<p><strong>FR—表型能力。</strong>可核对完整V区、单倍型、拷贝数/结构差异及FR—非编码连锁背景。缺少配对的功能或细胞表型，且人数小；职责是序列与分型验证。</p>
+<h3>N09　Ford 2025 ImmunoTyper2：大规模分型与临床关联的边界</h3>
+<p>原始研究：<a href="https://doi.org/10.1101/gr.280314.124">ImmunoTyper2</a>。590个亲子三人组的遗传一致性测试、40份HPRC校验；另外461名COVID-19患者，分析TRAV等allele与严重度。</p>
+<p><strong>实际数据与获取。</strong><a href="https://github.com/algo-cancer/ImmunoTyper2">分型代码</a>和<a href="https://github.com/michael-ford/ImmunoTyper2-methods">方法仓库</a>公开；方法仓库含公共WGS下载索引与校验输出。本轮未在仓库目录中核实COVNET逐患者基因型—临床标签配对表公开可取。</p>
+<p><strong>FR—表型能力。</strong>展示了天然V allele—临床表型的批量分析，但患者队列只包含TRAV、IGKV、IGHV，不能声称已分析TRBV。4个TRAV nominal关联均未通过FDR。allele存在/缺失还混合FR、CDR、同义变化与基因剂量，论文不构成已证实的FR—COVID严重度关系。</p>
+<h3>N10　Tan 2024 RfuWAS：基因组—受体库配对及公开预测权重</h3>
+<p>原始研究：<a href="https://doi.org/10.1038/s42003-024-07010-x">Interpretable GWAS by linking clinical phenotypes to quantifiable immune repertoire components</a>。659人的WGS和纵向全血RNA-seq用于受体库关联；还分析398人的插补基因型—受体库资料。UK Biobank 337,122人部分是遗传预测的受体库特征，不能称为337,122人实测TCR。</p>
+<p><strong>实际数据与获取。</strong>原始资料涉及dbGaP phs001442/phs001918及ImmuneAccess。已下载<a href="https://github.com/YuhaoTan2/RfuWAS/blob/main/models/lasso_weights_tsv.zip">公开lasso权重zip</a>，含1,351个TSV模型；字段为CHROM、POS_hg19、RSID、REF、ALT、weight、allele_freq。仓库提供这些权重，不是同供者完整FR序列和表达矩阵。</p>
+<p><strong>FR—表型能力。</strong>可核对哪些遗传位点预测受体库cluster丰度；其多位点模型同时涉及HLA和TCR区域。全血RNA提取的CDR3与预测权重不能确定全部FR allele，也不能把权重等同于FR替换效应。与Russell部分队列重叠，不能当作独立人群重复验证。</p>
+<h3>N11　Ng 2025：250名免疫治疗患者的基因组—V使用关联</h3>
+<p>原始研究：<a href="https://doi.org/10.1126/sciadv.adu3461">Defining the genetic determinants of CD8+ T cell receptor repertoire in context of immune checkpoint blockade</a>。250名患者，486,469个芯片SNP，CD8细胞bulk RNA-seq；179人有治疗前后配对。读出含42个TRAV、47个TRBV的使用、治疗响应背景和生存。</p>
+<p><strong>实际数据与获取。</strong>个体原始基因型在EGA EGAS00001008189，需数据使用协议；<a href="https://github.com/yang-luo-lab/TCR-HLA">GitHub</a>及<a href="https://doi.org/10.5281/zenodo.15322401">Zenodo 15322401</a>有图表分析数据与代码。本轮目录核对到TRBV19/TRBV28的glm.linear文件、汇总及肿瘤反应性R对象；Zenodo列6.14 MB仓库zip。没有据此确认完整个体基因型公开。</p>
+<p><strong>FR—表型能力。</strong>提供真实临床背景下的遗传—V使用关联；未系统分型TCR FR编码alleles。cis SNP或V基因使用关联不能证明FR氨基酸效应，HLA与非编码调控也会影响使用。</p>
+<h3>N12　Luo 2019：全球人群TRBV序列及拷贝数参照</h3>
+<p>原始研究：<a href="https://doi.org/10.26508/lsa.201800221">Worldwide genetic variation of the IGHV and TRBV immune receptor gene families in humans</a>。TRBV部分286名供者、超过100个人群，短读WGS；包含SNV、allele与拷贝数差异。</p>
+<p><strong>实际数据与获取。</strong>论文列SGDP公开原始数据PRJEB9586，以及受控部分EGAS00001001959；称过滤读段在<a href="https://github.com/songlab-cal/SGDP_IGHV_TRBV">作者仓库</a>。本轮核对全文声明，但仓库README请求没有返回可读内容，未将过滤读段可下载性记作已验证。</p>
+<p><strong>FR—表型能力。</strong>可作天然TRBV变异及拷贝数的人群参照；不含配对功能读出。作者明确其分型用于汇总变异度，方法不是为准确分型每个个体设计，不能直接作为高置信个体FR关联矩阵。</p>
+<h2>二、人工改造与人工筛选</h2>
+<h3>A01　Rosenberg 2024：当前获取条件最清楚的多突变FR实验资料</h3>
+<p>原始研究：<a href="https://doi.org/10.3389/fimmu.2024.1345368">Enhanced T cell receptor specificity through framework engineering</a>。在一个已工程化的HIV SL9/HLA-A2受体868-Z11中，构建α链778种、β链839种替换；扫描CDR及两侧framework。1,617是替换库规模，不能写成1,617个FR位置，亦不是完整V区所有FR位点的扫描。</p>
+<p><strong>实际数据与获取。</strong><a href="https://doi.org/10.5281/zenodo.10685013">Zenodo 10685013</a>本轮确认open：alldata.zip 1,664,239,063字节，readme.docx已下载读取。README列出Figure 2参考/筛选后的MiSeq双端FASTQ、PACT fitness score、热图文件；Figure 1流式FCS及MFI/滴定；Figure 4 SPR原始曲线与拟合；Figure 6 IL-2 ELISA及特异性fingerprint资料。全zip本轮未下载，具体数值矩阵表头未检查，档案内容描述依据作者README。</p>
+<p><strong>FR—功能能力。</strong>多突变筛选使用anti-cMyc及1 nM pMHC四聚体，可比较突变的筛选富集；少数选定突变另有SPR、逃逸肽、细胞IL-2验证。整库fitness受展示、折叠和结合共同影响，不是每个替换的独立KD/信号测量。关键G104βP对应IMGT119、FR4；资料中的T226K/G234P是构建体编号，分别对应受体T96K/G104P。人工扫描可以支持FR能够影响结合/特异性的机制证据，但不能替代天然人群allele效应测量。</p>
+<h3>A02　Sharma &amp; Kranz 2018：87位置扫描，FR界面覆盖较多</h3>
+<p>原始研究：<a href="https://doi.org/10.1074/jbc.M117.814152">Subtle changes at the variable domain interface of the T-cell receptor can strongly increase affinity</a>。一个T1-S18.45受体背景：45个α位置、42个β位置；其中43个CDR位置、31个Vα/Vβ界面位置及13个其他framework表面位置。44个非CDR位置值得关注，但此分类不是统一IMGT编号下的天然FR变异清单。</p>
+<p><strong>实际数据与获取。</strong>全文公开提供逐位置/替换富集热图；PMC列补充DOCX，本轮访问收到HTML挑战页，未取得有效DOCX。未核实公开的原始NGS accession或机器可读fitness全表。因此，可以核对大量位置的实验结果，不能把它列为已经拿到完整DMS矩阵的资源。</p>
+<p><strong>FR—功能能力。</strong>读出为酵母展示及MART-1/HLA-A2选择富集；个别突变另测亲和力、稳定性。背景受体已经稳定化及亲和力成熟，框架效应受具体αβ配对和CDR背景限制。</p>
+<h3>A03　Thomas 2019：天然受体的大库人工表达筛选，不是天然allele关联</h3>
+<p>原始研究：<a href="https://doi.org/10.1038/s41467-019-12441-w">Framework engineering to produce dominant T cell receptors with enhanced antigen-specific function</a>。初始3名供者的884个clonotypes，追加2名供者的大库超过13万个α/β clonotypes，进行强/弱内源TCR表达筛选，随后重建framework并验证表达/功能。正文报告每条链77个framework位置中，α链63处、β链68处有特定氨基酸在强表达库富集。</p>
+<p><strong>实际数据与获取。</strong>出版商补充PDF已下载，15页。Supplementary Table 1（第13–14页，已渲染核对）按IMGT FR1、FR2、FR3位置列出强表达库富集的氨基酸；大库α/β分析使用Bonferroni校正、p&lt;0.00001，小库α分析未作多重校正。表中给出选中的氨基酸，不给每种替换的效应量或完整计数。Supplementary Table 2（第15页）给各TRAV/TRBV在强、弱表达库中的百分比。因而已有可获取的多位置结果与V使用表，不能把整项研究都归为无公开数据。完整序列及其他数据声明为向作者合理请求；测序声明SUB6223064是提交编号，本轮未核实可下载PRJNA/SRR对应。</p>
+<p><strong>FR—表达能力。</strong>天然受体大库经人工筛选，可支持跨V基因framework序列与表达强弱的统计关系；它与人为制造单点替换的DMS不同。不同V基因、CDR3及αβ配对背景一起变化，不能作为同V基因天然FR allele的位点效应。人工LRY重建部分属于工程因果证据。大clonotype数量来自少数供者，也不等于大量独立胚系分型个体。</p>
+<h2>三、数据适用性核对结论</h2>
+<table>
+<thead>
+<tr>
+<th>当前资料能承担的分析</th>
+<th>符合的数据</th>
+<th>不能据此回答的部分</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多基因天然FR序列与人群分布</td>
+<td>pmTR补充表；Mantena、Corcoran公开FASTA；长读相位资源</td>
+<td>没有表型时，不能得到FR表达/结合效应</td>
+</tr>
+<tr>
+<td>天然allele与细胞状态关联</td>
+<td>Mantena使用的三个5′单细胞队列</td>
+<td>allele关联不能自动拆解为每个FR位置的因果效应</td>
+</tr>
+<tr>
+<td>天然遗传位点与重排/受体使用关联</td>
+<td>Russell、Omer；RfuWAS与Ng资料各有适用读出</td>
+<td>短受体片段、芯片或插补不能保证完整FR分型；关联可能来自非编码、RSS、HLA及连锁</td>
+</tr>
+<tr>
+<td>跨V基因天然framework与表达强弱的关系</td>
+<td>Thomas强/弱库及公开补充表</td>
+<td>不同基因、CDR3、配对背景共同变化，不能识别同V天然allele的独立位点效应</td>
+</tr>
+<tr>
+<td>批量人工FR替换对实验读出的影响</td>
+<td>Rosenberg公开档案；Sharma 87位置结果</td>
+<td>人工背景的DMS分数不能当作天然人群allele的效应值；单一受体也不能代表全部V基因</td>
+</tr>
+</tbody>
+</table>
+<p>获取核对分为“实际下载并检查字段”“官方档案确认存在与权限”“论文声明，未验证具体文件”三种，在06_数据_清单.tsv逐条记录。来源包07_数据_来源保存实际取得的表、FASTA、档案元数据和全文；数GB原始数据未下载。没有访问受控个体数据，也没有将未检查的表称为已经可直接分析。</p></main></body></html>

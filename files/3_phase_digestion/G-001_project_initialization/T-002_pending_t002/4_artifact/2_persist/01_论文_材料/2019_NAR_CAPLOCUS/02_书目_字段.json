@@ -1,0 +1,62 @@
+{
+  "archive_id": "2019_NAR_CAPLOCUS",
+  "title": "Determination of local chromatin interactions using a combined CRISPR and peroxidase APEX2 system",
+  "authors": [
+    "Wenqing Qiu",
+    "Zhijiao Xu",
+    "Min Zhang",
+    "Dandan Zhang",
+    "Hui Fan",
+    "Taotao Li",
+    "Qianfeng Wang",
+    "Peiru Liu",
+    "Zaihua Zhu",
+    "Duo Du",
+    "Minjia Tan",
+    "Bo Wen",
+    "Yun Liu"
+  ],
+  "journal_or_book": "Nucleic Acids Research",
+  "publication_year": "2019",
+  "volume": "47",
+  "issue": "9",
+  "pages_or_article_number": "e52",
+  "doi": "10.1093/nar/gkz134",
+  "pmid": "30805613",
+  "pmcid": "PMC6511869",
+  "liu_role": "末位作者、通讯作者",
+  "liu_role_evidence": "JATS Yun Liu关联COR1；PDF第1页作者星号与通讯注释。",
+  "subject_terms_from_title": "局部染色质互作；CRISPR；APEX2",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2019_NAR_CAPLOCUS/01_论文_原文.pdf",
+      "sha256": "38377bcf854f9101b78011c57f523c9a7dd36c33852f56a3b9494eb4db929a8b",
+      "pages": 14,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2019_2019_NAR_CAPLOCUS.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2019_NAR_CAPLOCUS",
+    "year": 2019,
+    "title": "Determination of local chromatin interactions using a combined CRISPR and peroxidase APEX2 system",
+    "doi": "10.1093/nar/gkz134",
+    "role": "Last/senior author candidate; lab page highlighted",
+    "source": "Lab page #19",
+    "status": "exists",
+    "file": "2019_2019_NAR_CAPLOCUS.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1093/nar/gkz134",
+    "europe_pmc": "https://europepmc.org/article/MED/30805613"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": "2019-02-26",
+    "crossref_print": "2019-05-21",
+    "europe_pmc_first_publication": "2019-05-01"
+  },
+  "download_attempts": []
+}

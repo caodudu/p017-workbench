@@ -1,0 +1,61 @@
+{
+  "archive_id": "2014_AJHG_GeMes",
+  "title": "GeMes, Clusters of DNA Methylation under Genetic Control, Can Inform Genetic and Epigenetic Analysis of Disease",
+  "authors": [
+    "Yun Liu",
+    "Xin Li",
+    "Martin J Aryee",
+    "Tomas J Ekström",
+    "Leonid Padyukov",
+    "Lars Klareskog",
+    "Amy Vandiver",
+    "Ann Zenobia Moore",
+    "Toshiko Tanaka",
+    "Luigi Ferrucci",
+    "M Daniele Fallin",
+    "Andrew P Feinberg"
+  ],
+  "journal_or_book": "The American Journal of Human Genetics",
+  "publication_year": "2014",
+  "volume": "94",
+  "issue": "4",
+  "pages_or_article_number": "485-495",
+  "doi": "10.1016/j.ajhg.2014.02.011",
+  "pmid": "24656863",
+  "pmcid": "PMC3980524",
+  "liu_role": "共同第一作者",
+  "liu_role_evidence": "PDF第1页Yun Liu与Xin Li均带上标9；页脚注释9说明These authors contributed equally。",
+  "subject_terms_from_title": "GeMes；遗传控制的甲基化簇；疾病遗传与表观遗传分析",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2014_AJHG_GeMes/01_论文_原文.pdf",
+      "sha256": "04312f72831e636043f6ffe58c188976db68ff25e32495609c85b91251360ec0",
+      "pages": 11,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2014_2014_AJHG_GeMes.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2014_AJHG_GeMes",
+    "year": 2014,
+    "title": "GeMes, clusters of DNA methylation under genetic control, can inform genetic and epigenetic analysis of disease",
+    "doi": "10.1016/j.ajhg.2014.02.011",
+    "role": "Co-first author; lab page marks Liu Y#",
+    "source": "Lab page #4",
+    "status": "exists",
+    "file": "2014_2014_AJHG_GeMes.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1016/j.ajhg.2014.02.011",
+    "europe_pmc": "https://europepmc.org/article/MED/24656863"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": null,
+    "crossref_print": "2014-04",
+    "europe_pmc_first_publication": "2014-03-20"
+  },
+  "download_attempts": []
+}

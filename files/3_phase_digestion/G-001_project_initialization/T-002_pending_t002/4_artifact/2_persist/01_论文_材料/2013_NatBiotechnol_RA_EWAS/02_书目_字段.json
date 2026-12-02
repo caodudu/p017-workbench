@@ -1,0 +1,66 @@
+{
+  "archive_id": "2013_NatBiotechnol_RA_EWAS",
+  "title": "Epigenome-wide association data implicate DNA methylation as an intermediary of genetic risk in rheumatoid arthritis",
+  "authors": [
+    "Yun Liu",
+    "Martin J Aryee",
+    "Leonid Padyukov",
+    "M Daniele Fallin",
+    "Espen Hesselberg",
+    "Arni Runarsson",
+    "Lovisa Reinius",
+    "Nathalie Acevedo",
+    "Margaret Taub",
+    "Marcus Ronninger",
+    "Klementy Shchetynsky",
+    "Annika Scheynius",
+    "Juha Kere",
+    "Lars Alfredsson",
+    "Lars Klareskog",
+    "Tomas J Ekström",
+    "Andrew P Feinberg"
+  ],
+  "journal_or_book": "Nature Biotechnology",
+  "publication_year": "2013",
+  "volume": "31",
+  "issue": "2",
+  "pages_or_article_number": "142-147",
+  "doi": "10.1038/nbt.2487",
+  "pmid": "23334450",
+  "pmcid": "PMC3598632",
+  "liu_role": "共同第一作者",
+  "liu_role_evidence": "PDF第1页Yun Liu、Martin J. Aryee、Leonid Padyukov、M. Daniele Fallin均带上标12，注释12为同等贡献。",
+  "subject_terms_from_title": "类风湿关节炎；表观基因组关联；DNA甲基化与遗传风险",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2013_NatBiotechnol_RA_EWAS/01_论文_原文.pdf",
+      "sha256": "8e58953465303e13c05865c01c1001307e58841d73b7c6c28fae5c1bdd52ca3e",
+      "pages": 7,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2013_2013_NatBiotechnol_RA_EWAS.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2013_NatBiotechnol_RA_EWAS",
+    "year": 2013,
+    "title": "Epigenome-wide association data implicate DNA methylation as an intermediary of genetic risk in rheumatoid arthritis",
+    "doi": "10.1038/nbt.2487",
+    "role": "Co-first author; lab page marks Liu Y#",
+    "source": "Lab page #3",
+    "status": "exists",
+    "file": "2013_2013_NatBiotechnol_RA_EWAS.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1038/nbt.2487",
+    "europe_pmc": "https://europepmc.org/article/MED/23334450"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": "2013-01-20",
+    "crossref_print": "2013-02",
+    "europe_pmc_first_publication": "2013-01-20"
+  },
+  "download_attempts": []
+}

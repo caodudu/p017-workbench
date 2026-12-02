@@ -1,0 +1,71 @@
+{
+  "archive_id": "2009_BookChapter_VDJ_recombination",
+  "title": "Temporal and Spatial Regulation of V(D)J Recombination: Interactions of Extrinsic Factors with the RAG Complex",
+  "authors": [
+    "Yun Liu",
+    "Li Zhang",
+    "Stephen Desiderio"
+  ],
+  "journal_or_book": "V(D)J Recombination",
+  "publication_year": "2009",
+  "volume": "650",
+  "issue": null,
+  "pages_or_article_number": "157-165",
+  "doi": "10.1007/978-1-4419-0296-2_13",
+  "pmid": "19731809",
+  "pmcid": "PMC2875152",
+  "liu_role": "第一作者",
+  "liu_role_evidence": "Crossref、Europe PMC及NCBI作者稿XML均列Yun Liu、Li Zhang、Stephen Desiderio，Yun Liu为第1位。",
+  "subject_terms_from_title": "V(D)J重排；时间与空间调控；RAG复合体",
+  "material_status": "作者稿XML原文；PDF未取得",
+  "files": {
+    "xml": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2009_BookChapter_VDJ_recombination/01_论文_原文.xml",
+      "sha256": "c103bb3273fd06188673e59a3b08acc0caae8deb56a26268b932ede5af62b49f",
+      "origin": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=2875152",
+      "version": "NCBI作者稿XML；正文及参考文献存在；附图仅XML指向，图像文件未取得"
+    }
+  },
+  "old_record": {
+    "id": "2009_BookChapter_VDJ_recombination",
+    "year": 2009,
+    "title": "Temporal and spatial regulation of V(D)J recombination: Interactions of extrinsic factors with the RAG complex",
+    "doi": "10.1007/978-1-4419-0296-2_13",
+    "role": "First author book chapter",
+    "source": "Lab page book chapter #1",
+    "status": "not_found",
+    "file": "",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1007/978-1-4419-0296-2_13",
+    "europe_pmc": "https://europepmc.org/article/MED/19731809"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": null,
+    "crossref_print": "2009",
+    "europe_pmc_first_publication": "2009-01-01"
+  },
+  "download_attempts": [
+    {
+      "url": "https://europepmc.org/articles/PMC2875152?pdf=render",
+      "retrieved_utc": "2026-09-30T07:33:59.696027+00:00",
+      "status": 403,
+      "final_url": "https://europepmc.org/articles/PMC2875152?pdf=render",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 5573,
+      "result": "not a usable PDF"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2875152/pdf/",
+      "retrieved_utc": "2026-09-30T07:34:00.308892+00:00",
+      "status": 403,
+      "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2875152/pdf/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 134,
+      "result": "not a usable PDF"
+    }
+  ]
+}

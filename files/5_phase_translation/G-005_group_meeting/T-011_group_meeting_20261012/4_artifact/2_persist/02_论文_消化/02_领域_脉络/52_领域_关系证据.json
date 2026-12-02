@@ -1,0 +1,757 @@
+{
+  "checked_on": "2026-10-10",
+  "nodes": {
+    "main": {
+      "id": "main",
+      "doi": "10.1038/s41467-026-73730-9",
+      "title": "A multi-ethnic reference map of T cell receptor germline diversity reveals evidence of natural selection on alpha chain genes",
+      "label": "Mantena et al.",
+      "year": "2026",
+      "subtitle": "本文：多祖源TCR胚系图谱",
+      "achieved": "以2,719人长读长及分相组装构建四链V/D/J图谱，结合自然选择分析与522名单细胞供者表型关联。",
+      "scope": "四链V/D/J；638 V、6 D、160 J总等位；326 V、6 D、109 J常见等位。",
+      "questions": "同时处理胚系遗传差异、祖源分布、选择与外周单细胞表型。",
+      "local_pdf": "../../01_论文_材料/01_组会_论文.pdf",
+      "heading_prefix": null,
+      "cited_by_count": 1,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1038/s41467-026-73730-9",
+      "source": "https://doi.org/10.1038/s41467-026-73730-9",
+      "ref_in_current": 0
+    },
+    "rss": {
+      "id": "rss",
+      "doi": "10.1084/jem.179.5.1707",
+      "title": "Level of human TCRBV3S1 (V beta 3) expression correlates with allelic polymorphism in the spacer region of the recombination signal sequence.",
+      "label": "Posnett et al.",
+      "year": "1994",
+      "subtitle": "RSS天然差异与V基因使用",
+      "achieved": "在家系及无亲缘供者中比较BV3两种RSS spacer等位；CD4细胞BV3比例在两种纯合与杂合供者中分别为1.2%、8.1%、4.7%。",
+      "scope": "天然关联；未通过编辑单个spacer位点完成因果验证。",
+      "questions": "非编码胚系差异能否对应成熟细胞的V基因使用？",
+      "local_pdf": "papers/09_1994_RSS表达差异.pdf",
+      "heading_prefix": "3.1",
+      "cited_by_count": 81,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1084/jem.179.5.1707",
+      "source": "https://doi.org/10.1084/jem.179.5.1707",
+      "ref_in_current": 27
+    },
+    "sub": {
+      "id": "sub",
+      "doi": "10.1086/321297",
+      "title": "Sequence Variation and Linkage Disequilibrium in the Human T-Cell Receptor β (TCRB) Locus",
+      "label": "Subrahmanyan et al.",
+      "year": "2001",
+      "subtitle": "TRB群体变异与LD",
+      "achieved": "四个人群各10人，扫描63个V基因分布区域中的55,848 bp/人，发现279个SNP与9个失功能变异；比较LD和中性模拟。",
+      "scope": "区域跨度553 kb，不等于每人连续测了553 kb；未检出显著偏离中性的选择信号。",
+      "questions": "人群TRB遗传差异、失功能与LD能够怎样被测量？",
+      "local_pdf": "papers/11_2001_TRB群体变异.pdf",
+      "heading_prefix": "3.2",
+      "cited_by_count": 56,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1086/321297",
+      "source": "https://doi.org/10.1086/321297",
+      "ref_in_current": null
+    },
+    "imgt": {
+      "id": "imgt",
+      "doi": "10.1093/nar/gkg085",
+      "title": "IMGT, the international ImMunoGeneTics database(R)",
+      "label": "Lefranc et al.",
+      "year": "2003",
+      "subtitle": "IMGT：统一参考与注释",
+      "achieved": "整合免疫基因序列、基因图谱、多态性、结构及标准术语，为跨研究的基因和序列单元提供参考。",
+      "scope": "2003是系统介绍论文；数据库创建于1989；参考记录不等于人群等位采样完整。",
+      "questions": "不同实验中的基因身份与等位序列怎样保持可比较？",
+      "local_pdf": "papers/10_2003_IMGT数据库.pdf",
+      "heading_prefix": "3.3",
+      "cited_by_count": 215,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1093/nar/gkg085",
+      "source": "https://doi.org/10.1093/nar/gkg085",
+      "ref_in_current": 26
+    },
+    "tra": {
+      "id": "tra",
+      "doi": "10.1007/s00439-005-0111-z",
+      "title": "Sequence diversity, natural selection and linkage disequilibrium in the human T cell receptor alpha/delta locus",
+      "label": "Mackelprang et al.",
+      "year": "2006",
+      "subtitle": "TRA/D区域变异与选择",
+      "achieved": "40人、57个V基因及侧翼，扫描55,822 bp/人，发现284个SNP；中国样本在约78 kb区域中有16个高Fst SNP，区域包含TRAV30及TRAV26-2。",
+      "scope": "支持区域选择解释；未验证单一因果位点。",
+      "questions": "从TRB群体测量推进到TRA/D，能否观察区域选择？",
+      "local_pdf": "papers/19_2006_TRA_D群体选择.pdf",
+      "heading_prefix": "3.4",
+      "cited_by_count": 22,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1007/s00439-005-0111-z",
+      "source": "https://doi.org/10.1007/s00439-005-0111-z",
+      "ref_in_current": 11
+    },
+    "gras": {
+      "id": "gras",
+      "doi": "10.1084/jem.20100603",
+      "title": "Allelic polymorphism in the T cell receptor and its impact on immune responses",
+      "label": "Gras et al.",
+      "year": "2010",
+      "subtitle": "天然TRBV9等位与pMHC识别",
+      "achieved": "在HLA-B*3501–EBV肽的TK3 TCR体系比较TRBV9*01/*02，以结构、结合和细胞实验研究Q55H对原肽及变异肽识别的影响。",
+      "scope": "特定TCR–肽–HLA体系；不证明所有等位均改变识别。",
+      "questions": "天然编码多态能否在具体配体体系中产生功能后果？",
+      "local_pdf": "papers/12_2010_TCR等位功能.pdf",
+      "heading_prefix": "3.5",
+      "cited_by_count": 100,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1084/jem.20100603",
+      "source": "https://doi.org/10.1084/jem.20100603",
+      "ref_in_current": 32
+    },
+    "luo": {
+      "id": "luo",
+      "doi": "10.26508/lsa.201800221",
+      "title": "Worldwide genetic variation of the IGHV and TRBV immune receptor gene families in humans",
+      "label": "Luo et al.",
+      "year": "2019",
+      "subtitle": "全球人群TRBV短读图谱",
+      "achieved": "SGDP短读资料中分析286人的TRBV基因序列、等位及拷贝数分布；部分同源基因组必须合并处理。",
+      "scope": "TRBV 286人与IGHV分支109人不同；不提供四链完整分相图谱。",
+      "questions": "短读资料能把胚系差异拓展到哪些人群，又在哪些基因失去分辨率？",
+      "local_pdf": "papers/13_2019_TRBV全球变异.pdf",
+      "heading_prefix": "3.6",
+      "cited_by_count": 30,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.26508/lsa.201800221",
+      "source": "https://doi.org/10.26508/lsa.201800221",
+      "ref_in_current": 19
+    },
+    "omer": {
+      "id": "omer",
+      "doi": "10.1186/s13073-021-01008-4",
+      "title": "T cell receptor beta germline variability is revealed by inference from repertoire data",
+      "label": "Omer et al.",
+      "year": "2022",
+      "subtitle": "AIRR资料反向推断TRB胚系",
+      "achieved": "全长资料53人、部分资料1,005人；发现39个未记录TRBV多态及31个上游序列，结合其他基因组资料检查推断结果。",
+      "scope": "全长与部分序列的信息量不同；不能从重排产物直接恢复已移除的RSS。",
+      "questions": "重排后的受体库能否反向发现个人继承的胚系等位？",
+      "local_pdf": "papers/14_2022_TRB等位推断.pdf",
+      "heading_prefix": "3.7",
+      "cited_by_count": 53,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1186/s13073-021-01008-4",
+      "source": "https://doi.org/10.1186/s13073-021-01008-4",
+      "ref_in_current": 21
+    },
+    "long": {
+      "id": "long",
+      "doi": "10.1016/j.xgen.2022.100228",
+      "title": "Targeted long-read sequencing facilitates phased diploid assembly and genotyping of the human T cell receptor alpha, delta, and beta loci",
+      "label": "Rodriguez et al.",
+      "year": "2022",
+      "subtitle": "靶向HiFi与二倍体分相组装",
+      "achieved": "TRA/D和TRB靶向捕获、PacBio HiFi与分相分析；11名测序对象、9名无亲缘新等位比较对象；84个新V/D/J/C等位。",
+      "scope": "未捕获TRG；84个含5个C等位，不能与本文V/D/J总数直接当作同口径。",
+      "questions": "复杂同源TCR区域怎样直接恢复两条染色体？",
+      "local_pdf": "papers/15_2022_TCR长读组装.pdf",
+      "heading_prefix": "3.8",
+      "cited_by_count": 33,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1016/j.xgen.2022.100228",
+      "source": "https://doi.org/10.1016/j.xgen.2022.100228",
+      "ref_in_current": 22
+    },
+    "cor": {
+      "id": "cor",
+      "doi": "10.1016/j.immuni.2023.01.026",
+      "title": "Archaic humans have contributed to large-scale variation in modern human T cell receptor genes",
+      "label": "Corcoran et al.",
+      "year": "2023",
+      "subtitle": "四链表达胚系与功能连接",
+      "achieved": "45名供者四链表达资料推断175个新增V/J等位，结合家系、双胞胎、Sanger及基因组资料；检查古人类渗入并在TRGV4–BTNL3/8体系验证等位功能。",
+      "scope": "此前已报告TRAV26-2剪接受体失功能变异；TRGV4渗入功能不是本文TRA选择的同一机制。",
+      "questions": "表达等位、人群分布、古人类来源与具体配体功能能否联合研究？",
+      "local_pdf": "papers/20_2023_TCR古人类正式版.pdf",
+      "heading_prefix": "3.9",
+      "cited_by_count": 40,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1016/j.immuni.2023.01.026",
+      "source": "https://doi.org/10.1016/j.immuni.2023.01.026",
+      "ref_in_current": 12
+    },
+    "hprc": {
+      "id": "hprc",
+      "doi": "10.1038/s41586-023-05896-x",
+      "title": "A draft human pangenome reference",
+      "label": "Liao et al.",
+      "year": "2023",
+      "subtitle": "HPRC：高质量多样化组装",
+      "achieved": "以47人的94条单倍型组装发布泛基因组初稿，展示多样化参考对单线性参考遗漏序列及结构变异分析的改进。",
+      "scope": "论文初稿47人；本文用HPRC release 2的227人。",
+      "questions": "群体TCR胚系研究能否取得可复用的高质量分相组装？",
+      "local_pdf": "papers/17_2023_人类泛基因组.pdf",
+      "heading_prefix": "4.1",
+      "cited_by_count": 1129,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1038/s41586-023-05896-x",
+      "source": "https://doi.org/10.1038/s41586-023-05896-x",
+      "ref_in_current": 24
+    },
+    "aou": {
+      "id": "aou",
+      "doi": "10.1038/s41467-024-44804-3",
+      "title": "Utility of long-read sequencing for All of Us",
+      "label": "Mahmoud et al.",
+      "year": "2024",
+      "subtitle": "AoU：长读测序技术试点",
+      "achieved": "通过小规模技术试点比较短读与长读在复杂医学相关基因、小变异及结构变异检测中的表现，提出云端可扩展流程。",
+      "scope": "技术试点不同于本文用的CDRv8 / 2,492人发行资料。",
+      "questions": "长读测序能力怎样成为大型人群项目的可用资源？",
+      "local_pdf": "papers/18_2024_AllofUs长读长.pdf",
+      "heading_prefix": "4.2",
+      "cited_by_count": 121,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1038/s41467-024-44804-3",
+      "source": "https://doi.org/10.1038/s41467-024-44804-3",
+      "ref_in_current": 25
+    },
+    "memory": {
+      "id": "memory",
+      "doi": "10.1016/j.celrep.2024.115098",
+      "title": "The T cell receptor sequence influences the likelihood of T cell memory formation",
+      "label": "Lagattuta et al.",
+      "year": "2024在线 / 2025期号",
+      "subtitle": "配对αβTCR与多种细胞状态",
+      "achieved": "联合961,531个单细胞的配对αβTCR与转录组，构建状态相关评分，包括TCR-mem；在抗原特异性细胞中检查，并以转导实验检验部分序列评分对应的激活差异。",
+      "scope": "先天样、CD4/CD8、调节性、记忆状态；正式版细胞数不是早期预印本数。",
+      "questions": "配对αβ信息能否扩展β链模型并解释多种状态？",
+      "local_pdf": "papers/05_2024_TCR记忆形成.pdf",
+      "heading_prefix": null,
+      "cited_by_count": 15,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1016/j.celrep.2024.115098",
+      "source": "https://doi.org/10.1016/j.celrep.2024.115098",
+      "ref_in_current": 73
+    }
+  },
+  "edges": {
+    "F1": {
+      "id": "F1",
+      "from": "sub",
+      "to": "tra",
+      "kind": "extension",
+      "label": "TRB群体重测序 → TRA/D",
+      "claim": "Mackelprang 2006引言明确将新TRA/D测量与Subrahmanyan 2001的TRB分析并列，说明共同为受体基因座的基因型–表型研究提供资料；参考表列出原论文。",
+      "gain": "从TRB推进到TRA/D；沿用群体频率、LD、功能区变异与选择问题，前作279 SNP与后作284 SNP分别属于不同基因座及扫描对象。",
+      "limit": "两篇同为40人不能被理解为相同数据；TRB中性检验未显著与TRA/D区域选择不同，不可强行写成一篇否定另一篇。",
+      "sources": [
+        {
+          "title": "Subrahmanyan et al. 2001",
+          "url": "https://doi.org/10.1086/321297",
+          "location": "p.381摘要；Subjects and Methods；Results及Fig.1–7",
+          "note": "TRB测量及中性解释。",
+          "local_file": "papers/11_2001_TRB群体变异.pdf"
+        },
+        {
+          "title": "Mackelprang et al. 2006",
+          "url": "https://doi.org/10.1007/s00439-005-0111-z",
+          "location": "Introduction p.255–256；参考表Subrahmanyan et al.2001",
+          "note": "本轮重新核对PDF中的引言及完整参考项。",
+          "local_file": "papers/19_2006_TRA_D群体选择.pdf"
+        }
+      ]
+    },
+    "F2": {
+      "id": "F2",
+      "from": "tra",
+      "to": "main",
+      "kind": "extension",
+      "label": "区域选择线索 → 大样本候选定位",
+      "claim": "本文Ref11在立题及技术局限中引用2006工作；两篇涉及TRAV30与TRAV26-2，前作在约78 kb区域报告高Fst，本文加入大样本iSAFE、单倍型及候选注释。",
+      "gain": "从40人、TRA/D局部重测序与区域性选择线索，推进到2,719人四链图谱与TRA选择定位。",
+      "limit": "基因重叠不证明同一因果变异；扫荡发生时间与候选变异起源时间不是同一量。本文并非首次报告人类TRA选择。",
+      "sources": [
+        {
+          "title": "本文：Ref11",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par4",
+          "location": "Introduction / Par4 / PDF起始页1",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=1"
+        },
+        {
+          "title": "本文：Ref11",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par5",
+          "location": "Introduction / Par5 / PDF起始页2",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=2"
+        },
+        {
+          "title": "Mackelprang et al. 2006",
+          "url": "https://doi.org/10.1007/s00439-005-0111-z",
+          "location": "Fig.2；p.259–260；Discussion p.262",
+          "note": "区域与包含TRAV30/TRAV26-2的基因列表已核对。",
+          "local_file": "papers/19_2006_TRA_D群体选择.pdf"
+        },
+        {
+          "title": "本文：选择定位",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par20",
+          "location": "Fig.4与Natural selection on TCR genes / PDF第6页",
+          "note": "本文定位仍保留两个紧密连锁候选。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=6"
+        }
+      ]
+    },
+    "F3": {
+      "id": "F3",
+      "from": "luo",
+      "to": "omer",
+      "kind": "reuse",
+      "label": "短读等位结果 → AIRR推断核验",
+      "claim": "Omer在Results的新TRBV等位核验中明确使用Luo的286人全基因组短读结果：DS1的12个未记录等位中6个在Luo资料出现，并另与pmTRIG和长读组装比较。",
+      "gain": "从基因组短读恢复基因，增加表达受体反推胚系的独立证据入口；先前发现用于支持部分新等位，而非抛弃短读结果。",
+      "limit": "6/12仅属于该DS1核验，不是全部39个TRBV等位；不是同一供者的DNA与RNA配对验证。",
+      "sources": [
+        {
+          "title": "Luo et al. 2019",
+          "url": "https://doi.org/10.26508/lsa.201800221",
+          "location": "TRBV结果与Methods；286人SGDP分支",
+          "note": "基因组短读发现及部分同源合并限制。",
+          "local_file": "papers/13_2019_TRBV全球变异.pdf"
+        },
+        {
+          "title": "Omer et al. 2022",
+          "url": "https://doi.org/10.1186/s13073-021-01008-4",
+          "location": "Results：DS1未记录等位核验；Additional file1 TableS5；Ref11",
+          "note": "全文中明确写出Luo的6/12核验关系，五处引用已记录。",
+          "local_file": "papers/14_2022_TRB等位推断.pdf"
+        }
+      ]
+    },
+    "F4": {
+      "id": "F4",
+      "from": "omer",
+      "to": "cor",
+      "kind": "citation",
+      "label": "TRB推断前史 → 四链表达研究",
+      "claim": "Corcoran的Discussion以Ref29引用Omer，指出既有TCR等位数据库记录有限，已有报道提示更多变异；随后展示四链的表达胚系与人群/功能资料。",
+      "gain": "已可从TRB受体资料推断胚系，随后研究推进到45人、四链及古人类来源/特定配体功能。",
+      "limit": "这里只证明具体前史引用及测量范围比较；Corcoran使用IgDiscover的源方法另引其2016论文Ref9，不把Omer画成其软件开发来源。",
+      "sources": [
+        {
+          "title": "Omer et al. 2022",
+          "url": "https://doi.org/10.1186/s13073-021-01008-4",
+          "location": "Results；全长与部分序列数据范围",
+          "note": "TRB推断已有具体证据。",
+          "local_file": "papers/14_2022_TRB等位推断.pdf"
+        },
+        {
+          "title": "Corcoran et al. 2023",
+          "url": "https://doi.org/10.1016/j.immuni.2023.01.026",
+          "location": "Discussion p.647（本地PDF第14页）；参考文献29",
+          "note": "正式PDF的Discussion及Omer参考项已重新核对；IgDiscover源方法是Ref9。",
+          "local_file": "papers/20_2023_TCR古人类正式版.pdf"
+        }
+      ]
+    },
+    "F5": {
+      "id": "F5",
+      "from": "cor",
+      "to": "main",
+      "kind": "extension",
+      "label": "已见等位与LoF → 基因组频率与选择",
+      "claim": "本文Results Par9明确报告127个V与19个J等位独立见于Corcoran；此前TRAV26-2剪接受体失功能证据，在本文中成为正选择候选之一。",
+      "gain": "从45人的表达胚系及具体功能证据，推进到2,719人组装中的常见频率、扩展基因单元与选择定位；基因组与表达入口互补。",
+      "limit": "新于IMGT不等于首次发现；Corcoran的TRGV4–BTNL渗入实验不能证明本文TRA选择机制；本文没有重做该配体实验。",
+      "sources": [
+        {
+          "title": "本文：Ref12",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par9",
+          "location": "Results > Population-scale discovery of TCR genetic diversity / Par9 / PDF起始页2",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=2"
+        },
+        {
+          "title": "本文：Ref12",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par44",
+          "location": "Methods > TCR allele discovery / Par44 / PDF起始页10",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=10"
+        },
+        {
+          "title": "Corcoran et al. 2023",
+          "url": "https://doi.org/10.1016/j.immuni.2023.01.026",
+          "location": "Fig.1–2；p.639剪接受体；Fig.7与p.646 TRGV4功能",
+          "note": "明确区分已发现序列、表达缺失与特定配体功能。",
+          "local_file": "papers/20_2023_TCR古人类正式版.pdf"
+        }
+      ]
+    },
+    "F6": {
+      "id": "F6",
+      "from": "long",
+      "to": "main",
+      "kind": "extension",
+      "label": "局部靶向分相 → 群体公共组装",
+      "claim": "本文引言Ref22将靶向HiFi二倍体分相作为克服复杂位点技术障碍的前作；本文使用公共全基因组HiFi和已生成组装读取TCR。",
+      "gain": "从11名靶向测序对象、9名无亲缘新等位分析对象的TRA/D+TRB，推进到多祖源群体四链V/D/J图谱。",
+      "limit": "技术能力延续不是复用相同捕获方案；前作84个包含5个C等位，本文图谱不含C；前作没有捕获TRG。",
+      "sources": [
+        {
+          "title": "本文：Ref22",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par5",
+          "location": "Introduction / Par5 / PDF起始页2",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=2"
+        },
+        {
+          "title": "Rodriguez et al. 2022",
+          "url": "https://doi.org/10.1016/j.xgen.2022.100228",
+          "location": "Table1；Results：phased assembly与novel alleles",
+          "note": "测序对象与等位计数的单位已区分。",
+          "local_file": "papers/15_2022_TCR长读组装.pdf"
+        }
+      ]
+    },
+    "F7": {
+      "id": "F7",
+      "from": "imgt",
+      "to": "main",
+      "kind": "reuse",
+      "label": "标准序列单元 → 参考基线",
+      "claim": "本文Methods Par39明确用2025-06-11下载的IMGT/GENE-DB作为比对参考，Par42按IMGT编码单元定义一字段并扩展定义二字段。",
+      "gain": "标准化基因身份使编码序列、扩展区域以及未收录序列的分类可比较；这是图谱的标准基线。",
+      "limit": "2003介绍论文不等于本文用了2003数据库；数据库未收录不能被写成无人在既往研究见过；新序列命名也参考VDJbase/OGRDB临时规则。",
+      "sources": [
+        {
+          "title": "本文：Ref26",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par7",
+          "location": "Results > Population-scale discovery of TCR genetic diversity / Par7 / PDF起始页2",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=2"
+        },
+        {
+          "title": "本文：Ref26",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par39",
+          "location": "Methods > TCR allele discovery / Par39 / PDF起始页9",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=9"
+        },
+        {
+          "title": "本文：Ref26",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par42",
+          "location": "Methods > TCR allele discovery / Par42 / PDF起始页9",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=9"
+        },
+        {
+          "title": "Lefranc et al. 2003",
+          "url": "https://doi.org/10.1093/nar/gkg085",
+          "location": "p.307–310系统介绍",
+          "note": "标准术语与数据库资源；原始标准与最新发行版区分。",
+          "local_file": "papers/10_2003_IMGT数据库.pdf"
+        }
+      ]
+    },
+    "F8": {
+      "id": "F8",
+      "from": "rss",
+      "to": "main",
+      "kind": "interpretation",
+      "label": "非编码关联 → 扩展基因单元",
+      "claim": "本文Results Par7直接以Ref27–30说明leader、剪接和RSS可能改变使用与功能，从而定义超出编码区的二字段基因单元。",
+      "gain": "早期天然RSS spacer与V基因使用关联，使本文有依据同时量化非编码胚系差异，而不只统计氨基酸替换。",
+      "limit": "本文没有对新RSS等位逐一实验验证；BV3使用比例也不是本文CITE-seq的表面CD3丰度。",
+      "sources": [
+        {
+          "title": "本文：Ref27",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par7",
+          "location": "Results > Population-scale discovery of TCR genetic diversity / Par7 / PDF起始页2",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=2"
+        },
+        {
+          "title": "Posnett et al. 1994",
+          "url": "https://doi.org/10.1084/jem.179.5.1707",
+          "location": "p.1707摘要、结果图及家系/供者分析",
+          "note": "C/T spacer位点与基因使用的天然关联。",
+          "local_file": "papers/09_1994_RSS表达差异.pdf"
+        }
+      ]
+    },
+    "F9": {
+      "id": "F9",
+      "from": "gras",
+      "to": "main",
+      "kind": "interpretation",
+      "label": "天然编码功能 → 多态解释依据",
+      "claim": "本文Coding diversity结果以Ref32说明CDR突变可改变表位识别；Gras在固定TK3–EBV肽–HLA体系做天然TRBV9等位比较。",
+      "gain": "由一个受体/配体体系的功能桥梁，支持解释本文全基因座多态图谱中的CDR变异；不是把全部新等位功能自动证明。",
+      "limit": "具体pMHC功能结论不直接等同于本文CD4/CD8或CD3丰度关联；本图表示功能解释依据。",
+      "sources": [
+        {
+          "title": "本文：Ref32",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par12",
+          "location": "Results > Coding diversity in TCR genes / Par12 / PDF起始页2",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=2"
+        },
+        {
+          "title": "Gras et al. 2010",
+          "url": "https://doi.org/10.1084/jem.20100603",
+          "location": "TRBV9多态、结构、结合与细胞功能Results",
+          "note": "固定配体体系中比较天然等位。",
+          "local_file": "papers/12_2010_TCR等位功能.pdf"
+        }
+      ]
+    },
+    "F10": {
+      "id": "F10",
+      "from": "hprc",
+      "to": "main",
+      "kind": "resource",
+      "label": "资源初稿 → r2组装输入",
+      "claim": "本文Ref24说明HPRC资源背景，Par7实际指定release2的227人，Methods Par40使用此前经hifiasm生成的分相组装。",
+      "gain": "以公共高质量单倍型组装为输入，使本文能按个体及祖源扩展复杂TCR区域的测量。",
+      "limit": "2023初稿47人不是本文输入227人；资源论文与后续发行版区分；本文主图谱不等同于泛基因组图比对实验。",
+      "sources": [
+        {
+          "title": "本文：Ref24",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par7",
+          "location": "Results > Population-scale discovery of TCR genetic diversity / Par7 / PDF起始页2",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=2"
+        },
+        {
+          "title": "本文：Ref24",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par40",
+          "location": "Methods > TCR allele discovery / Par40 / PDF起始页9",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=9"
+        },
+        {
+          "title": "Liao et al. 2023",
+          "url": "https://doi.org/10.1038/s41586-023-05896-x",
+          "location": "Abstract及resource construction；47人/94单倍型",
+          "note": "资源初稿实际规模已核对。",
+          "local_file": "papers/17_2023_人类泛基因组.pdf"
+        }
+      ]
+    },
+    "F11": {
+      "id": "F11",
+      "from": "aou",
+      "to": "main",
+      "kind": "resource",
+      "label": "技术试点 → CDRv8输入",
+      "claim": "本文以Ref25引用AoU长读技术背景；实际使用CDRv8中的2,492人HiFi与组装，并与HPRC合计2,719人。",
+      "gain": "长读测序与可扩展计算能力在后续人群资源中成为本文的大规模输入。",
+      "limit": "2024试点没有发表该2,492人TCR队列；不能把试点的比较样本规模当作本文队列规模。",
+      "sources": [
+        {
+          "title": "本文：Ref25",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par7",
+          "location": "Results > Population-scale discovery of TCR genetic diversity / Par7 / PDF起始页2",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=2"
+        },
+        {
+          "title": "Mahmoud et al. 2024",
+          "url": "https://doi.org/10.1038/s41467-024-44804-3",
+          "location": "Abstract；样本/测序平台比较；Methods",
+          "note": "小规模技术试点与医学相关变异检测能力。",
+          "local_file": "papers/18_2024_AllofUs长读长.pdf"
+        }
+      ]
+    },
+    "F12": {
+      "id": "F12",
+      "from": "memory",
+      "to": "main",
+      "kind": "reuse",
+      "label": "结果依据 + dextramer背景校正",
+      "claim": "本文Ref73用于支持TCR序列与CD4/CD8谱系的既有结果；Methods Par64明确采用前作的负二项回归及严格阈值作dextramer背景处理，回归受体表达及表面染色影响后作结合判定。",
+      "gain": "本文把跨V基因/整段重排序列的状态研究，推进到同一V基因内部胚系等位与外周CD4/CD8身份；把既有结合判定用于TRAJ37–流感dextramer分析。",
+      "limit": "并未把TCR-mem作为本文主要结果；前作TCR转导实验不替代本文各等位的因果验证。本文dextramer队列为4名供者，不是522人谱系队列。",
+      "sources": [
+        {
+          "title": "本文：Ref73",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par27",
+          "location": "Results > Influence of TCR allelic polymorphism on single-cell phenotypes / Par27 / PDF起始页8",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=8"
+        },
+        {
+          "title": "本文：Ref73",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par64",
+          "location": "Methods > Single-cell analyses / Par64 / PDF起始页11",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=11"
+        },
+        {
+          "title": "Lagattuta et al. 2024在线 / 2025期号",
+          "url": "https://doi.org/10.1016/j.celrep.2024.115098",
+          "location": "STAR Methods：TCR-mem within antigen-specific populations / dextramer数据处理",
+          "note": "原作提供序列与细胞状态及抗原特异性分析背景。",
+          "local_file": "papers/05_2024_TCR记忆形成.pdf"
+        }
+      ]
+    }
+  },
+  "themes": [
+    {
+      "id": "population",
+      "name": "群体变异与选择",
+      "question": "怎样从局部人群重测序推进到本文的选择分析？",
+      "summary": "先在TRB建立群体变异及LD测量，再在TRA/D获得区域选择线索，本文增加四链规模与候选定位。",
+      "branches": [
+        {
+          "id": "f_population",
+          "nodes": [
+            "sub",
+            "tra",
+            "main"
+          ],
+          "edges": [
+            "F1",
+            "F2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discovery",
+      "name": "等位发现与相互核验",
+      "question": "短读基因组、AIRR推断与四链表达研究怎样相接？",
+      "summary": "Luo结果被Omer拿来核验；Corcoran将Omer作为前史引用；本文独立检查前作等位并增加基因组频率。每一步的复用强度不同。",
+      "branches": [
+        {
+          "id": "f_validation",
+          "nodes": [
+            "luo",
+            "omer",
+            "cor"
+          ],
+          "edges": [
+            "F3",
+            "F4"
+          ]
+        },
+        {
+          "id": "f_overlap",
+          "nodes": [
+            "cor",
+            "main"
+          ],
+          "edges": [
+            "F5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assembly",
+      "name": "长读与分相测量",
+      "question": "复杂同源TCR区域怎样取得可按个体比较的序列？",
+      "summary": "靶向HiFi证明局部二倍体分相能力；本文使用公共全基因组组装做群体分析，采样及流程并不相同。",
+      "branches": [
+        {
+          "id": "f_assembly",
+          "nodes": [
+            "long",
+            "main"
+          ],
+          "edges": [
+            "F6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "standard",
+      "name": "参考与等位单元",
+      "question": "什么标准使新图谱和以前工作能够比较？",
+      "summary": "IMGT提供基因与序列单元基线；本文实际版本是2025年下载库，另定义扩展基因单元。",
+      "branches": [
+        {
+          "id": "f_standard",
+          "nodes": [
+            "imgt",
+            "main"
+          ],
+          "edges": [
+            "F7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "function",
+      "name": "胚系差异的功能桥梁",
+      "question": "为什么编码区和非编码区差异都需要研究？",
+      "summary": "RSS关联和特定pMHC功能实验提供两类互补依据；本文据此解释图谱、扩展序列单元，并未逐一复做功能验证。",
+      "branches": [
+        {
+          "id": "f_rss",
+          "nodes": [
+            "rss",
+            "main"
+          ],
+          "edges": [
+            "F8"
+          ]
+        },
+        {
+          "id": "f_coding",
+          "nodes": [
+            "gras",
+            "main"
+          ],
+          "edges": [
+            "F9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "name": "大规模公共资源",
+      "question": "本文2,719人的规模从哪里来？",
+      "summary": "HPRC与AoU资源分别进入本文；资源论文的初稿/试点规模与实际r2/CDRv8发行版严格分开。",
+      "branches": [
+        {
+          "id": "f_hprc",
+          "nodes": [
+            "hprc",
+            "main"
+          ],
+          "edges": [
+            "F10"
+          ]
+        },
+        {
+          "id": "f_aou",
+          "nodes": [
+            "aou",
+            "main"
+          ],
+          "edges": [
+            "F11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phenotype",
+      "name": "单细胞表型连接",
+      "question": "领域怎样从胚系差异和受体序列走到细胞表型？",
+      "summary": "配对αβ与多状态分析提供结果和抗原结合背景校正方法；本文把问题推进到V基因内部等位差异。",
+      "branches": [
+        {
+          "id": "f_phenotype",
+          "nodes": [
+            "memory",
+            "main"
+          ],
+          "edges": [
+            "F12"
+          ]
+        }
+      ]
+    }
+  ],
+  "teams": [],
+  "direction": "前作→后作，表示标明类型的知识/能力承接；comparison无箭头；引文页的引用方向仍相反",
+  "count_definition": "OpenAlex全库被引次数；圆面积统一r=48*sqrt(count/18401)；卡片面积只用于阅读布局",
+  "original_document": "21_领域_脉络.md",
+  "audit_source_records": "../../.关系图_核对/01_既有全文关系核对.json",
+  "raw_count_records": "../../.关系图_核对/02_补充检索来源.json"
+}

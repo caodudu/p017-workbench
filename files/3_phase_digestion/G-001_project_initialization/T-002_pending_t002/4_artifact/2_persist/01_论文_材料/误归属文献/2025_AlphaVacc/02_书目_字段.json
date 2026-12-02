@@ -1,0 +1,28 @@
+{
+  "archive_id": "2025_AlphaVacc",
+  "title": "Reengineering the antigen optimization process for superior neoantigen vaccine design",
+  "authors": [
+    "Guanqiao Zhang",
+    "Yaqi Fu",
+    "Damiano Buratto",
+    "Kevin Chan",
+    "Hanyao Wang",
+    "Yuanling Huang",
+    "Liquan Huang",
+    "Ruhong Zhou"
+  ],
+  "doi": "10.1101/2025.08.03.668363",
+  "publication_year": "2025",
+  "journal_or_book": "bioRxiv",
+  "volume": null,
+  "issue": null,
+  "pages_or_article_number": null,
+  "liu_role": "作者名单无Yun Liu；排除课题组论文归属",
+  "material_status": "书目身份档案；未补入课题组正文库",
+  "old_record_id": "2025_bioRxiv_AlphaVacc",
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1101/2025.08.03.668363",
+    "europe_pmc": "https://europepmc.org/article/PPR/PPR1062550"
+  },
+  "collected_at": "2026-09-30"
+}

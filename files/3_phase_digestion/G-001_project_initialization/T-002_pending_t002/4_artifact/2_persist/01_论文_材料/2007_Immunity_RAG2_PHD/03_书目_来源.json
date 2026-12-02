@@ -1,0 +1,204 @@
+{
+  "crossref": {
+    "DOI": "10.1016/j.immuni.2007.09.005",
+    "title": [
+      "A Plant Homeodomain in Rag-2 that Binds Hypermethylated Lysine 4 of Histone H3 Is Necessary for Efficient Antigen-Receptor-Gene Rearrangement"
+    ],
+    "author": [
+      {
+        "given": "Yun",
+        "family": "Liu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ramesh",
+        "family": "Subrahmanyam",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tirtha",
+        "family": "Chakraborty",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ranjan",
+        "family": "Sen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Stephen",
+        "family": "Desiderio",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Immunity"
+    ],
+    "volume": "27",
+    "issue": "4",
+    "page": "561-571",
+    "article-number": null,
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2007,
+          10
+        ]
+      ]
+    },
+    "published-online": null,
+    "published-print": {
+      "date-parts": [
+        [
+          2007,
+          10
+        ]
+      ]
+    }
+  },
+  "europe_pmc": {
+    "doi": "10.1016/j.immuni.2007.09.005",
+    "id": "17936034",
+    "source": "MED",
+    "pmcid": "PMC3711682",
+    "title": "A plant homeodomain in RAG-2 that binds Hypermethylated lysine 4 of histone H3 is necessary for efficient antigen-receptor-gene rearrangement.",
+    "pubYear": "2007",
+    "journalInfo": {
+      "issue": "4",
+      "volume": "27",
+      "journalIssueId": 1477125,
+      "dateOfPublication": "2007 Oct",
+      "monthOfPublication": 10,
+      "yearOfPublication": 2007,
+      "journal": {
+        "medlineAbbreviation": "Immunity",
+        "title": "Immunity",
+        "essn": "1097-4180",
+        "issn": "1074-7613",
+        "isoabbreviation": "Immunity",
+        "nlmid": "9432918"
+      },
+      "printPublicationDate": "2007-10-01"
+    },
+    "pageInfo": "561-571",
+    "firstPublicationDate": "2007-10-11",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Liu Y",
+          "lastName": "Liu",
+          "firstName": "Yun",
+          "initials": "Y",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-5753-1265"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "Department of Molecular Biology and Genetics, Institute for Cell Engineering, The Johns Hopkins University School of Medicine, Baltimore, MD 21205, USA."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Subrahmanyam R",
+          "lastName": "Subrahmanyam",
+          "firstName": "Ramesh",
+          "initials": "R"
+        },
+        {
+          "fullName": "Chakraborty T",
+          "lastName": "Chakraborty",
+          "firstName": "Tirtha",
+          "initials": "T"
+        },
+        {
+          "fullName": "Sen R",
+          "lastName": "Sen",
+          "firstName": "Ranjan",
+          "initials": "R"
+        },
+        {
+          "fullName": "Desiderio S",
+          "lastName": "Desiderio",
+          "firstName": "Stephen",
+          "initials": "S"
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1016/j.immuni.2007.09.005"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "html",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC3711682"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Europe_PMC",
+          "url": "https://europepmc.org/articles/PMC3711682?pdf=render"
+        },
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.1016/j.immuni.2007.09.005"
+        }
+      ]
+    }
+  },
+  "crossref_url": "https://api.crossref.org/works/10.1016/j.immuni.2007.09.005",
+  "europe_pmc_query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs13046-026-03679-6%22+OR+DOI%3A%2210.1016%2Fj.gendis.2025.101603%22+OR+DOI%3A%2210.1101%2F2025.08.03.668363%22+OR+DOI%3A%2210.1093%2Fbib%2Fbbae247%22+OR+DOI%3A%2210.1038%2Fs41416-024-02712-9%22+OR+DOI%3A%2210.1038%2Fs41698-024-00579-w%22+OR+DOI%3A%2210.1038%2Fs41467-022-35389-w%22+OR+DOI%3A%2210.1038%2Fs41380-019-0588-9%22+OR+DOI%3A%2210.1186%2Fs13148-021-01110-9%22+OR+DOI%3A%2210.1093%2Fnar%2Fgkz134%22+OR+DOI%3A%2210.1016%2Fj.neuroscience.2019.03.023%22+OR+DOI%3A%2210.1176%2Fappi.ajp.2018.17121360%22+OR+DOI%3A%2210.1038%2Fs41467-018-04732-5%22+OR+DOI%3A%2210.1186%2Fs13148-017-0401-z%22+OR+DOI%3A%2210.1186%2Fs13075-017-1276-2%22+OR+DOI%3A%2210.1186%2Fs13072-016-0055-7%22+OR+DOI%3A%2210.1016%2Fj.ajhg.2014.02.011%22+OR+DOI%3A%2210.1038%2Fnbt.2487%22+OR+DOI%3A%2210.1016%2Fj.immuni.2007.09.005%22+OR+DOI%3A%2210.3899%2Fjrheum.191404%22+OR+DOI%3A%2210.1016%2Fj.gendis.2018.01.002%22+OR+DOI%3A%2210.1007%2F978-1-4419-0296-2_13%22+OR+DOI%3A%2210.1093%2Fbioinformatics%2Fbtad055%22&format=json&resultType=core&pageSize=100",
+  "retrieved_date": "2026-09-30",
+  "ncbi_metadata_path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2007_Immunity_RAG2_PHD/04_书目_证据.xml",
+  "ncbi_metadata_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3711682"
+}

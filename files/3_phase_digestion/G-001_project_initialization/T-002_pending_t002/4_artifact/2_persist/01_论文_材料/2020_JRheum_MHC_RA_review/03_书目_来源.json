@@ -1,0 +1,151 @@
+{
+  "crossref": {
+    "DOI": "10.3899/jrheum.191404",
+    "title": [
+      "DNA Methylation of the MHC Region in Rheumatoid Arthritis: Perspectives and Challenges"
+    ],
+    "author": [
+      {
+        "given": "Wenqing",
+        "family": "Qiu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yun",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "The Journal of Rheumatology"
+    ],
+    "volume": "47",
+    "issue": "11",
+    "page": "1597-1599",
+    "article-number": null,
+    "type": "journal-article",
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          11,
+          1
+        ]
+      ]
+    },
+    "published-online": {
+      "date-parts": [
+        [
+          2020,
+          11,
+          2
+        ]
+      ]
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2020,
+          11,
+          1
+        ]
+      ]
+    }
+  },
+  "europe_pmc": {
+    "doi": "10.3899/jrheum.191404",
+    "id": "33139520",
+    "source": "MED",
+    "pmcid": null,
+    "title": "DNA Methylation of the MHC Region in Rheumatoid Arthritis: Perspectives and Challenges.",
+    "pubYear": "2020",
+    "journalInfo": {
+      "issue": "11",
+      "volume": "47",
+      "journalIssueId": 3046581,
+      "dateOfPublication": "2020 Nov",
+      "monthOfPublication": 11,
+      "yearOfPublication": 2020,
+      "journal": {
+        "medlineAbbreviation": "J Rheumatol",
+        "title": "The Journal of rheumatology",
+        "essn": "1499-2752",
+        "issn": "0315-162X",
+        "isoabbreviation": "J Rheumatol",
+        "nlmid": "7501984"
+      },
+      "printPublicationDate": "2020-11-01"
+    },
+    "pageInfo": "1597-1599",
+    "firstPublicationDate": "2020-11-01",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Qiu W",
+          "lastName": "Qiu",
+          "firstName": "Wenqing",
+          "initials": "W",
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "W. Qiu, MS, Y. Liu, PhD, MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences, and Zhongshan Hospital, Fudan University, Shanghai, China. qiuwq@fudan.edu.cn yliu39@fudan.edu.cn."
+              }
+            ]
+          }
+        },
+        {
+          "fullName": "Liu Y",
+          "lastName": "Liu",
+          "firstName": "Yun",
+          "initials": "Y",
+          "authorId": {
+            "type": "ORCID",
+            "value": "0000-0001-5753-1265"
+          },
+          "authorAffiliationDetailsList": {
+            "authorAffiliation": [
+              {
+                "affiliation": "W. Qiu, MS, Y. Liu, PhD, MOE Key Laboratory of Metabolism and Molecular Medicine, Department of Biochemistry and Molecular Biology, School of Basic Medical Sciences, and Zhongshan Hospital, Fudan University, Shanghai, China. qiuwq@fudan.edu.cn yliu39@fudan.edu.cn."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "fullTextUrlList": {
+      "fullTextUrl": [
+        {
+          "availability": "Free",
+          "availabilityCode": "F",
+          "documentStyle": "pdf",
+          "site": "Unpaywall",
+          "url": "https://www.jrheum.org/content/jrheum/47/11/1597.full.pdf"
+        },
+        {
+          "availability": "Subscription required",
+          "availabilityCode": "S",
+          "documentStyle": "doi",
+          "site": "DOI",
+          "url": "https://doi.org/10.3899/jrheum.191404"
+        }
+      ]
+    }
+  },
+  "crossref_url": "https://api.crossref.org/works/10.3899/jrheum.191404",
+  "europe_pmc_query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs13046-026-03679-6%22+OR+DOI%3A%2210.1016%2Fj.gendis.2025.101603%22+OR+DOI%3A%2210.1101%2F2025.08.03.668363%22+OR+DOI%3A%2210.1093%2Fbib%2Fbbae247%22+OR+DOI%3A%2210.1038%2Fs41416-024-02712-9%22+OR+DOI%3A%2210.1038%2Fs41698-024-00579-w%22+OR+DOI%3A%2210.1038%2Fs41467-022-35389-w%22+OR+DOI%3A%2210.1038%2Fs41380-019-0588-9%22+OR+DOI%3A%2210.1186%2Fs13148-021-01110-9%22+OR+DOI%3A%2210.1093%2Fnar%2Fgkz134%22+OR+DOI%3A%2210.1016%2Fj.neuroscience.2019.03.023%22+OR+DOI%3A%2210.1176%2Fappi.ajp.2018.17121360%22+OR+DOI%3A%2210.1038%2Fs41467-018-04732-5%22+OR+DOI%3A%2210.1186%2Fs13148-017-0401-z%22+OR+DOI%3A%2210.1186%2Fs13075-017-1276-2%22+OR+DOI%3A%2210.1186%2Fs13072-016-0055-7%22+OR+DOI%3A%2210.1016%2Fj.ajhg.2014.02.011%22+OR+DOI%3A%2210.1038%2Fnbt.2487%22+OR+DOI%3A%2210.1016%2Fj.immuni.2007.09.005%22+OR+DOI%3A%2210.3899%2Fjrheum.191404%22+OR+DOI%3A%2210.1016%2Fj.gendis.2018.01.002%22+OR+DOI%3A%2210.1007%2F978-1-4419-0296-2_13%22+OR+DOI%3A%2210.1093%2Fbioinformatics%2Fbtad055%22&format=json&resultType=core&pageSize=100",
+  "retrieved_date": "2026-09-30"
+}

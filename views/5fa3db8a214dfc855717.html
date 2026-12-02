@@ -1,0 +1,262 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>03_PerturbME_核对</title><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style><style id="workbench-reading-adapter">img,video{max-width:100%;height:auto} @media(max-width:640px){html{max-width:100vw;overflow-x:hidden}body{max-width:100vw}main{min-width:0!important;max-width:100%!important;padding-left:16px!important;padding-right:16px!important}table{max-width:100%;display:block;overflow:auto}pre{max-width:100%;overflow:auto}input,select,textarea{max-width:100%;font-size:16px!important}.filters{gap:10px!important}.filters label{max-width:100%}h1{font-size:25px!important}.layout{grid-template-columns:1fr!important}.sidebar{max-width:100vw}}
+#wiki-edit,.edit-launch{display:none!important}.local-reference{color:#697784;text-decoration:underline dotted;cursor:help}</style></head><body><main><h1>Perturb-ME：扰动、HLA 测量与机制证据</h1>
+<p>核对日期：2026-10-14。对象：Wang 等，<em>Perturb-ME: Scalable mechanism discovery from phenotype-enriched genome-wide screens</em>，bioRxiv v1，DOI <a href="https://doi.org/10.64898/2026.08.17.745330">10.64898/2026.08.17.745330</a>。</p>
+<p><strong>本轮完成了公开数据与代码核对，未完成原文全文核对。</strong> bioRxiv 正文/PDF/XML 多个入口返回 429/404，Europe PMC 全文入口返回 500；能核对的原文内容为摘要及文献信息。以下实验参数分别注明来自作者公开说明、代码还是计算结果。独立机制验证的完整清单目前无法确认，不能据此断言论文没有验证。</p>
+<p>核心来源：作者 <a href="https://doi.org/10.6084/m9.figshare.33264225">Figshare 33264225</a> 的模型、bulk 结果、基因模块、图基因来源、实验说明与抗体表；<a href="https://github.com/Genentech/PerturbME">作者代码</a>。本轮实际下载15份Figshare文件并核对其MD5；实际读取8份代码/分析文件。没有下载大型h5ad或原始reads；本文数字来自已读取的表和作者说明，未将模型系数写成重新测得的单细胞均值。</p>
+<h2>1. 实验是怎样组织的</h2>
+<p>作者给 Co-Scientist 的输入说明（<code>CoScientist_prompt.docx</code>，章节 I）记录：A375 人黑色素瘤细胞，BRAF V600E；IFNγ 2 ng/mL、24小时诱导HLA；genome-wide CRISPR knockout，设计为19,767个基因、每基因3条sgRNA，另有1,000条非靶向和1,000条intergenic对照。这是作者对实验的公开描述，剂量、时间和完整文库规格尚未与正文Methods交叉核对。</p>
+<p>作者数据README与代码共同支持以下流程：</p>
+<ol>
+<li>在肿瘤细胞中进行池化CRISPR KO。</li>
+<li>对表面HLA-A/B/C进行抗体染色，根据信号取最低5%与最高5%，分别形成HLA-low和HLA-high富集池。</li>
+<li>对富集池做Perturb-CITE-seq，链接细胞RNA、DNA-barcoded surface antibody读出和sgRNA身份；另有control-guide-only单细胞对照池。</li>
+<li>对bulk样本的gDNA测sgRNA丰度，用MAGeCK比较富集池与input等条件。</li>
+<li>对单细胞RNA/蛋白拟合扰动效应，再聚类并进行文献/AI机制解释。</li>
+</ol>
+<p>来源位置：数据README的 <code>01_single_cell</code>、<code>03_bulk_screen</code>；<code>output_adata.py</code> 的High/Low/CTL分支；<code>ExtFig_FACS_gating.py</code> 文件说明；Co-Scientist输入章节I–II。后者FACS脚本明确写出：仪器原始gate定义未随FCS归档，展示用gate由事件重新推导；其2%–98% scatter和median±2.5 MAD singlet边界不能写成已核实的原始分选门。</p>
+<p><strong>单细胞与bulk对照需分开。</strong> 单细胞control-guide-only池和bulk count表中的<code>CTL</code>不是可以仅凭名称互换的同一分析基准。实读bulk表为58,802条sgRNA记录，列为4个input（<code>ICR47_1A/B/C/D</code>）、<code>CTL</code>、两个High和两个Low。该表包含19,563种Gene字段值，不能以此覆盖作者的文库设计数；两者差异的具体过滤来源未核实。</p>
+<p>作者对象说明给出353,091个QC细胞和277,152个sgRNA-singlet细胞；20个10x通道为9 Low、9 High、2 control。singlet只是检测到的guide身份分类，不是每个细胞已经确认成功双等位KO。<code>MOI</code>也不能理解为本次感染时设定的病毒剂量：README解释为检测到的扰动靶标数，而旧<code>output_adata.py</code>由guide design matrix求和生成，存在guide/target措辞差异。</p>
+<p>未取得正文Methods，当前不能确认感染设定MOI、KO培养天数、完整病毒构建过程、两种HLA检测抗体的克隆和浓度。抗体公开panel中的Clone/Vendor/Catalog等字段为空，未用常见抗体信息填补。</p>
+<h2>2. HLA 究竟测了什么</h2>
+<table>
+<thead>
+<tr>
+<th>层面</th>
+<th>读出</th>
+<th>可以确认的信息</th>
+<th>没有由该读出直接测得的信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>分选</td>
+<td>HLA-A/B/C表面染色，FACS的FITC通道</td>
+<td>每个事件的抗体信号与进入High/Low gate的身份</td>
+<td>HLA等位基因、呈递肽序列、TCR功能</td>
+</tr>
+<tr>
+<td>CITE-seq</td>
+<td><code>CITE-HLA_A</code>、<code>CITE-HLA_E</code>、<code>CITE-HLA_D</code></td>
+<td>三种表面抗体特征，分别对应HLA-ABC、HLA-E、HLA-DR</td>
+<td><code>CITE-HLA_A</code>不能拆成A/B/C三个蛋白量，也没有位点/等位基因特异分型</td>
+</tr>
+<tr>
+<td>RNA</td>
+<td>HLA-A/B/C及抗原加工、IFN相关转录本</td>
+<td>基因级RNA丰度与扰动的关系</td>
+<td>RNA表达不能直接替代表面装配、肽加载或功能呈递</td>
+</tr>
+<tr>
+<td>gDNA</td>
+<td>各样本sgRNA测序计数</td>
+<td>guide群体在表型gate中的富集/耗竭</td>
+<td>每个细胞的HLA分子数、每个guide的编辑基因型</td>
+</tr>
+</tbody>
+</table>
+<p>抗体panel明确将<code>HLA_A</code>的Target gene(s)列为HLA-A/B/C，将<code>HLA_D</code>标为HLA-DR。因此内部feature名字的A/D不能按字面解释为A位点或全部MHC-II。</p>
+<p>蛋白归一化代码为：</p>
+<p><code>max(0, ln((antibody_UMI+1)/(matched_IgG_UMI+1)))</code>。</p>
+<p>这里存在公开说明的精度差异：README仅写log比值，<code>calc_CITE_expr.py</code>还将负值截断到0。没有读取完整h5ad，因此本文以代码说明算法，不宣称已实测每个对象是否有负值。RNA建模工作矩阵则由<code>output_adata.py</code>按每细胞总量1e6归一化后<code>log1p</code>，再拼接已归一化CITE。发布h5ad的README/构建代码说明其RNA块存raw UMI、蛋白块存已归一化值，不能把发布对象的整个X一并当原始count。</p>
+<p>HLA信号变化首先表示<strong>可被该抗体检测到的表面HLA改变</strong>。装配、构象、糖基化与表位可及性也可能影响信号。这是对测量边界的解释，不是本文证明发生了其中某个过程；要将信号解释成实际呈递能力，仍需对应功能读出。本实验公开数据未提供TCR序列、HLA高分辨分型或免疫肽组。</p>
+<h2>3. 直接观察与统计结果</h2>
+<h3>3.1 bulk筛选的显著性与方向</h3>
+<p>已实际读取<code>mageck_Low_vs_Input.gene_summary.txt</code>和<code>mageck_High_vs_Input.gene_summary.txt</code>。下表使用各自<strong>正向富集</strong>的<code>pos|fdr</code>；阈值FDR&lt;0.05是本轮明确采用的规则，不冒充原文唯一的命中定义。</p>
+<table>
+<thead>
+<tr>
+<th>靶基因</th>
+<th style="text-align: right;">Low/input LFC</th>
+<th style="text-align: right;">Low/input FDR</th>
+<th style="text-align: right;">High/input LFC</th>
+<th style="text-align: right;">High/input FDR</th>
+<th>按上述规则的判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TAP2</td>
+<td style="text-align: right;">5.2834</td>
+<td style="text-align: right;">0.000450</td>
+<td style="text-align: right;">-8.5788</td>
+<td style="text-align: right;">0.991629</td>
+<td>KO在Low池富集</td>
+</tr>
+<tr>
+<td>TAP1</td>
+<td style="text-align: right;">4.7484</td>
+<td style="text-align: right;">0.000450</td>
+<td style="text-align: right;">-7.8382</td>
+<td style="text-align: right;">0.999945</td>
+<td>KO在Low池富集</td>
+</tr>
+<tr>
+<td>B2M</td>
+<td style="text-align: right;">3.3346</td>
+<td style="text-align: right;">0.003630</td>
+<td style="text-align: right;">-9.5007</td>
+<td style="text-align: right;">0.999945</td>
+<td>KO在Low池富集</td>
+</tr>
+<tr>
+<td>JAK1</td>
+<td style="text-align: right;">3.9842</td>
+<td style="text-align: right;">0.000450</td>
+<td style="text-align: right;">-8.9374</td>
+<td style="text-align: right;">0.999945</td>
+<td>KO在Low池富集</td>
+</tr>
+<tr>
+<td>NLRC5</td>
+<td style="text-align: right;">3.1276</td>
+<td style="text-align: right;">0.010818</td>
+<td style="text-align: right;">-9.4640</td>
+<td style="text-align: right;">0.999945</td>
+<td>KO在Low池富集</td>
+</tr>
+<tr>
+<td>VPS35</td>
+<td style="text-align: right;">0.0431</td>
+<td style="text-align: right;">0.999963</td>
+<td style="text-align: right;">4.7004</td>
+<td style="text-align: right;">0.004950</td>
+<td>KO在High池富集</td>
+</tr>
+<tr>
+<td>COG3</td>
+<td style="text-align: right;">0.9601</td>
+<td style="text-align: right;">0.999963</td>
+<td style="text-align: right;">4.4320</td>
+<td style="text-align: right;">0.229373</td>
+<td>High方向候选，未达到阈值</td>
+</tr>
+<tr>
+<td>SLC35A1</td>
+<td style="text-align: right;">-9.4258</td>
+<td style="text-align: right;">0.999963</td>
+<td style="text-align: right;">4.0095</td>
+<td style="text-align: right;">0.165842</td>
+<td>High方向候选，未达到阈值</td>
+</tr>
+</tbody>
+</table>
+<p>按这个规则，Low/input正向富集有40个命中，High/input只有VPS35一个。MAGeCK的LFC描述<strong>guide丰度富集</strong>，不是HLA蛋白提高多少倍。High/CTL、Low/CTL、High/Low的显著性与上述比较不同，不能混合列取最小FDR再称为同一套结果。</p>
+<p>筛选直接提供的是guide与分选表型的关联和群体富集证据；FDR与基因命中是对计数的统计计算。多个guide在同一pool中一致，能支持靶基因效应，仍不等同于独立单基因实验已经验证。</p>
+<h3>3.2 表面信号与转录响应的区别</h3>
+<p>HLA RNA和蛋白都属于实验读出，但下节列出的具体β值来自作者拟合模型，不能写成重新计算的细胞均值。以两组模式为例：</p>
+<ul>
+<li>JAK1 KO对应HLA-A/B/C RNA β为-2.558/-2.515/-1.852，HLA-ABC蛋白β=-0.876。</li>
+<li>B2M KO对应HLA-A/B/C RNA β为+0.534/+0.446/+0.024，HLA-ABC蛋白β=-1.465；TAP1 KO的蛋白β=-1.348，HLA-B/C RNA系数则为正。</li>
+</ul>
+<p>这支持区分“转录程序下降”与“表面装配/呈递环节异常”的候选解释。补偿性转录、肽加载失败等具体过程并未仅凭这些β值直接测到。</p>
+<h2>4. 模型到底推断了什么</h2>
+<p><code>lm_target_EM.py</code>用ElasticNet拟合每个RNA/蛋白特征与扰动身份、细胞周期、测序run、UMI及per-target coverage的关系，默认<code>l1_ratio=0.5, alpha=0.0005</code>。EM-like更新比较“保留该扰动项”和“去掉该项”时的表达预测误差，为guide-positive细胞重新赋予连续权重，再拟合一次。</p>
+<p>这个连续权重是<strong>表达模式支持扰动生效的模型估计</strong>，不是DNA编辑率或实际KO蛋白量。β是协变量调整和正则化后的扰动效应系数：正值代表KO后该特征增加、负值代表减少；不是某蛋白直接结合某启动子的证明，也没有自动建立中介因果链。</p>
+<p>代码版本存在阈值差异：旧<code>lm_target_EM.py</code>设每个High或Low分组覆盖&gt;13个细胞；用于Fig.2的<code>run_figure2_moi1.py</code>和作者AI输入采用&gt;17。当前发布的β表和模块表可以核对，但正文最终Methods阈值不能据旧代码独自确定。</p>
+<p>本轮直接对发布β矩阵执行作者的稀疏筛选规则：以|β|≤0.05视作接近0，保留该比例&lt;25%的特征行、&lt;80%的协变量列，得到<strong>1,998×224</strong>。所得行集合与<code>gene_programs.csv</code>完全一致，列集合与<code>target_modules.csv</code>完全一致。</p>
+<p>重要数字区别：</p>
+<ul>
+<li>完整β表：18,683特征×231协变量。</li>
+<li>聚类使用224列：<strong>221个基因扰动＋HIGH_CTL＋LOW_CTL＋G1</strong>。</li>
+<li>七模块的真正基因数依次为47、23、53、26、44、13、15。</li>
+<li>九个输出program共1,998个RNA基因；本轮核实其中<strong>没有CITE蛋白特征</strong>。program 7为61个基因，含HLA、B2M、TAP、IFN响应基因。</li>
+</ul>
+<p>七个模块由扰动效应模式的相关性聚类而来，九个program由特征对扰动的响应模式聚类而来。它们不同于未扰动细胞中的共表达聚类，也不等于七条已被独立实验确认的机制通路。“221调控因子”因此不能当作“221个显著bulk命中”或“221个直接调控HLA转录的因子”。</p>
+<h2>5. 筛选与模型支持哪些调控机制</h2>
+<p>下表模块名来自作者<code>Fig2d_curated_gene_reconciliation.csv</code>；例子只选真实模型成员。β均为<code>CITE-HLA_A</code>对应的HLA-ABC表面信号系数，数值不能跨不同RNA/蛋白尺度直接比较。</p>
+<table>
+<thead>
+<tr>
+<th>模块/作者命名</th>
+<th>已核对的模型成员与结果</th>
+<th>机制解释及证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5，JAK/STAT Core</td>
+<td>IFNGR1/2、JAK1/2、STAT1为Low/input显著命中；HLA RNA、蛋白β均负；SRPRA/SRP54也在该模块</td>
+<td>支持IFN响应控制抗原呈递转录程序。SRP与JAK/STAT共模块提出膜蛋白靶向/受体表达相关解释，但本轮没有受体运输或信号中介实验来确认具体连接</td>
+</tr>
+<tr>
+<td>2，Epigenetic Hub</td>
+<td>IRF1、NLRC5、RFX5/RFXANK/RFXAP；NLRC5蛋白β=-0.366；RFXAP对HLA-DR蛋白β=-1.291</td>
+<td>支持HLA相关转录调控。模块中实际成员与“染色质枢纽”的叙述不是一回事：EZH2、SUZ12、BRD4等为文献添加，不能据图名宣称做了ATAC或组蛋白验证</td>
+</tr>
+<tr>
+<td>0，Retromer/Recycling</td>
+<td>VPS35 β=+0.680且High/input FDR=0.004950；VPS29 β=+0.682但对应FDR=0.82123；同模块还有B2M、TAP1、TAPBP</td>
+<td>VPS35有较强表型筛选证据，retromer/recycling是结合基因功能的解释；未直接测HLA回收速率、内吞、溶酶体降解。同模块成员对表面HLA可呈相反方向</td>
+</tr>
+<tr>
+<td>1，Proteostasis/UPS</td>
+<td>COPS3/5/8 β分别-0.113/-0.278/-0.125；COPS8为Low/input显著命中，COPS3/5未达同一阈值</td>
+<td>支持COP9/蛋白稳态相关候选作用，不能直接定位为HLA泛素化或蛋白酶体降解变化。PSMD1/2/14是图中文献添加</td>
+</tr>
+<tr>
+<td>3，Biosynthesis Hub</td>
+<td>ALG2、TBP、CDC123、HARS1/IARS1、RABGGTA是实际成员</td>
+<td>支持生物合成、翻译/tRNA相关过程影响表型的候选解释；这些KO可影响多种细胞状态，不能只凭模块将其定位为MHC专一合成步骤</td>
+</tr>
+<tr>
+<td>4，QC/Folding</td>
+<td>CALR β=-0.372，TAP2 β=-1.148；SLC35A1/A2 β=+0.526/+0.720，但High/input均未达FDR&lt;0.05</td>
+<td>呈现折叠/肽装配与糖基化相关扰动的不同方向；糖基化改变、表位暴露、实际表面量与呈递功能不能仅凭抗体信号区分。CANX、PDIA3、STT3A为文献添加</td>
+</tr>
+<tr>
+<td>6，Golgi Machinery</td>
+<td>COG1/3 β=+0.759/+0.924；SYS1/ARF4 β=-0.545/-0.495，后两者为Low/input显著命中</td>
+<td>支持Golgi/运输相关候选调控，但不同节点方向相反；不能将整个模块统一称为HLA抑制因子，也未直接测ER→Golgi→膜的转运速率</td>
+</tr>
+</tbody>
+</table>
+<p>SPPL3、CMAS、SLC35A家族也将糖基化和抗体可及性问题带入这项筛选；本轮不能将这些节点都归为同一种机制。SETD2等在模型中有HLA上升方向，但显著性与基因功能解释需分别陈述。</p>
+<h2>6. 图中基因与AI解释的来源</h2>
+<p>本轮实读Fig.2d对应的83行来源表，结果为：</p>
+<table>
+<thead>
+<tr>
+<th>category</th>
+<th style="text-align: right;">数量</th>
+<th>来源含义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>member</td>
+<td style="text-align: right;">46</td>
+<td>真实模型成员，并属于图中指定模块</td>
+</tr>
+<tr>
+<td>member_other_module</td>
+<td style="text-align: right;">1</td>
+<td>真实模型成员，图中放到另一个机制模块；TAPBP实际在模块0，图中列于模块4</td>
+</tr>
+<tr>
+<td>orphan_bulk_hit</td>
+<td style="text-align: right;">8</td>
+<td>作者标记为bulk候选、没有进入模块；此category本身不证明按本轮FDR规则显著</td>
+</tr>
+<tr>
+<td>literature_only</td>
+<td style="text-align: right;">28</td>
+<td>文献引入，未进入当前β模型；如EZH2、SUZ12、PTPN2、PTPN11、SOCS1、IRF9</td>
+</tr>
+</tbody>
+</table>
+<p>作者输入给Co-Scientist的不只是细胞数据：还包括top-ranked bulk基因、模块基因列表和代表性输出基因，并要求建立end-to-end机制假说及文献支持。因此AI输出含既有知识、候选解释和新增文献节点，不是另一次实验。</p>
+<p>439页<code>CoScientist_response.pdf</code>的开头明确标为mechanistic hypothesis，评价的是正确性、创新性与影响；其讨论也承认若干糖基化/降解假说需要直接实验验证，部分治疗逻辑存在证据矛盾。本文不采用其中未经核实的引文或治疗结论。所谓deep verification/literature support与在本实验体系中进行独立wet-lab验证是不同证据层。</p>
+<h2>7. 独立实验验证：目前能确认到哪一层</h2>
+<p>可以确认两种实验读出：FACS表型富集后的bulk gDNA guide计数，和Perturb-CITE-seq的细胞RNA/ADT/guide测量。它们有不同测量信息，但来自表型富集设计；bulk与单细胞结果一致属于跨读出支持，不能仅据公开表称为独立单基因再验证。</p>
+<p>当前没有取得正文和补充方法，故<strong>不能完整列出论文的独立验证实验</strong>。在已下载材料中，未核实到能逐一定位的新候选单基因独立流式复验、rescue、HLA运输/内吞动力学、直接泛素化/糖基化机制检测、免疫肽组或TCR杀伤验证数据。这里的“未核实”是当前访问和来源范围的限制，不是声称作者没有做这些实验。</p>
+<p>因此当前证据可分别写为：</p>
+<ul>
+<li><strong>直接测量：</strong> 表面抗体信号、细胞RNA、guide身份、bulk guide计数。</li>
+<li><strong>统计与模型计算：</strong> guide富集/FDR、β、EM-like扰动权重、七模块与九program。</li>
+<li><strong>机制解释：</strong> IFN转录轴、retromer/Golgi运输、蛋白稳态、折叠与糖基化、染色质/生物合成等候选连接；其具体过程没有由表达模式直接读出。</li>
+<li><strong>独立实验验证：</strong> 当前无法完整核对，未用AI报告、文献添加或重复使用筛选数据代替。</li>
+</ul>
+<h2>8. 可核对产物与具体缺口</h2>
+<p><code>4_artifact/5_table/01_PerturbME_效应.tsv</code>保留31个代表靶基因的HLA RNA、三种HLA蛋白β、模块与Low/High input的FDR、LFC、rank。<code>02_PerturbME_图基因.tsv</code>原样保存83个图基因的来源类别。</p>
+<p>来源位于<code>1_asset/03_PerturbME/</code>；索引记录原始URL。核对脚本和结果位于<code>3_execution/04_PerturbME/22_数据_核对.py</code>、<code>23_数据_核对.json</code>、<code>24_来源_校验.json</code>。稀疏筛选与公开模块/program集合一致、15份Figshare下载校验和一致。没有重拟合ElasticNet、没有重做K-means，也没有对原始测序重新分析。</p>
+<p>具体缺口为Perturb-ME原文PDF/可读正文及Supplementary Methods/抗体试剂表。缺口影响感染与培养参数、抗体clone/浓度，以及独立验证的对象、对照、重复数和结果核查。已有公开数据核对不替代这部分原文核查。</p></main></body></html>

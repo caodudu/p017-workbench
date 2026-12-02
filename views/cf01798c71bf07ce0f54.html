@@ -1,0 +1,134 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>02_FR_调研</title><style>body{margin:0;background:#fff;color:#283548;font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif}main{max-width:960px;margin:auto;padding:36px 44px 100px}h1{font-size:28px;line-height:1.45;margin:0 0 28px}h2{font-size:23px;margin-top:38px}h3{font-size:19px}a{color:#087c76;text-underline-offset:3px}img{max-width:100%;height:auto}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65;display:block;overflow:auto}th,td{border:1px solid #dce3e9;padding:10px 14px;white-space:normal;min-width:90px}th{background:#f4f7f9;text-align:left}pre{overflow:auto;background:#f4f7f9;padding:18px;border-radius:8px;font-size:14px}code{font-size:.9em}blockquote{border-left:3px solid #9bc9c3;margin:24px 0;padding:6px 22px;background:#f6faf9}button{padding:9px 15px;background:#fff;border:1px solid #ccd7de;border-radius:7px;cursor:pointer;font-size:14px}button:disabled{opacity:.4;cursor:default}.tabletools{display:flex;align-items:center;gap:16px;margin:20px 0;flex-wrap:wrap}.hint{color:#657382;font-size:14px}@media(max-width:650px){main{padding:24px 18px}h1{font-size:24px}}</style><style id="workbench-reading-adapter">img,video{max-width:100%;height:auto} @media(max-width:640px){html{max-width:100vw;overflow-x:hidden}body{max-width:100vw}main{min-width:0!important;max-width:100%!important;padding-left:16px!important;padding-right:16px!important}table{max-width:100%;display:block;overflow:auto}pre{max-width:100%;overflow:auto}input,select,textarea{max-width:100%;font-size:16px!important}.filters{gap:10px!important}.filters label{max-width:100%}h1{font-size:25px!important}.layout{grid-template-columns:1fr!important}.sidebar{max-width:100vw}}
+#wiki-edit,.edit-launch{display:none!important}.local-reference{color:#697784;text-decoration:underline dotted;cursor:help}</style></head><body><main><h1>TCR FR 胚系变异：功能证据与研究程度</h1>
+<p>调研日期：2026-10-13。问题：天然 TCR framework region（FR）胚系变异会影响什么，相关研究达到什么程度。范围以人 αβ TCR 为主；分别核对天然同一基因的 allele、天然 allele 的定点重建、跨 V 基因比较，以及人工工程突变。</p>
+<h2>01 证据边界</h2>
+<p>天然 allele 的因果验证通常也需要人工构建受体。判断依据是替换是否重现人群中真实存在的 allele，以及是否固定其余受体背景。重建 TRBV9<em>01→</em>02 属于天然变异的机制验证；为增强疗效筛选出的新突变属于工程证据。TRAV26-1 与 TRAV26-2 是不同基因，二者序列差异的功能验证不能直接算作同一基因的 allele 证据。</p>
+<p>FR 是序列与结构分区，个别 FR 残基可以直接接触抗原肽或 HLA。因而，“落在 FR”本身不能确定其机制是折叠、远距离构象变化或表达调节。位点必须保留论文采用的编号；早期编号、PDB 编号和 IMGT 编号不能直接互换。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2901058/">Gras 2010</a>、<a href="https://insight.jci.org/articles/view/95193">Gunnarsen 2017</a>。</p>
+<h2>02 天然胚系变异</h2>
+<h3>TRBV9：抗原亲和力、解离速度和抗原特异性受体库</h3>
+<p><strong>N01｜Gras 等，2010，J Exp Med。</strong> TRBV9*01 的 Gln55 与 <em>02 的 His55 只差一个氨基酸；论文明确采用 IMGT 编号，55 属于 FR2，紧邻 CDR2。研究对象是识别 EBV EBNA1 肽 HPVGEADYFEY/HLA-B</em>3501 的 public TK3 TCR。</p>
+<p>27 名 HLA-B35 阳性、EBV 暴露者中有 6 名杂合者；5 名 HLA-B*3501 阳性杂合者的抗原 multimer 分选细胞，每人测序至少 31 个克隆，均使用 *01；未分选细胞可以检出两种 allele。固定 TK3 背景重建 Q55H 后，SPR 测得 KD 从 2.2 μM 变为 34.7 μM，亲和力约降低 16 倍，解离约加快 9 倍。晶体结构显示该 FR 残基直接接触肽 P7-Asp，替换改变局部电荷与相邻相互作用网络。</p>
+<p>功能差异受实验条件影响：高 CD8 的 Jurkat 细胞在肽递呈刺激下未显示显著差异；低 CD8 的 SKW3 细胞显示 Q55H 需要更高肽浓度。证据连通了天然 allele、固定背景替换、结合动力学、细胞激活和结构；尚未测定宿主感染结局。<a href="https://doi.org/10.1084/jem.20100603">原文</a>，定位：Results、Table I–II、Fig. 1–6。</p>
+<p><strong>N02｜Vessey 等，1996，Eur J Immunol。</strong> HLA-A2 限制的 HIV pol 特异性 CTL 使用含 His 的天然 BV1S1 allele。作者重建含 Gln 的另一 allele；嵌合 TCR-CD3ζ 受体仍能表面表达，但失去对肽负载靶细胞的脱颗粒反应。原文摘要把历史编号 48 称为 CDR2；Gras 2010 将这项研究对应到 TRBV9 的 IMGT55 FR 位点。保留这一编号／分区差异。</p>
+<p>这与 EBV TK3 中 Gln 更有利的结果方向相反，支持 allele 效应依赖完整 TCR 与 pHLA 背景。它不支持将某一种 allele 定义成普遍高功能型。本轮只核对到原始摘要，未获得其全文结构和完整剂量数据。<a href="https://pubmed.ncbi.nlm.nih.gov/8766577/">原始摘要</a>，DOI：10.1002/eji.1830260739。</p>
+<h3>TRBV9：整体受体库中的 allele 使用偏斜</h3>
+<p><strong>N06｜Brennan 等，2014，Br J Haematol。</strong> 对 10 名健康、HLA 背景不同的 TRBV9 杂合成人，作者用 cDNA 焦磷酸测序定量 FR2 的 Q55/H55；整体以及分选 CD4、CD8 群体均偏向 *01。脐带血也出现 *01 偏斜：整体和 CD4 显著，CD8 的 p=0.056，不能把三个群体都称为显著。</p>
+<p>脐带血结果使“成年外周抗原暴露是唯一来源”的解释受到限制。实际测量是 RNA 中 allele 的相对使用量，尚不能拆分携带该 allele 的细胞数量与每细胞转录量；也未用固定基因组背景区分重排效率、胸腺选择和存活效应。本文结果超出了单一 EBV 应答，但仍缺少产生偏斜的直接机制。<a href="https://onlinelibrary.wiley.com/doi/full/10.1111/bjh.12830">原文</a>，定位：Fig. 1、正文 TRBV9 成人与 UCB 分析；DOI：10.1111/bjh.12830。</p>
+<h3>BV6S7：超抗原反应与抗体识别</h3>
+<p><strong>N03｜Liao 等，1996，J Exp Med。</strong> 两个常见天然 BV6S7 allele 对葡萄球菌肠毒素 E（SEE）和抗 TCR 抗体 OT145 的反应不同，而逆转录病毒超抗原 Mtv-9 可以激活两者。作者在受体 HVR4 区域重建 G72E，定位了 SEE 与 OT145 反应差异的重要位点。72 为论文历史编号；不将其写成 IMGT72。HVR4 是 FR 侧面区域，超抗原的结合机制与常规抗原肽识别不同。</p>
+<p>这提供了天然 allele 加位点重建的证据；摘要中的电荷排斥解释不能当作已获得复合物晶体结构的结论。还有一个具体测量问题：当变异改变抗体表位时，染色变化可能包含抗体结合差异。本研究对 OT145 的结果不代表所有 pan-TCR 或 CD3 抗体都会受该位点影响。本轮 PMC XML 只有摘要及参考文献，完整实验图未核对。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2192839/">原文入口</a>，<a href="https://pubmed.ncbi.nlm.nih.gov/8879218/">原始摘要</a>，DOI：10.1084/jem.184.4.1471。</p>
+<h3>编码 allele：使用比例与潜在结构失活</h3>
+<p><strong>N04｜Vissinga 等，1994，J Immunol。</strong> Vβ6.7 两种天然 allele 相差两个非保守氨基酸。16 名杂合者中，15 名存在显著使用偏斜，各 allele 占该基因总信号的比例在 16%–84% 之间，不同人占优的 allele 可以相反。仅有同义替换的 Vβ12.2 对照接近等比例。家系结果不支持简单的启动子解释，也未发现特定 HLA 与使用偏斜的关联。这是编码 allele 与外周受体库组成的证据；摘要未单独隔离 FR 位点，因此不能归因到 G72E 或某一种选择机制。<a href="https://pubmed.ncbi.nlm.nih.gov/8301127/">原始摘要</a>。</p>
+<p><strong>N05｜Luyrink 等，1993，PNAS。</strong> 天然 Vβ6.1B allele 在外周血和胸腺的 mRNA 明显减少。完整基因组序列同时存在多个编码、启动子和内含子差异，其中历史编号 Cys92→Arg 涉及与 Cys23 形成 V 域二硫键的保守半胱氨酸。作者据此提出非功能性 β 链与受体库缺口。实际证据支持低转录本和破坏结构所需残基；本轮未核对到 C92R 单独替换／救援及直接折叠测量，不能将全部低表达归因于这一个位点，也不能据疾病关联证明致病。<a href="https://pubmed.ncbi.nlm.nih.gov/8506275/">原始摘要</a>，DOI：10.1073/pnas.90.10.4369。</p>
+<h3>TRAV8-6：表面受体丰度的群体关联</h3>
+<p><strong>N07｜Mantena 等，2026，Nature Communications；即 T-011 组会论文。</strong> TRAV8-6<em>01/</em>02 的差异位于 IMGT66、67，FR3。COMBAT 的 122 名供者数据中，*02 阳性 CD4 naive 细胞的 anti-CD3 和 pan-TCRαβ 染色更高；anti-CD3 结果在另一队列及另一抗体中复现。</p>
+<p>其模型纳入供者随机截距及年龄、性别、COVID 状态等协变量。这里支持天然 allele 与受体表面丰度代理指标的关联，尚未固定 CDR3、αβ 配对及完整 allele 背景分别重建 66、67。未直接测定这两个替换的折叠、运输、受体分子数或抗原敏感性。因此“提高抗原敏感性”仍是本文提出的解释，不能作为已经获得的功能结果。<a href="https://www.nature.com/articles/s41467-026-73730-9">原文</a>，定位：Fig. 6b、Results surface expression、Methods 单细胞表型模型。</p>
+<h2>03 人工改造与跨基因比较</h2>
+<table>
+<thead>
+<tr>
+<th>编号／研究</th>
+<th>实际操作与结果</th>
+<th>证据可支持的范围</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E01，Gunnarsen 2017</td>
+<td>在乳糜泻相关 TCR 中交换 TRAV26-1/26-2，单独 Y40H 足以使受体失去相应 pHLA 激活反应；已有复合物结构中 FR2 Y40 接触 HLA-DQ β 链及 CDR3β</td>
+<td>FR 可直接参与 HLA 接触和 αβ/CDR3 相互作用；比较对象是不同 V 基因，未证明同基因天然 allele 效应</td>
+</tr>
+<tr>
+<td>E02，Sharma、Kranz 2018</td>
+<td>αβ V 域界面 F45βY，纯化蛋白亲和力提高约 60 倍，热稳定性提高约 6°C；距结合面约 20 Å</td>
+<td>人工 FR 突变可以远距离改变结合与稳定性；实验基线为已稳定化、已进行 CDR 亲和成熟的 T1-S18.45 单链 TCR，倍数不能直接套到天然 TCR</td>
+</tr>
+<tr>
+<td>E03，Thomas 2019</td>
+<td>α96L、β9R、β10Y（论文编号）组合使多种受体表面表达提高约 3–6 倍，改善功能并减少与内源链错配</td>
+<td>FR 可以影响表达、组装及抗原剂量反应；V-C 稳定化为结构模型解释；尚不能完全分开表达增加和错配减少对功能的贡献</td>
+</tr>
+<tr>
+<td>E04，Degirmencay 等 2023</td>
+<td>IMGT β11 K→L 单独使弱受体的 TCR/CD3 染色约提高 2 倍；与 β10、α96 修改组合，在其他受体中增益不同</td>
+<td>表达作用具有受体背景依赖性；研究筛选的是工程替换，不是天然同基因 allele 的人群验证</td>
+</tr>
+<tr>
+<td>E05，Rosenberg 等 2024</td>
+<td>868-Z11 的 βG104P（PDB；IMGT G119P）位于 CDR3 后的 FR；目标 SL9 的亲和力和功能 avidity 未明显改变，变体肽识别减少</td>
+<td>人工 FR 突变可以改变交叉反应／特异性；其位置是 FR4，不能当成 TRAV/TRBV FR3 证据。基线为工程化 868-Z11，并加 T96βK 恢复生理亲和范围；环运动改变来自分子动力学模拟</td>
+</tr>
+</tbody>
+</table>
+<p>原始来源与定位：</p>
+<ul>
+<li>E01：<a href="https://insight.jci.org/articles/view/95193">JCI Insight 2017</a>，DOI 10.1172/jci.insight.95193；Table 1、Fig. 3–5。Y40H 单点实验与不同 V 基因交换均已核对。</li>
+<li>E02：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5798310/">JBC 2018</a>，DOI 10.1074/jbc.M117.814152；Results 开头 T1 基线、亲和力／热稳定性分析、Discussion。远距离作用的原子机制只有建模解释，未获得该突变体晶体结构。</li>
+<li>E03：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6773850/">Nature Communications 2019</a>，DOI 10.1038/s41467-019-12441-w；Fig. 3、5–7及 Discussion。天然不同 V 基因框架的比较与工程移植未混算为 allele 证据。</li>
+<li>E04：<a href="https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2023.1148890/full">Frontiers in Immunology 2023</a>，DOI 10.3389/fimmu.2023.1148890；Fig. 1–2、Results expression。不同 TCR 的表达增益约 1.5–6 倍，未建立天然 allele 的对应效应。</li>
+<li>E05：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10967027/">Frontiers in Immunology 2024</a>，DOI 10.3389/fimmu.2024.1345368；Fig. 1 位点编号、结合与 positional scanning library、MD。模型中移除 Gly104 与 Cys91 主链间的氢键与运动减少有关，不能写成已经直接观察到天然 allele 的构象动态变化。</li>
+</ul>
+<h2>04 已有研究达到的程度</h2>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>天然胚系证据</th>
+<th>工程／跨基因证据</th>
+<th>当前可作的判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>能否改变 pHLA 识别？</td>
+<td>TRBV9 单点 allele 已有动力学、结构和细胞功能证据</td>
+<td>TRAV26-1 FR2 的直接 HLA 接触；远距离 FR 工程突变</td>
+<td>已在具体受体中得到因果支持；作用依赖肽、HLA 和完整受体</td>
+</tr>
+<tr>
+<td>能否影响表面丰度？</td>
+<td>TRAV8-6 FR3 的跨队列关联；Vβ6.1 的低 RNA 伴多处变异</td>
+<td>多受体 FR 改造提高表面表达</td>
+<td>天然常见 FR allele 的单点、固定背景表达机制仍未在这些研究中解决</td>
+</tr>
+<tr>
+<td>能否影响受体库组成？</td>
+<td>TRBV9 成人／脐带血偏斜；Vβ6.7 个体间偏斜</td>
+<td>表达和识别实验提供具体可行机制</td>
+<td>使用偏斜真实存在；偏斜产生阶段和各机制贡献仍不明确</td>
+</tr>
+<tr>
+<td>能否影响折叠、稳定性和配对？</td>
+<td>保守二硫键残基的天然失活候选；本轮核对范围内缺少常见 allele 的直接物理测量</td>
+<td>热稳定性、表面表达、错配和结构建模证据</td>
+<td>工程证据较充分；天然变异的普遍性及作用大小尚不能从工程增益推算</td>
+</tr>
+<tr>
+<td>能否改变交叉反应？</td>
+<td>TRBV9 对 EBV 肽及其变体的识别改变</td>
+<td>868-Z11 FR4 突变在目标亲和力基本不变时改变变体反应</td>
+<td>亲和力、抗原剂量敏感性和特异性需要分别判断</td>
+</tr>
+<tr>
+<td>能否改变超抗原／抗体识别？</td>
+<td>BV6S7 allele 与 G72E 重建</td>
+<td>该天然替换的受体构建</td>
+<td>有位点支持；不能泛化为普通抗原肽识别</td>
+</tr>
+<tr>
+<td>能否解释疾病、天然选择或信号力学？</td>
+<td>存在关联或选择候选，尚未形成本文问题要求的 FR 单点因果链</td>
+<td>上述功能实验没有隔离 CD3 内在信号效率、受力反应或胸腺选择全过程</td>
+<td>本轮不能确认天然 FR allele 的这些机制或临床因果效应</td>
+</tr>
+</tbody>
+</table>
+<p>因此，天然 FR 变异的功能研究已经包含少数较完整实例。TRBV9 的证据尤其明确；研究空缺体现在更多天然 allele 的效应、背景依赖和机制解释。已有实例不能说明人群中大部分 FR 变异都具有功能，也不能给出所有 FR 变异共同的生物学原因。</p>
+<h2>05 对组会论文中 FR 分布的核对</h2>
+<p>论文的 93.1%（TRAV）与 97.9%（TRBV）是“存在 FR 非同义变异的基因比例”；CDR 的对应比例为 41.4% 和 40.4%。这些数字未按 FR/CDR 的位点长度给出变异密度，因此不能据此认定 FR 每个位点更容易多态，也不能把比例写成“93% 的 allele 位于 FR”。这是计数口径的区别。<a href="https://www.nature.com/articles/s41467-026-73730-9">Mantena 2026</a>，Results V gene diversity、Supplementary Fig. 3f–g。</p>
+<p>该论文中的 TRAV30 FR3 天然选择信号仍面临连锁候选和因果位点识别问题；TRAJ37 的抗原关联同时包含 CDR3 与 FR4 差异；最强 CD4/CD8 关联 TRAV14/DV4 涉及 CDR1。三者均不能补作“FR 单独导致某功能”的实验证据。TRAV8-6 则确实给出了与 FR3 allele 相连的表达关联，但没有完成位点机制验证。</p>
+<h2>06 来源与检索范围</h2>
+<p>本轮纳入 12 项直接相关原始研究，并保留一项临床关联边界记录。原始研究均按天然 allele、工程操作、实际测量与推断分别记录于 <code>03_FR_证据.tsv</code>；原文材料、摘要记录及校验值在 <code>04_FR_来源</code>。</p>
+<p>PubMed 的 FR+allele/germline 检索返回 25 条，取得全部记录；1900–2000 年 TCR allele/framework/Vβ 历史检索返回 145 条，取得全部记录并按题名和摘要筛选。较宽的 allele+recognition/expression/superantigen 检索返回 336 条，此次仅取得前 100 个标识，未对 336 条作全量筛选；另进行原始论文引文追溯、两条网页检索及 DOI 定向检索。检索式、原始响应和来源链接均已保存。这是针对当前问题的定向调研，不构成系统综述或所有研究不存在的证明。</p>
+<p>覆盖限制：N02、N04、N05依据原始摘要；N03的可读 XML 只有摘要／文献；N06核对出版社网页的 TRBV9 正文与 Fig. 1 图注，未重算图中供者值；其余核对可读全文相关结果和方法。未重新分析原始测序、结构或实验数据。</p>
+<p>边界记录 X01：Stephen 2023 将 TRBV allele 组合与免疫检查点治疗相关不良事件严重度联系，81 名入组患者均已出现不良事件；该结果没有隔离天然 FR 位点，也不能估计全部接受治疗患者发生不良事件的风险。因此未计作 FR 的疾病因果机制证据。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10445351/">原文</a>，DOI 10.1136/jitc-2023-007236。</p></main></body></html>

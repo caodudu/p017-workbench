@@ -1,0 +1,431 @@
+{
+  "checked_on": "2026-10-10",
+  "nodes": {
+    "main": {
+      "id": "main",
+      "doi": "10.1038/s41467-026-73730-9",
+      "title": "A multi-ethnic reference map of T cell receptor germline diversity reveals evidence of natural selection on alpha chain genes",
+      "label": "Mantena et al.",
+      "year": "2026",
+      "subtitle": "本文：多祖源TCR胚系图谱",
+      "achieved": "以2,719人长读长及分相组装构建四链V/D/J图谱，结合自然选择分析与522名单细胞供者表型关联。",
+      "scope": "四链V/D/J；638 V、6 D、160 J总等位；326 V、6 D、109 J常见等位。",
+      "questions": "同时处理胚系遗传差异、祖源分布、选择与外周单细胞表型。",
+      "local_pdf": "../../01_论文_材料/01_组会_论文.pdf",
+      "heading_prefix": null,
+      "cited_by_count": 1,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1038/s41467-026-73730-9",
+      "source": "https://doi.org/10.1038/s41467-026-73730-9",
+      "ref_in_current": 0
+    },
+    "isafe": {
+      "id": "isafe",
+      "doi": "10.1038/nmeth.4606",
+      "title": "Identifying the favored mutation in a positive selective sweep",
+      "label": "Akbari et al.",
+      "year": "2018",
+      "subtitle": "iSAFE：扫荡区域中的候选变异",
+      "achieved": "结合窗口内SAFE分数与跨窗口信息，对受选择区域的候选变异排序；模拟及群体资料检验定位表现。",
+      "scope": "方法开发；不要求预先输入受选择的表型或功能注释。",
+      "questions": "区域有选择信号之后，怎样定位更可能受选择的变异？",
+      "local_pdf": "papers/02_2018_iSAFE方法.pdf",
+      "heading_prefix": "3.1",
+      "cited_by_count": 97,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1038/nmeth.4606",
+      "source": "https://doi.org/10.1038/nmeth.4606",
+      "ref_in_current": 50
+    },
+    "tirp": {
+      "id": "tirp",
+      "doi": "10.1038/s41590-022-01129-x",
+      "title": "Repertoire analyses reveal T cell antigen receptor sequence features that influence T cell fate",
+      "label": "Lagattuta et al.",
+      "year": "2022",
+      "subtitle": "TiRP：β链序列与Treg倾向",
+      "achieved": "比较分选Treg与Tconv的TCRβ；以混合模型构建TiRP，区分CDR3疏水性及V基因信息，并检查其他受体库、胸腺和肿瘤单细胞资料。",
+      "scope": "仅β链模型；概率性倾向，不是确定的细胞命运。",
+      "questions": "TCR自身序列的哪些特征与调节性细胞状态相关？",
+      "local_pdf": "papers/03_2022_TiRP调节命运.pdf",
+      "heading_prefix": "3.2",
+      "cited_by_count": 79,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1038/s41590-022-01129-x",
+      "source": "https://doi.org/10.1038/s41590-022-01129-x",
+      "ref_in_current": null
+    },
+    "hla": {
+      "id": "hla",
+      "doi": "10.1038/s41588-022-01032-z",
+      "title": "HLA autoimmune risk alleles restrict the hypervariable region of T cell receptors",
+      "label": "Ishigaki et al.",
+      "year": "2022",
+      "subtitle": "HLA基因型与CDR3组成",
+      "achieved": "在628名健康个体中检验HLA与CDR3氨基酸组成的关联，在169名健康个体初始CD4资料中复核；聚焦HLA-DRB1第13位等信号。",
+      "scope": "解释变量是HLA遗传差异；数量表型是表达出的TCRβ CDR3组成。",
+      "questions": "抗原呈递端的遗传背景怎样对应受体库序列组成？",
+      "local_pdf": "papers/04_2022_HLA序列选择.pdf",
+      "heading_prefix": "3.3",
+      "cited_by_count": 107,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1038/s41588-022-01032-z",
+      "source": "https://doi.org/10.1038/s41588-022-01032-z",
+      "ref_in_current": null
+    },
+    "memory": {
+      "id": "memory",
+      "doi": "10.1016/j.celrep.2024.115098",
+      "title": "The T cell receptor sequence influences the likelihood of T cell memory formation",
+      "label": "Lagattuta et al.",
+      "year": "2024在线 / 2025期号",
+      "subtitle": "配对αβTCR与多种细胞状态",
+      "achieved": "联合961,531个单细胞的配对αβTCR与转录组，构建状态相关评分，包括TCR-mem；在抗原特异性细胞中检查，并以转导实验检验部分序列评分对应的激活差异。",
+      "scope": "先天样、CD4/CD8、调节性、记忆状态；正式版细胞数不是早期预印本数。",
+      "questions": "配对αβ信息能否扩展β链模型并解释多种状态？",
+      "local_pdf": "papers/05_2024_TCR记忆形成.pdf",
+      "heading_prefix": "3.4",
+      "cited_by_count": 15,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1016/j.celrep.2024.115098",
+      "source": "https://doi.org/10.1016/j.celrep.2024.115098",
+      "ref_in_current": 73
+    },
+    "oasis": {
+      "id": "oasis",
+      "doi": "10.1038/s41588-025-02266-3",
+      "title": "Deciphering state-dependent immune features from multi-layer omics data at single-cell resolution",
+      "label": "Edahiro et al.",
+      "year": "2025",
+      "subtitle": "OASIS：细胞状态与免疫遗传",
+      "achieved": "235名日本受试者、逾150万PBMC的多层单细胞及宿主遗传资料；分析细胞状态特异eQTL、HLA与受体基因使用等。",
+      "scope": "本文取其中234名供者、约80万T细胞；OASIS原研究与本文取用范围不同。",
+      "questions": "怎样把免疫遗传差异与单细胞状态和受体库连接？",
+      "local_pdf": "papers/06_2025_OASIS多组学.pdf",
+      "heading_prefix": "3.5",
+      "cited_by_count": 10,
+      "count_endpoint": "https://api.openalex.org/works/https://doi.org/10.1038/s41588-025-02266-3",
+      "source": "https://doi.org/10.1038/s41588-025-02266-3",
+      "ref_in_current": 99
+    }
+  },
+  "edges": {
+    "A1": {
+      "id": "A1",
+      "from": "tirp",
+      "to": "memory",
+      "kind": "extension",
+      "label": "β链评分 → 配对αβ模型",
+      "claim": "记忆形成论文在Introduction以Ref10明确标记团队的TiRP前作；Results再次比较TiRP与TCR-reg，说明加上α链信息后模型表现改进。",
+      "gain": "从流式预定义的Treg/Tconv、仅β链序列，推进到配对αβ与多个转录状态；不只是两篇作者相同。",
+      "limit": "比较TiRP与TCR-reg的结果不能写成TCR-mem与TiRP使用相同终点；记忆形成与调节性倾向是不同表型。",
+      "sources": [
+        {
+          "title": "Lagattuta et al. 2022",
+          "url": "https://doi.org/10.1038/s41590-022-01129-x",
+          "location": "Results及模型定义",
+          "note": "TiRP为β链调节性倾向评分。",
+          "local_file": "papers/03_2022_TiRP调节命运.pdf"
+        },
+        {
+          "title": "Lagattuta et al. 2024在线 / 2025期号",
+          "url": "https://doi.org/10.1016/j.celrep.2024.115098",
+          "location": "Introduction Ref10；Results比较既有TCR评分的小节",
+          "note": "全文JATS中的R10及其四处正文引用已核对；包括TiRP与TCR-reg基准比较。",
+          "local_file": "papers/05_2024_TCR记忆形成.pdf"
+        }
+      ]
+    },
+    "A2": {
+      "id": "A2",
+      "from": "memory",
+      "to": "main",
+      "kind": "reuse",
+      "label": "结果依据 + dextramer背景校正",
+      "claim": "本文Ref73用于支持TCR序列与CD4/CD8谱系的既有结果；Methods Par64明确采用前作的负二项回归及严格阈值作dextramer背景处理，回归受体表达及表面染色影响后作结合判定。",
+      "gain": "本文把跨V基因/整段重排序列的状态研究，推进到同一V基因内部胚系等位与外周CD4/CD8身份；把既有结合判定用于TRAJ37–流感dextramer分析。",
+      "limit": "并未把TCR-mem作为本文主要结果；前作TCR转导实验不替代本文各等位的因果验证。本文dextramer队列为4名供者，不是522人谱系队列。",
+      "sources": [
+        {
+          "title": "本文：Ref73",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par27",
+          "location": "Results > Influence of TCR allelic polymorphism on single-cell phenotypes / Par27 / PDF起始页8",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=8"
+        },
+        {
+          "title": "本文：Ref73",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par64",
+          "location": "Methods > Single-cell analyses / Par64 / PDF起始页11",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=11"
+        },
+        {
+          "title": "Lagattuta et al. 2024在线 / 2025期号",
+          "url": "https://doi.org/10.1016/j.celrep.2024.115098",
+          "location": "STAR Methods：TCR-mem within antigen-specific populations / dextramer数据处理",
+          "note": "原作提供序列与细胞状态及抗原特异性分析背景。",
+          "local_file": "papers/05_2024_TCR记忆形成.pdf"
+        }
+      ]
+    },
+    "A3": {
+      "id": "A3",
+      "from": "isafe",
+      "to": "main",
+      "kind": "reuse",
+      "label": "iSAFE定位 → TRA选择候选",
+      "claim": "本文Results Par20直接使用iSAFE识别東亚祖源TRAV区域的候选信号，Methods Par54注明v1.0.4、MaxFreq=0.8与MaxRank=300。",
+      "gain": "把既有群体遗传定位方法用于免疫受体位点，再联合iHS、XP-EHH与LD检查。",
+      "limit": "iSAFE不是TCR胚系发现算法；TRAV26-2与TRAV30候选高度连锁，不能据此认定唯一驱动变异或病原压力。",
+      "sources": [
+        {
+          "title": "本文：Ref50",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par20",
+          "location": "Results > Natural selection on TCR genes / Par20 / PDF起始页6",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=6"
+        },
+        {
+          "title": "本文：Ref50",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par54",
+          "location": "Methods > Evolutionary genetics analyses / Par54 / PDF起始页10",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=10"
+        },
+        {
+          "title": "Akbari et al. 2018",
+          "url": "https://doi.org/10.1038/nmeth.4606",
+          "location": "正文方法及Figs.1–2",
+          "note": "作者第一及共同通讯为Akbari；Raychaudhuri不在此论文署名中。",
+          "local_file": "papers/02_2018_iSAFE方法.pdf"
+        }
+      ]
+    },
+    "A4": {
+      "id": "A4",
+      "from": "oasis",
+      "to": "main",
+      "kind": "reuse",
+      "label": "OASIS TCR资料 → 等位验证与表型",
+      "claim": "本文明确取Edahiro资料中的234名供者、约80万T细胞，用CellRanger V(D)J 8.0与IgBLAST v1.22.0重处理表达资料；新等位需至少5个细胞100%序列匹配且无并列匹配才算表达验证；Methods Par63将其与COMBAT122人、Terekhova166人合并为522人CD4/CD8分析。",
+      "gain": "复用已建单细胞资源，用本文的新胚系参考重新分型，并增加等位层面的表型检验。",
+      "limit": "OASIS原研究235名受试者与本文234人不等价；本文未说明1人之差原因；Fig.6b表面受体丰度来自COMBAT及Terekhova，不归给OASIS。",
+      "sources": [
+        {
+          "title": "本文：Ref99",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par63",
+          "location": "Methods > Single-cell analyses / Par63 / PDF起始页11",
+          "note": "此段的引用编号与具体用途已在99条核对数据中记录。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=11"
+        },
+        {
+          "title": "本文：受体表达验证方法",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#Par44",
+          "location": "Methods TCR allele discovery / Par44 / PDF第10页",
+          "note": "该段明确写出三个数据集供者及细胞规模。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=10"
+        },
+        {
+          "title": "Edahiro et al. 2025",
+          "url": "https://doi.org/10.1038/s41588-025-02266-3",
+          "location": "Abstract；HLA and genome-wide associations with immune repertoires；Fig.3",
+          "note": "前作资源及受体分析核对；Edahiro–Okada同时署名本文并支持单细胞数据访问。",
+          "local_file": "papers/06_2025_OASIS多组学.pdf"
+        }
+      ]
+    },
+    "A5": {
+      "id": "A5",
+      "from": "hla",
+      "to": "main",
+      "kind": "comparison",
+      "label": "HLA遗传差异 ↔ TCR胚系差异",
+      "claim": "两篇都把继承的遗传差异与TCR相关数量表型连接起来，且共享Raychaudhuri、Ishigaki/Lagattuta团队研究积累。前作的解释变量是HLA基因型，本文的解释变量是TCR自身等位基因。",
+      "gain": "由已测量的研究对象与团队署名比较，可理解抗原呈递端和识别端这两类免疫遗传问题的关联。",
+      "limit": "本文99条参考文献与记忆形成论文参考表均未列此篇；没有证明本文复用cdr3-QTL或进行HLA–TCR互作。此线不带箭头，仅表示明确标注的分析比较。",
+      "sources": [
+        {
+          "title": "Ishigaki et al. 2022",
+          "url": "https://doi.org/10.1038/s41588-022-01032-z",
+          "location": "Results：Position-level / Amino acid-level cdr3-QTL；Methods：Replication analysis；Author contributions",
+          "note": "前作HLA→CDR3分析与主要分析作者可定位。",
+          "local_file": "papers/04_2022_HLA序列选择.pdf"
+        },
+        {
+          "title": "本文：本轮99条核对",
+          "url": "../03_引文_脉络/49_全部引文_逐条核对.csv",
+          "location": "全部99条原始书目",
+          "note": "DOI 10.1038/s41588-022-01032-z未列入本文参考表。",
+          "local_file": null
+        },
+        {
+          "title": "记忆形成论文：本轮全文核对",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11785489/",
+          "location": "JATS back/ref-list",
+          "note": "在该参考表也未找到此DOI；原始核对记录在execution内保存。",
+          "local_file": null
+        }
+      ]
+    }
+  },
+  "themes": [
+    {
+      "id": "fate",
+      "name": "序列与细胞表型",
+      "question": "团队怎样从β链序列走到本文的胚系等位分析？",
+      "summary": "TiRP → 配对αβ及多状态 → V基因内胚系等位与抗原结合。两步都有后作正文与方法证据。",
+      "branches": [
+        {
+          "id": "a_fate",
+          "nodes": [
+            "tirp",
+            "memory",
+            "main"
+          ],
+          "edges": [
+            "A1",
+            "A2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "selection",
+      "name": "选择定位方法",
+      "question": "本文的选择定位能力来自哪项合作前作？",
+      "summary": "Akbari开发iSAFE；本文实际运行它。该方法不是Raychaudhuri课题组独立开发，也不生成本文胚系参考。",
+      "branches": [
+        {
+          "id": "a_selection",
+          "nodes": [
+            "isafe",
+            "main"
+          ],
+          "edges": [
+            "A3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "singlecell",
+      "name": "单细胞数据合作",
+      "question": "Edahiro–Okada给本文提供了哪些可复用资料？",
+      "summary": "OASIS的部分T细胞资料被重分析，进入等位验证与522人表型队列。供者与实验终点分别核对。",
+      "branches": [
+        {
+          "id": "a_oasis",
+          "nodes": [
+            "oasis",
+            "main"
+          ],
+          "edges": [
+            "A4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hla",
+      "name": "HLA与TCR遗传问题",
+      "question": "团队的HLA经验与本文究竟怎样相关？",
+      "summary": "共享核心作者与遗传—受体数量表型问题，关系是比较而不是已声明的直接方法或数据承接。",
+      "branches": [
+        {
+          "id": "a_hla",
+          "nodes": [
+            "hla",
+            "main"
+          ],
+          "edges": [
+            "A5"
+          ]
+        }
+      ]
+    }
+  ],
+  "teams": [
+    {
+      "name": "Raychaudhuri团队的连续研究",
+      "people": "Lagattuta、Ishigaki、Raychaudhuri",
+      "works": [
+        "tirp",
+        "hla",
+        "memory"
+      ],
+      "facts": "Raychaudhuri共同提出或指导这三项前作；TiRP和HLA–CDR3由Lagattuta及Ishigaki分别承担主要分析。Mantena未署名这五篇前作。",
+      "evidence": [
+        {
+          "title": "Lagattuta et al. 2022",
+          "url": "https://doi.org/10.1038/s41590-022-01129-x",
+          "location": "Author contributions与作者表",
+          "note": "研究提出、分析及指导分工。",
+          "local_file": "papers/03_2022_TiRP调节命运.pdf"
+        },
+        {
+          "title": "Ishigaki et al. 2022",
+          "url": "https://doi.org/10.1038/s41588-022-01032-z",
+          "location": "Author contributions与作者表",
+          "note": "研究设计与正式分析分工。",
+          "local_file": "papers/04_2022_HLA序列选择.pdf"
+        },
+        {
+          "title": "Lagattuta et al. 2024在线 / 2025期号",
+          "url": "https://doi.org/10.1016/j.celrep.2024.115098",
+          "location": "Author contributions与作者表",
+          "note": "计算及实验工作作者分工。",
+          "local_file": "papers/05_2024_TCR记忆形成.pdf"
+        }
+      ]
+    },
+    {
+      "name": "统计遗传方法合作",
+      "people": "Ali Akbari",
+      "works": [
+        "isafe"
+      ],
+      "facts": "iSAFE原作为UC San Diego与Harvard/Broad合作；Akbari第一及共同通讯，Raychaudhuri未署名。本文贡献声明记录Akbari参与分析指导。",
+      "evidence": [
+        {
+          "title": "Akbari et al. 2018",
+          "url": "https://doi.org/10.1038/nmeth.4606",
+          "location": "作者表与Author contributions",
+          "note": "原方法作者归属。",
+          "local_file": "papers/02_2018_iSAFE方法.pdf"
+        },
+        {
+          "title": "本文贡献声明",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#author-information",
+          "location": "Author contributions / PDF第14页",
+          "note": "当前方法合作者的贡献。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=14"
+        }
+      ]
+    },
+    {
+      "name": "大阪—RIKEN单细胞数据合作",
+      "people": "Ryuya Edahiro、Yukinori Okada",
+      "works": [
+        "oasis"
+      ],
+      "facts": "OASIS由Edahiro第一、Okada末位署名；两人同时署名本文，贡献声明记录数据整理及访问/分析支持。",
+      "evidence": [
+        {
+          "title": "Edahiro et al. 2025",
+          "url": "https://doi.org/10.1038/s41588-025-02266-3",
+          "location": "作者表及Author contributions",
+          "note": "原资源主要作者。",
+          "local_file": "papers/06_2025_OASIS多组学.pdf"
+        },
+        {
+          "title": "本文贡献声明",
+          "url": "https://www.nature.com/articles/s41467-026-73730-9#author-information",
+          "location": "Author contributions / PDF第14页",
+          "note": "本文单细胞合作职责。",
+          "local_file": "../../01_论文_材料/01_组会_论文.pdf#page=14"
+        }
+      ]
+    }
+  ],
+  "direction": "前作→后作，表示标明类型的知识/能力承接；comparison无箭头；引文页的引用方向仍相反",
+  "count_definition": "OpenAlex全库被引次数；圆面积统一r=48*sqrt(count/18401)；卡片面积只用于阅读布局",
+  "original_document": "01_作者_脉络.md",
+  "audit_source_records": "../../.关系图_核对/01_既有全文关系核对.json",
+  "raw_count_records": "../../.关系图_核对/02_补充检索来源.json"
+}

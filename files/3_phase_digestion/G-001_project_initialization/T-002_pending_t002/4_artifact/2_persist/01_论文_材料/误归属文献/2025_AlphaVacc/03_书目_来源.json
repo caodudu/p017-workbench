@@ -1,0 +1,184 @@
+{
+  "crossref": {
+    "DOI": "10.1101/2025.08.03.668363",
+    "title": [
+      "Reengineering the antigen optimization process for superior neoantigen vaccine design"
+    ],
+    "author": [
+      {
+        "given": "Guanqiao",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yaqi",
+        "family": "Fu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Damiano",
+        "family": "Buratto",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Kevin C.",
+        "family": "Chan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Hanyao",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Yuanling",
+        "family": "Huang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Liquan",
+        "family": "Huang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8624-5591",
+        "authenticated-orcid": false,
+        "given": "Ruhong",
+        "family": "Zhou",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [],
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "article-number": null,
+    "type": "posted-content",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          8,
+          4
+        ]
+      ]
+    }
+  },
+  "europe_pmc": {
+    "doi": "10.1101/2025.08.03.668363",
+    "id": "PPR1062550",
+    "source": "PPR",
+    "title": "Reengineering the antigen optimization process for superior neoantigen vaccine design",
+    "authorList": {
+      "author": [
+        {
+          "fullName": "Zhang G",
+          "lastName": "Zhang",
+          "firstName": "Guanqiao",
+          "initials": "G"
+        },
+        {
+          "fullName": "Fu Y",
+          "lastName": "Fu",
+          "firstName": "Yaqi",
+          "initials": "Y"
+        },
+        {
+          "fullName": "Buratto D",
+          "lastName": "Buratto",
+          "firstName": "Damiano",
+          "initials": "D"
+        },
+        {
+          "fullName": "Chan KC",
+          "lastName": "Chan",
+          "firstName": "Kevin",
+          "initials": "KC"
+        },
+        {
+          "fullName": "Wang H",
+          "lastName": "Wang",
+          "firstName": "Hanyao",
+          "initials": "H"
+        },
+        {
+          "fullName": "Huang Y",
+          "lastName": "Huang",
+          "firstName": "Yuanling",
+          "initials": "Y"
+        },
+        {
+          "fullName": "Huang L",
+          "lastName": "Huang",
+          "firstName": "Liquan",
+          "initials": "L"
+        },
+        {
+          "fullName": "Zhou R",
+          "lastName": "Zhou",
+          "firstName": "Ruhong",
+          "initials": "R"
+        }
+      ]
+    },
+    "pubYear": "2025",
+    "journalInfo": null
+  },
+  "retrieved_date": "2026-09-30"
+}

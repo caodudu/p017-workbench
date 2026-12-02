@@ -1,0 +1,56 @@
+{
+  "archive_id": "2026_JECC_R_HOXA10",
+  "title": "HOXA10 drives immune evasion in early lung adenocarcinoma by recruiting immunosuppressive macrophages via NF-κB/CCL2 signaling",
+  "authors": [
+    "Jiakang Ma",
+    "Xingyu Xu",
+    "Jialiang Zhu",
+    "Jie Wang",
+    "Li Wang",
+    "Yun Liu",
+    "Wenqing Qiu"
+  ],
+  "journal_or_book": "Journal of Experimental & Clinical Cancer Research",
+  "publication_year": "2026",
+  "volume": "45",
+  "issue": "1",
+  "pages_or_article_number": "84",
+  "doi": "10.1186/s13046-026-03679-6",
+  "pmid": "41736051",
+  "pmcid": "PMC13041504",
+  "liu_role": "共同通讯作者",
+  "liu_role_evidence": "JATS作者节点corresp=yes；PDF首页通讯名单列Jiakang Ma、Yun Liu、Wenqing Qiu。",
+  "subject_terms_from_title": "早期肺腺癌；HOXA10；NF-κB/CCL2；免疫抑制性巨噬细胞",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2026_JECC_R_HOXA10/01_论文_原文.pdf",
+      "sha256": "93de1fd473262f367a3813fec7207d55e27e904ac78ca2c9a436b3f8bf5b156f",
+      "pages": 21,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2026_2026_JECC_R_HOXA10.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2026_JECC_R_HOXA10",
+    "year": 2026,
+    "title": "HOXA10 drives immune evasion in early lung adenocarcinoma by recruiting immunosuppressive macrophages via NF-kB/CCL2 signaling",
+    "doi": "10.1186/s13046-026-03679-6",
+    "role": "Corresponding author (PMC shows Yun Liu with envelope/correspondence mark)",
+    "source": "Additional search beyond lab page",
+    "status": "exists",
+    "file": "2026_2026_JECC_R_HOXA10.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1186/s13046-026-03679-6",
+    "europe_pmc": "https://europepmc.org/article/MED/41736051"
+  },
+  "legacy_digests": [],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": "2026-02-25",
+    "crossref_print": null,
+    "europe_pmc_first_publication": "2026-02-25"
+  },
+  "download_attempts": []
+}

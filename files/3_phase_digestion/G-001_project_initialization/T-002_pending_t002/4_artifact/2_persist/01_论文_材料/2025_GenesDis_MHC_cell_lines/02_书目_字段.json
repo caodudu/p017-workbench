@@ -1,0 +1,68 @@
+{
+  "archive_id": "2025_GenesDis_MHC_cell_lines",
+  "title": "Haplotype-resolved assemblies of the MHC region in five widely used tumor cell lines",
+  "authors": [
+    "Haozhe Yuan",
+    "Mengping Jiang",
+    "Xingyu Xu",
+    "Jialiang Zhu",
+    "Shulong Dong",
+    "Weida Meng",
+    "Dandan Zhang",
+    "Jiakang Ma",
+    "Yicheng Lin",
+    "Ziqiang Chen",
+    "Shaoyang Sun",
+    "Wenqing Qiu",
+    "Yun Liu"
+  ],
+  "journal_or_book": "Genes & Diseases",
+  "publication_year": "2025",
+  "volume": "12",
+  "issue": "5",
+  "pages_or_article_number": "101603",
+  "doi": "10.1016/j.gendis.2025.101603",
+  "pmid": "40600064",
+  "pmcid": "PMC12212132",
+  "liu_role": "末位作者、通讯作者",
+  "liu_role_evidence": "JATS au13关联cor1；PDF第1页Yun Liu带星号，页脚解释为Corresponding author。",
+  "subject_terms_from_title": "五种肿瘤细胞系；MHC；单倍型分辨组装",
+  "material_status": "有效PDF（原目录副本）",
+  "files": {
+    "pdf": {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/2_persist/01_论文_材料/2025_GenesDis_MHC_cell_lines/01_论文_原文.pdf",
+      "sha256": "801308df70e5005184134e2bcb375be5f3f488f578c1257686d47e44f58e0876",
+      "pages": 14,
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/2_论文/2025_2025_GenesDis_MHC_cell_lines.pdf"
+    }
+  },
+  "old_record": {
+    "id": "2025_GenesDis_MHC_cell_lines",
+    "year": 2025,
+    "title": "Haplotype-resolved assemblies of the MHC region in five widely used tumor cell lines",
+    "doi": "10.1016/j.gendis.2025.101603",
+    "role": "Last/senior author candidate; verify correspondence in publisher PDF",
+    "source": "Additional search beyond lab page",
+    "status": "exists",
+    "file": "2025_2025_GenesDis_MHC_cell_lines.pdf",
+    "url": ""
+  },
+  "sources": {
+    "crossref": "https://api.crossref.org/works/10.1016/j.gendis.2025.101603",
+    "europe_pmc": "https://europepmc.org/article/MED/40600064"
+  },
+  "legacy_digests": [
+    {
+      "path": "/Users/dudu/Documents/3_Project/17_mhc_development/3_phase_digestion/G-001_project_initialization/T-002_pending_t002/4_artifact/3_document/01_论文_档案/2025_GenesDis_MHC_cell_lines/02_既有_整理.md",
+      "origin": "/Users/dudu/Documents/5_Resource/4_Mhc/2_liuyun_papers/3_消化/Haplotype-resolved assemblies of the MHC region in five widely used tumor cell lines.md",
+      "sha256": "3664754dab16497af1addafc00ad0fcf73a746ce84148d2b99ec9699eaf172e4"
+    }
+  ],
+  "collected_at": "2026-09-30",
+  "source_dates": {
+    "crossref_online": null,
+    "crossref_print": "2025-09",
+    "europe_pmc_first_publication": "2025-03-18"
+  },
+  "download_attempts": []
+}
